@@ -1,5 +1,5 @@
 /* SPDX-FileCopyrightText: 2019 NVIDIA Corporation
- * SPDX-FileCopyrightText: 2019-2022 Blender Foundation
+ * SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0 */
 

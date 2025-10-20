@@ -201,7 +201,7 @@ Examples include:
 Bundled Python & Extensions
 ===========================
 
-The Blender releases distributed from blender.org include a complete Python installation on all platforms,
+The Blender releases distributed from vishwakarmaindustries.com include a complete Python installation on all platforms,
 this has the disadvantage that any extensions you have installed on your system's Python environment
 will not be found by Blender.
 
@@ -295,7 +295,7 @@ Advantages include:
 
 This is marked advanced because to run Blender as a Python module requires a special build option.
 For instructions on building see
-`Building Blender as a Python module <https://developer.blender.org/docs/handbook/building_blender/python_module/>`__.
+`Building Blender as a Python module <https://developer.vishwakarmaindustries.com/docs/handbook/building_blender/python_module/>`__.
 
 
 Python Safety (Build Option)

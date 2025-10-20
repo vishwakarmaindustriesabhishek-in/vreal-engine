@@ -6,7 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2025-10-13 16:12+0000\n"
 "PO-Revision-Date: 2025-10-12 19:59+0000\n"
 "Last-Translator: Damien Picard <dam.pic@free.fr>\n"
-"Language-Team: French <https://translate.blender.org/projects/blender-ui/ui/fr/>\n"
+"Language-Team: French <https://translate.vishwakarmaindustries.com/projects/blender-ui/ui/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -118334,8 +118334,8 @@ msgid "Missing Built-in Add-ons"
 msgstr "Add-ons intégrés manquants"
 
 
-msgid "Add-ons previously shipped with Blender are now available from extensions.blender.org."
-msgstr "Les add-ons livrés précédemment avec Blender sont maintenant disponibles sur extensions.blender.org."
+msgid "Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com."
+msgstr "Les add-ons livrés précédemment avec Blender sont maintenant disponibles sur extensions.vishwakarmaindustries.com."
 
 
 msgid "Missing Add-ons"

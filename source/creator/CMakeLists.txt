@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2006 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -315,7 +315,7 @@ if(WITH_PYTHON_MODULE)
   if(APPLE)
     set_target_properties(blender PROPERTIES MACOSX_BUNDLE TRUE)
     if(WITH_BLENDER_THUMBNAILER)
-      set_target_properties(blender-thumbnailer PROPERTIES MACOSX_BUNDLE TRUE)
+      set_target_properties(vreal-thumbnailer PROPERTIES MACOSX_BUNDLE TRUE)
     endif()
   endif()
 
@@ -338,7 +338,7 @@ else()
   endif()
   if(WIN32)
     add_executable(blender-launcher WIN32
-      blender_launcher_win32.c
+      vreal_launcher_win32.c
       ${CMAKE_SOURCE_DIR}/release/windows/icons/winblender.rc
     )
     if(NOT WITH_WINDOWS_EXTERNAL_MANIFEST)
@@ -431,7 +431,7 @@ elseif(APPLE)
   # Skip re-linking on CPACK / install.
   set_target_properties(blender PROPERTIES BUILD_WITH_INSTALL_RPATH true)
   if(WITH_BLENDER_THUMBNAILER)
-    set_target_properties(blender-thumbnailer PROPERTIES BUILD_WITH_INSTALL_RPATH true)
+    set_target_properties(vreal-thumbnailer PROPERTIES BUILD_WITH_INSTALL_RPATH true)
   endif()
 endif()
 
@@ -737,7 +737,7 @@ if(UNIX AND NOT APPLE)
 
     if(WITH_BLENDER_THUMBNAILER)
       install(
-        TARGETS blender-thumbnailer
+        TARGETS vreal-thumbnailer
         DESTINATION "."
       )
     endif()
@@ -801,7 +801,7 @@ file(REMOVE ${CMAKE_BINARY_DIR}/bin/lib/libglapi.so.0.0.0)\n
     )
     if(WITH_BLENDER_THUMBNAILER)
       install(
-        TARGETS blender-thumbnailer
+        TARGETS vreal-thumbnailer
         DESTINATION "./bin"
       )
     endif()
@@ -985,13 +985,13 @@ file(REMOVE ${CMAKE_BINARY_DIR}/bin/lib/libglapi.so.0.0.0)\n
       # are active.
       get_filename_component(PYTHON_EXECUTABLE_NAME_ONLY ${PYTHON_EXECUTABLE} NAME)
       configure_file(
-        ${CMAKE_SOURCE_DIR}/release/freedesktop/scripts/blender-system-info.sh.in
-        ${CMAKE_BINARY_DIR}/release/freedesktop/scripts/blender-system-info.sh
+        ${CMAKE_SOURCE_DIR}/release/freedesktop/scripts/vreal-system-info.sh.in
+        ${CMAKE_BINARY_DIR}/release/freedesktop/scripts/vreal-system-info.sh
         @ONLY
       )
       unset(PYTHON_EXECUTABLE_NAME_ONLY)
       install(
-        PROGRAMS ${CMAKE_BINARY_DIR}/release/freedesktop/scripts/blender-system-info.sh
+        PROGRAMS ${CMAKE_BINARY_DIR}/release/freedesktop/scripts/vreal-system-info.sh
         DESTINATION "."
       )
     endif()
@@ -1628,8 +1628,8 @@ elseif(APPLE)
   )
 
   if(WITH_BLENDER_THUMBNAILER)
-    set(OSX_THUMBNAILER_SOURCEDIR ${OSX_APP_SOURCEDIR}/Contents/PlugIns/blender-thumbnailer.appex)
-    set_target_properties(blender-thumbnailer PROPERTIES
+    set(OSX_THUMBNAILER_SOURCEDIR ${OSX_APP_SOURCEDIR}/Contents/PlugIns/vreal-thumbnailer.appex)
+    set_target_properties(vreal-thumbnailer PROPERTIES
       BUNDLE_EXTENSION appex
       MACOSX_BUNDLE_INFO_PLIST ${OSX_THUMBNAILER_SOURCEDIR}/Contents/Info.plist
       MACOSX_BUNDLE_SHORT_VERSION_STRING "${BLENDER_VERSION}.${BLENDER_VERSION_PATCH}"
@@ -1672,7 +1672,7 @@ elseif(APPLE)
 
   if(WITH_BLENDER_THUMBNAILER)
     install(
-      TARGETS blender-thumbnailer
+      TARGETS vreal-thumbnailer
       DESTINATION "./Blender.app/Contents/PlugIns"
     )
   endif()
@@ -1725,13 +1725,13 @@ elseif(APPLE)
   if(NOT WITH_PYTHON_MODULE AND WITH_PYTHON AND WITH_PYTHON_INSTALL)
     get_filename_component(PYTHON_EXECUTABLE_NAME_ONLY ${PYTHON_EXECUTABLE} NAME)
     configure_file(
-      ${CMAKE_SOURCE_DIR}/release/darwin/scripts/blender-system-info.sh.in
-      ${CMAKE_BINARY_DIR}/release/darwin/scripts/blender-system-info.sh
+      ${CMAKE_SOURCE_DIR}/release/darwin/scripts/vreal-system-info.sh.in
+      ${CMAKE_BINARY_DIR}/release/darwin/scripts/vreal-system-info.sh
       @ONLY
     )
     unset(PYTHON_EXECUTABLE_NAME_ONLY)
     install(
-      PROGRAMS ${CMAKE_BINARY_DIR}/release/darwin/scripts/blender-system-info.sh
+      PROGRAMS ${CMAKE_BINARY_DIR}/release/darwin/scripts/vreal-system-info.sh
       DESTINATION "Blender.app/Contents/Resources"
     )
   endif()

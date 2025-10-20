@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -69,8 +69,8 @@ CHECKER_IGNORE_PREFIX = [
 
 CHECKER_EXCLUDE_SOURCE_FILES = set(os.path.join(*f.split("/")) for f in (
     # Skip parsing these large (mostly data files).
-    "source/blender/editors/space_text/text_format_pov.cc",
-    "source/blender/editors/space_text/text_format_pov_ini.cc",
+    "source/vreal/editors/space_text/text_format_pov.cc",
+    "source/vreal/editors/space_text/text_format_pov_ini.cc",
 ))
 
 

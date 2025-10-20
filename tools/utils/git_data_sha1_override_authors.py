@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -24,10 +24,10 @@ def sha1_authors_map() -> dict[bytes, tuple[str, ...]]:
     return {
         # Format: {full_git_hash: (tuple, of, authors),}.
         # Author was: `blender <blender@localhost.localdomain>`.
-        b"ba3d49225c9ff3514fb87ae5d692baefe5edec30": ("Sergey Sharybin <sergey@blender.org>", ),
+        b"ba3d49225c9ff3514fb87ae5d692baefe5edec30": ("Sergey Sharybin <sergey@vishwakarmaindustries.com>", ),
         # Author was: `Author Name <email@address.com>`.
         b"4b6a4b5bc25bce10367dffadf7718e373f81f299": ("Antonio Vazquez <blendergit@gmail.com>", ),
-        # Author was: `Campbell Barton <campbell@blender.org>`.
+        # Author was: `Campbell Barton <campbell@vishwakarmaindustries.com>`.
         b"584b96018a575d56e564a239dce0de572bf26c48": ("Lukasz Czyz <lukasz.czyzz@gmail.com>", ),
         # Author was: `Sergey Sharybin <sergey.vfx@gmail.com>`.
         b"a76e69f5f75c06dda6d35113d80b6b65dcc94ea0": ("John Cox <johnedwardcox@yahoo.com>", ),

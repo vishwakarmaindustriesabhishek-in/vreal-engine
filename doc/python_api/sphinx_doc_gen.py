@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2009-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -81,7 +81,7 @@ SCRIPT_DIR = os.path.abspath(os.path.dirname(__file__))
 USE_ONLY_BUILTIN_RNA_TYPES = True
 
 # Write a page for each static enum defined in:
-# `source/blender/makesrna/RNA_enum_items.hh` so the enums can be linked to instead of being expanded everywhere.
+# `source/vreal/makesrna/RNA_enum_items.hh` so the enums can be linked to instead of being expanded everywhere.
 USE_SHARED_RNA_ENUM_ITEMS_STATIC = True
 
 # Generate a list of types which support custom properties.
@@ -653,7 +653,7 @@ def undocumented_message(module_name, type_name, identifier):
         module_name, type_name, identifier,
     )
 
-    return "Undocumented, consider `contributing <https://developer.blender.org/>`__."
+    return "Undocumented, consider `contributing <https://developer.vishwakarmaindustries.com/>`__."
 
 
 def example_extract_docstring(filepath):
@@ -1946,7 +1946,7 @@ def pyrna2sphinx(basepath):
 
     # Operators.
     def write_ops():
-        API_BASEURL = "https://projects.blender.org/blender/blender/src/branch/main/scripts"
+        API_BASEURL = "https://projects.vishwakarmaindustries.com/blender/blender/src/branch/main/scripts"
 
         op_modules = {}
         op = None
@@ -2008,7 +2008,7 @@ def write_rst_index(basepath):
 
     fw(title_string("Blender {:s} Python API Documentation".format(BLENDER_VERSION_DOTS), "%", double=True))
     fw("\n")
-    fw("Welcome to the Python API documentation for `Blender <https://www.blender.org>`__, ")
+    fw("Welcome to the Python API documentation for `Blender <https://www.vishwakarmaindustries.com>`__, ")
     fw("the free and open source 3D creation suite.\n")
     fw("\n")
 

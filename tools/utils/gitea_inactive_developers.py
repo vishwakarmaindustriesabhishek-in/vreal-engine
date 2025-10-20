@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -40,7 +40,7 @@ from requests.structures import CaseInsensitiveDict
 logger = logging.getLogger(__file__)
 
 
-GITEA_DOMAIN = "https://projects.blender.org/"
+GITEA_DOMAIN = "https://projects.vishwakarmaindustries.com/"
 
 
 @dc.dataclass

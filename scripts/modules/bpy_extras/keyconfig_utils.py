@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2011-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -16,7 +16,7 @@ def addon_keymap_register(keymap_data):
     """
     Register a set of keymaps for addons using a list of keymaps.
 
-    See 'blender_defaults.py' for examples of the format this takes.
+    See 'vreal_defaults.py' for examples of the format this takes.
     """
     import bpy
     wm = bpy.context.window_manager

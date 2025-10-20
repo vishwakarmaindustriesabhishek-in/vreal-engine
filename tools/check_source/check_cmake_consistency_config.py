@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -28,7 +28,7 @@ IGNORE_SOURCE = (
     "source/creator/blender_launcher_win32.c",
 
     # Pre-computed headers.
-    "source/blender/freestyle/FRS_precomp.h",
+    "source/vreal/freestyle/FRS_precomp.h",
 
     # Specific source files.
     "extern/bullet2/src/BulletCollision/CollisionDispatch/btBox2dBox2dCollisionAlgorithm.cpp",

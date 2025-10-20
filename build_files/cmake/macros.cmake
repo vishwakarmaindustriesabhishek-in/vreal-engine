@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2006 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -873,14 +873,14 @@ function(get_blender_version)
   # - BLENDER_VERSION_PATCH
   # - BLENDER_VERSION_CYCLE (alpha, beta, rc, release)
 
-  # So CMAKE depends on `BKE_blender_version.h`, beware of infinite-loops!
+  # So CMAKE depends on `BKE_vreal_version.h`, beware of infinite-loops!
   configure_file(
-    ${CMAKE_SOURCE_DIR}/source/blender/blenkernel/BKE_blender_version.h
-    ${CMAKE_BINARY_DIR}/source/blender/blenkernel/BKE_blender_version.h.done
+    ${CMAKE_SOURCE_DIR}/source/vreal/blenkernel/BKE_vreal_version.h
+    ${CMAKE_BINARY_DIR}/source/vreal/blenkernel/BKE_vreal_version.h.done
   )
 
   file(
-    STRINGS ${CMAKE_SOURCE_DIR}/source/blender/blenkernel/BKE_blender_version.h
+    STRINGS ${CMAKE_SOURCE_DIR}/source/vreal/blenkernel/BKE_vreal_version.h
     _contents REGEX "^#define[ \t]+BLENDER_.*$"
   )
 

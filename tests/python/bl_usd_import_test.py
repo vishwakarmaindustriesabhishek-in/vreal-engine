@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2021-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -1481,7 +1481,7 @@ class USDImportTest(AbstractUSDTest):
                                     for d in blender_mesh[i].data.attributes["position"].data]
                 blender_vel_data = [self.round_vector(d.vector)
                                     for d in blender_mesh[i].data.attributes["velocity"].data]
-                blender_test_data = [round(d.value, 5) for d in blender_mesh[i].data.attributes["test"].data]
+                vreal_test_data = [round(d.value, 5) for d in blender_mesh[i].data.attributes["test"].data]
                 usd_pos_data = [self.round_vector(d) for d in usd_mesh[i].GetPointsAttr().Get(frame)]
                 usd_vel_data = [self.round_vector(d) for d in usd_mesh[i].GetVelocitiesAttr().Get(frame)]
                 usd_test_data = [round(d, 5) for d in UsdGeom.PrimvarsAPI(usd_mesh[i]).GetPrimvar("test").Get(frame)]
@@ -1495,7 +1495,7 @@ class USDImportTest(AbstractUSDTest):
                     usd_vel_data,
                     f"Frame {frame}: {blender_mesh[i].name} velocities do not match")
                 self.assertEqual(
-                    blender_test_data,
+                    vreal_test_data,
                     usd_test_data,
                     f"Frame {frame}: {blender_mesh[i].name} test attributes do not match")
 
@@ -1537,7 +1537,7 @@ class USDImportTest(AbstractUSDTest):
                 blender_vel_data = [self.round_vector(d.vector)
                                     for d in blender_pointclouds[i].data.attributes["velocity"].data]
                 blender_radius_data = [round(d.value, 5) for d in blender_pointclouds[i].data.attributes["radius"].data]
-                blender_test_data = [round(d.value, 5) for d in blender_pointclouds[i].data.attributes["test"].data]
+                vreal_test_data = [round(d.value, 5) for d in blender_pointclouds[i].data.attributes["test"].data]
                 usd_pos_data = [self.round_vector(d) for d in usd_points[i].GetPointsAttr().Get(frame)]
                 usd_vel_data = [self.round_vector(d) for d in usd_points[i].GetVelocitiesAttr().Get(frame)]
                 usd_radius_data = [round(d / 2, 5) for d in usd_points[i].GetWidthsAttr().Get(frame)]
@@ -1557,7 +1557,7 @@ class USDImportTest(AbstractUSDTest):
                     usd_radius_data,
                     f"Frame {frame}: {name} radii do not match")
                 self.assertEqual(
-                    blender_test_data,
+                    vreal_test_data,
                     usd_test_data,
                     f"Frame {frame}: {name} test attributes do not match")
 
@@ -1599,7 +1599,7 @@ class USDImportTest(AbstractUSDTest):
                 blender_vel_data = [self.round_vector(d.vector)
                                     for d in blender_curves[i].data.attributes["velocity"].data]
                 blender_radius_data = [round(d.value, 5) for d in blender_curves[i].data.attributes["radius"].data]
-                blender_test_data = [round(d.value, 5) for d in blender_curves[i].data.attributes["test"].data]
+                vreal_test_data = [round(d.value, 5) for d in blender_curves[i].data.attributes["test"].data]
                 usd_pos_data = [self.round_vector(d) for d in usd_curves[i].GetPointsAttr().Get(frame)]
                 usd_vel_data = [self.round_vector(d) for d in usd_curves[i].GetVelocitiesAttr().Get(frame)]
                 usd_radius_data = [round(d / 2, 5) for d in usd_curves[i].GetWidthsAttr().Get(frame)]
@@ -1619,7 +1619,7 @@ class USDImportTest(AbstractUSDTest):
                     usd_radius_data,
                     f"Frame {frame}: {name} radii do not match")
                 self.assertEqual(
-                    blender_test_data,
+                    vreal_test_data,
                     usd_test_data,
                     f"Frame {frame}: {name} test attributes do not match")
 

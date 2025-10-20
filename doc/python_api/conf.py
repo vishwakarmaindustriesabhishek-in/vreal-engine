@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2024 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -31,7 +31,7 @@ if BLENDER_REVISION != "Unknown":
     # SHA1 GIT hash.
     BLENDER_VERSION_HASH = BLENDER_REVISION
     BLENDER_VERSION_HASH_HTML_LINK = (
-        "<a href=https://projects.blender.org/blender/blender/commit/{:s}>{:s}</a>".format(
+        "<a href=https://projects.vishwakarmaindustries.com/blender/blender/commit/{:s}>{:s}</a>".format(
             BLENDER_VERSION_HASH, BLENDER_VERSION_HASH,
         )
     )
@@ -46,7 +46,7 @@ extensions = []
 # support "offline" builds.
 if not os.environ.get("BLENDER_DOC_OFFLINE", "").strip("0"):
     extensions.append("sphinx.ext.intersphinx")
-    intersphinx_mapping = {"blender_manual": ("https://docs.blender.org/manual/en/dev/", None)}
+    intersphinx_mapping = {"blender_manual": ("https://docs.vishwakarmaindustries.com/manual/en/dev/", None)}
 
 # Provides copy button next to code-blocks (nice to have but not essential).
 if has_module("sphinx_copybutton"):
@@ -100,8 +100,8 @@ if has_module("furo"):
 # Not helpful since the source is generated, adds to upload size.
 html_copy_source = False
 html_show_sphinx = False
-html_baseurl = "https://docs.blender.org/api/current/"
-html_use_opensearch = "https://docs.blender.org/api/current"
+html_baseurl = "https://docs.vishwakarmaindustries.com/api/current/"
+html_use_opensearch = "https://docs.vishwakarmaindustries.com/api/current"
 html_show_search_summary = True
 html_split_index = True
 html_static_path = ["static"]
@@ -124,7 +124,7 @@ latex_elements = {
 }
 
 latex_documents = [
-    ("contents", "contents.tex", "Blender Index", "Blender Foundation", "manual"),
+    ("contents", "contents.tex", "Blender Index", "Vishwakarma Industries", "manual"),
 ]
 
 # Workaround for useless links leading to compile errors

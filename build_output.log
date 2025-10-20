@@ -1,0 +1,1036 @@
+==================================================
+vReal Engine - Complete Build Script
+==================================================
+
+Cleaning old build...
+Configuring vReal Engine...
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Looking for malloc_stats
+-- Looking for malloc_stats - found
+-- Looking for feenableexcept
+-- Looking for feenableexcept - not found
+-- Looking for include file execinfo.h
+-- Looking for include file execinfo.h - found
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+-- Performing Test SUPPORT_NEON_BUILD
+-- Performing Test SUPPORT_NEON_BUILD - Failed
+-- Performing Test SUPPORT_SSE42_BUILD
+-- Performing Test SUPPORT_SSE42_BUILD - Success
+-- Unable to find LIBDIR: "". system libraries may be used (disable WITH_LIBS_PRECOMPILED to suppress this message).
+-- WITH_LIBS_PRECOMPILED is disabled, setting WITH_CPU_CHECK=OFF
+-- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+-- Found Zstd: /usr/lib/x86_64-linux-gnu/libzstd.so  
+-- Found Epoxy: /usr/lib/x86_64-linux-gnu/libepoxy.so  
+-- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.5.1")  
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+-- Checking for module 'vulkan'
+--   Found vulkan, version 1.3.275
+-- Checking for module 'shaderc'
+--   Found shaderc, version 2023.8.1
+-- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.13.2") 
+-- Looking for FT_CONFIG_OPTION_USE_BROTLI
+-- Looking for FT_CONFIG_OPTION_USE_BROTLI - found
+-- Found PythonLibsUnix: /usr/lib/x86_64-linux-gnu/libpython3.12.so  
+-- #define OPENEXR_VERSION_STRING "3.1.5"
+-- Found OpenEXR: /usr/lib/x86_64-linux-gnu/libIex-3_1.so;/usr/lib/x86_64-linux-gnu/libOpenEXR-3_1.so;/usr/lib/x86_64-linux-gnu/libOpenEXRCore-3_1.so;/usr/lib/x86_64-linux-gnu/libIlmThread-3_1.so;/usr/lib/x86_64-linux-gnu/libImath-3_1.so  
+-- Found OpenJPEG: /usr/lib/x86_64-linux-gnu/libopenjp2.so  
+-- Could NOT find OpenAL (missing: OPENAL_LIBRARY OPENAL_INCLUDE_DIR) 
+-- OpenAL not found, disabling WITH_OPENAL
+-- Found SndFile: /usr/lib/x86_64-linux-gnu/libsndfile.so  
+CMake Warning at build_files/cmake/Modules/FindFFmpeg.cmake:66 (message):
+  Could NOT find FFmpeg AVCODEC.
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:324 (find_package)
+  CMakeLists.txt:1575 (include)
+
+
+CMake Warning at build_files/cmake/Modules/FindFFmpeg.cmake:66 (message):
+  Could NOT find FFmpeg AVDEVICE.
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:324 (find_package)
+  CMakeLists.txt:1575 (include)
+
+
+CMake Warning at build_files/cmake/Modules/FindFFmpeg.cmake:66 (message):
+  Could NOT find FFmpeg AVFILTER.
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:324 (find_package)
+  CMakeLists.txt:1575 (include)
+
+
+CMake Warning at build_files/cmake/Modules/FindFFmpeg.cmake:66 (message):
+  Could NOT find FFmpeg AVFORMAT.
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:324 (find_package)
+  CMakeLists.txt:1575 (include)
+
+
+CMake Warning at build_files/cmake/Modules/FindFFmpeg.cmake:66 (message):
+  Could NOT find FFmpeg AVUTIL.
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:324 (find_package)
+  CMakeLists.txt:1575 (include)
+
+
+CMake Warning at build_files/cmake/Modules/FindFFmpeg.cmake:66 (message):
+  Could NOT find FFmpeg SWSCALE.
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:324 (find_package)
+  CMakeLists.txt:1575 (include)
+
+
+CMake Warning at build_files/cmake/Modules/FindFFmpeg.cmake:66 (message):
+  Could NOT find FFmpeg SWRESAMPLE.
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:324 (find_package)
+  CMakeLists.txt:1575 (include)
+
+
+-- Could NOT find FFmpeg (missing: _ffmpeg_LIBRARIES _ffmpeg_INCLUDE_DIR) 
+-- FFmpeg not found, disabling WITH_CODEC_FFMPEG
+-- Found Fftw3: /usr/lib/x86_64-linux-gnu/libfftw3f.so  
+-- Could NOT find JeMalloc (missing: JEMALLOC_LIBRARY JEMALLOC_INCLUDE_DIR) 
+-- JeMalloc not found, disabling WITH_MEM_JEMALLOC
+-- Could NOT find Spacenav (missing: SPACENAV_LIBRARY SPACENAV_INCLUDE_DIR) 
+-- SpaceNav not found, disabling WITH_INPUT_NDOF
+-- Could NOT find OSL (missing: OSL_LIBRARIES OSL_INCLUDE_DIRS OSL_COMPILER) (Required is at least version "1.13.4")
+-- OSL not found, disabling WITH_CYCLES_OSL
+-- Could NOT find OpenVDB (missing: OPENVDB_LIBRARY OPENVDB_INCLUDE_DIR) 
+-- OpenVDB not found, disabling WITH_OPENVDB
+-- Could NOT find NanoVDB (missing: NANOVDB_INCLUDE_DIR) 
+-- NanoVDB not found, disabling WITH_NANOVDB
+-- USD not found, disabling WITH_USD
+-- Hydra not found, disabling WITH_HYDRA
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found suitable version "1.83.0", minimum required is "1.48")  
+-- Found PugiXML: /usr/lib/x86_64-linux-gnu/libpugixml.so  
+-- Found WebP: /usr/lib/x86_64-linux-gnu/libwebp.so;/usr/lib/x86_64-linux-gnu/libwebpmux.so;/usr/lib/x86_64-linux-gnu/libwebpdemux.so;/usr/lib/x86_64-linux-gnu/libsharpyuv.so  
+-- Found OpenImageIO: /usr/lib/x86_64-linux-gnu/libOpenImageIO.so;/usr/lib/x86_64-linux-gnu/libOpenImageIO_Util.so  
+-- Could NOT find OpenImageDenoise (missing: OPENIMAGEDENOISE_LIBRARY OPENIMAGEDENOISE_INCLUDE_DIR) 
+-- OpenImageDenoise not found, disabling WITH_OPENIMAGEDENOISE
+-- Could NOT find OpenSubdiv (missing: _opensubdiv_LIBRARIES OPENSUBDIV_INCLUDE_DIR) 
+-- OpenSubdiv not found, disabling WITH_OPENSUBDIV
+CMake Warning at build_files/cmake/platform/platform_unix.cmake:110 (find_package):
+  Could not find a configuration file for package "TBB" that is compatible
+  with requested version "2021.13.0".
+
+  The following configuration files were considered but not accepted:
+
+    /usr/lib/x86_64-linux-gnu/cmake/TBB/TBBConfig.cmake, version: 2021.11.0
+    /lib/x86_64-linux-gnu/cmake/TBB/TBBConfig.cmake, version: 2021.11.0
+
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:547 (find_package_wrapper)
+  CMakeLists.txt:1575 (include)
+
+
+-- TBB not found, disabling WITH_TBB
+-- Could NOT find XR_OpenXR_SDK (missing: XR_OPENXR_SDK_LOADER_LIBRARY XR_OPENXR_SDK_INCLUDE_DIR) 
+-- OpenXR-SDK not found, disabling WITH_XR_OPENXR
+-- Could NOT find GMP (missing: GMP_LIBRARY GMPXX_LIBRARY GMP_INCLUDE_DIR GMPXX_INCLUDE_DIR) 
+-- GMP not found, disabling WITH_GMP
+-- Found Potrace: /usr/lib/x86_64-linux-gnu/libpotrace.so  
+-- Could NOT find Haru (missing: HARU_LIBRARY HARU_INCLUDE_DIR) 
+-- Haru not found, disabling WITH_HARU
+CMake Warning at build_files/cmake/platform/platform_unix.cmake:582 (find_package):
+  By not providing "Findmanifold.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "manifold",
+  but CMake did not find one.
+
+  Could not find a package configuration file provided by "manifold" with any
+  of the following names:
+
+    manifoldConfig.cmake
+    manifold-config.cmake
+
+  Add the installation prefix of "manifold" to CMAKE_PREFIX_PATH or set
+  "manifold_DIR" to a directory containing one of the above files.  If
+  "manifold" provides a separate development package or SDK, be sure it has
+  been installed.
+Call Stack (most recent call first):
+  CMakeLists.txt:1575 (include)
+
+
+-- MANIFOLD not found, disabling WITH_MANIFOLD
+-- Checking for module 'rubberband'
+--   Package 'rubberband', required by 'virtual:world', not found
+-- Rubberband not found, disabling WITH_RUBBERBAND
+CMake Warning at build_files/cmake/platform/platform_unix.cmake:110 (find_package):
+  By not providing "Findopenpgl.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "openpgl", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "openpgl" with any
+  of the following names:
+
+    openpglConfig.cmake
+    openpgl-config.cmake
+
+  Add the installation prefix of "openpgl" to CMAKE_PREFIX_PATH or set
+  "openpgl_DIR" to a directory containing one of the above files.  If
+  "openpgl" provides a separate development package or SDK, be sure it has
+  been installed.
+Call Stack (most recent call first):
+  build_files/cmake/platform/platform_unix.cmake:603 (find_package_wrapper)
+  CMakeLists.txt:1575 (include)
+
+
+-- OpenPGL not found, disabling WITH_CYCLES_PATH_GUIDING
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found Jack: /usr/lib/x86_64-linux-gnu/libjack.so  
+-- Found Pulse: /usr/lib/x86_64-linux-gnu/libpulse.so  
+-- Checking for module 'libpipewire-0.3>=1.1.0'
+--   Package 'libpipewire-0.3', required by 'virtual:world', not found
+-- PipeWire not found, disabling WITH_PIPEWIRE
+-- Checking for module 'xkbcommon'
+--   Found xkbcommon, version 1.6.0
+-- Checking for module 'wayland-client>=1.12'
+--   Found wayland-client, version 1.22.0
+-- Checking for module 'wayland-egl'
+--   Found wayland-egl, version 18.1.0
+-- Checking for module 'wayland-scanner'
+--   Found wayland-scanner, version 1.22.0
+-- Checking for module 'wayland-cursor'
+--   Found wayland-cursor, version 1.22.0
+-- Checking for module 'wayland-protocols>=1.31'
+--   Package 'wayland-protocols', required by 'virtual:world', not found
+-- wayland-protocols not found, disabling WITH_GHOST_WAYLAND
+-- Found X11: /usr/include   
+-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- Performing Test ATOMIC_OPS_WITH_LIBATOMIC
+-- Performing Test ATOMIC_OPS_WITH_LIBATOMIC - Success
+-- SSE42 SIMD instructions enabled
+-- Performing Test C_WARN_ALL
+-- Performing Test C_WARN_ALL - Success
+-- Performing Test C_WARN_ERROR_IMPLICIT_FUNCTION_DECLARATION
+-- Performing Test C_WARN_ERROR_IMPLICIT_FUNCTION_DECLARATION - Success
+-- Performing Test C_WARN_STRICT_PROTOTYPES
+-- Performing Test C_WARN_STRICT_PROTOTYPES - Success
+-- Performing Test C_WARN_ERROR_RETURN_TYPE
+-- Performing Test C_WARN_ERROR_RETURN_TYPE - Success
+-- Performing Test C_WARN_ERROR_VLA
+-- Performing Test C_WARN_ERROR_VLA - Success
+-- Performing Test C_WARN_MISSING_PROTOTYPES
+-- Performing Test C_WARN_MISSING_PROTOTYPES - Success
+-- Performing Test C_WARN_NO_CHAR_SUBSCRIPTS
+-- Performing Test C_WARN_NO_CHAR_SUBSCRIPTS - Success
+-- Performing Test C_WARN_NO_UNKNOWN_PRAGMAS
+-- Performing Test C_WARN_NO_UNKNOWN_PRAGMAS - Success
+-- Performing Test C_WARN_POINTER_ARITH
+-- Performing Test C_WARN_POINTER_ARITH - Success
+-- Performing Test C_WARN_UNUSED_PARAMETER
+-- Performing Test C_WARN_UNUSED_PARAMETER - Success
+-- Performing Test C_WARN_WRITE_STRINGS
+-- Performing Test C_WARN_WRITE_STRINGS - Success
+-- Performing Test C_WARN_LOGICAL_OP
+-- Performing Test C_WARN_LOGICAL_OP - Success
+-- Performing Test C_WARN_UNDEF
+-- Performing Test C_WARN_UNDEF - Success
+-- Performing Test C_WARN_INIT_SELF
+-- Performing Test C_WARN_INIT_SELF - Success
+-- Performing Test C_WARN_MISSING_INCLUDE_DIRS
+-- Performing Test C_WARN_MISSING_INCLUDE_DIRS - Success
+-- Performing Test C_WARN_NO_DIV_BY_ZERO
+-- Performing Test C_WARN_NO_DIV_BY_ZERO - Success
+-- Performing Test C_WARN_TYPE_LIMITS
+-- Performing Test C_WARN_TYPE_LIMITS - Success
+-- Performing Test C_WARN_FORMAT_SIGN
+-- Performing Test C_WARN_FORMAT_SIGN - Success
+-- Performing Test C_WARN_RESTRICT
+-- Performing Test C_WARN_RESTRICT - Success
+-- Performing Test C_WARN_NO_STRINGOP_OVERREAD
+-- Performing Test C_WARN_NO_STRINGOP_OVERREAD - Success
+-- Performing Test C_WARN_NO_STRINGOP_OVERFLOW
+-- Performing Test C_WARN_NO_STRINGOP_OVERFLOW - Success
+-- Performing Test C_WARN_NO_NULL
+-- Performing Test C_WARN_NO_NULL - Success
+-- Performing Test C_WARN_ABSOLUTE_VALUE
+-- Performing Test C_WARN_ABSOLUTE_VALUE - Success
+-- Performing Test C_WARN_UNINITIALIZED
+-- Performing Test C_WARN_UNINITIALIZED - Success
+-- Performing Test C_WARN_REDUNDANT_DECLS
+-- Performing Test C_WARN_REDUNDANT_DECLS - Success
+-- Performing Test C_WARN_SHADOW
+-- Performing Test C_WARN_SHADOW - Success
+-- Performing Test C_WARN_IMPLICIT_FALLTHROUGH
+-- Performing Test C_WARN_IMPLICIT_FALLTHROUGH - Success
+-- Performing Test C_WARN_NO_ERROR_UNUSED_BUT_SET_VARIABLE
+-- Performing Test C_WARN_NO_ERROR_UNUSED_BUT_SET_VARIABLE - Success
+-- Performing Test CXX_WARN_UNINITIALIZED
+-- Performing Test CXX_WARN_UNINITIALIZED - Success
+-- Performing Test CXX_WARN_REDUNDANT_DECLS
+-- Performing Test CXX_WARN_REDUNDANT_DECLS - Success
+-- Performing Test CXX_WARN_ALL
+-- Performing Test CXX_WARN_ALL - Success
+-- Performing Test CXX_WARN_NO_INVALID_OFFSETOF
+-- Performing Test CXX_WARN_NO_INVALID_OFFSETOF - Success
+-- Performing Test CXX_WARN_NO_SIGN_COMPARE
+-- Performing Test CXX_WARN_NO_SIGN_COMPARE - Success
+-- Performing Test CXX_WARN_LOGICAL_OP
+-- Performing Test CXX_WARN_LOGICAL_OP - Success
+-- Performing Test CXX_WARN_INIT_SELF
+-- Performing Test CXX_WARN_INIT_SELF - Success
+-- Performing Test CXX_WARN_MISSING_INCLUDE_DIRS
+-- Performing Test CXX_WARN_MISSING_INCLUDE_DIRS - Success
+-- Performing Test CXX_WARN_NO_DIV_BY_ZERO
+-- Performing Test CXX_WARN_NO_DIV_BY_ZERO - Success
+-- Performing Test CXX_WARN_TYPE_LIMITS
+-- Performing Test CXX_WARN_TYPE_LIMITS - Success
+-- Performing Test CXX_WARN_ERROR_RETURN_TYPE
+-- Performing Test CXX_WARN_ERROR_RETURN_TYPE - Success
+-- Performing Test CXX_WARN_NO_CHAR_SUBSCRIPTS
+-- Performing Test CXX_WARN_NO_CHAR_SUBSCRIPTS - Success
+-- Performing Test CXX_WARN_NO_UNKNOWN_PRAGMAS
+-- Performing Test CXX_WARN_NO_UNKNOWN_PRAGMAS - Success
+-- Performing Test CXX_WARN_POINTER_ARITH
+-- Performing Test CXX_WARN_POINTER_ARITH - Success
+-- Performing Test CXX_WARN_UNUSED_PARAMETER
+-- Performing Test CXX_WARN_UNUSED_PARAMETER - Success
+-- Performing Test CXX_WARN_WRITE_STRINGS
+-- Performing Test CXX_WARN_WRITE_STRINGS - Success
+-- Performing Test CXX_WARN_UNDEF
+-- Performing Test CXX_WARN_UNDEF - Success
+-- Performing Test CXX_WARN_COMMA_SUBSCRIPT
+-- Performing Test CXX_WARN_COMMA_SUBSCRIPT - Success
+-- Performing Test CXX_WARN_FORMAT_SIGN
+-- Performing Test CXX_WARN_FORMAT_SIGN - Success
+-- Performing Test CXX_WARN_RESTRICT
+-- Performing Test CXX_WARN_RESTRICT - Success
+-- Performing Test CXX_WARN_NO_SUGGEST_OVERRIDE
+-- Performing Test CXX_WARN_NO_SUGGEST_OVERRIDE - Success
+-- Performing Test CXX_WARN_NO_STRINGOP_OVERREAD
+-- Performing Test CXX_WARN_NO_STRINGOP_OVERREAD - Success
+-- Performing Test CXX_WARN_NO_STRINGOP_OVERFLOW
+-- Performing Test CXX_WARN_NO_STRINGOP_OVERFLOW - Success
+-- Performing Test CXX_WARN_IMPLICIT_FALLTHROUGH
+-- Performing Test CXX_WARN_IMPLICIT_FALLTHROUGH - Success
+-- Performing Test CXX_WARN_MISSING_DECLARATIONS
+-- Performing Test CXX_WARN_MISSING_DECLARATIONS - Success
+-- Performing Test C_WARN_NO_DEPRECATED_DECLARATIONS
+-- Performing Test C_WARN_NO_DEPRECATED_DECLARATIONS - Success
+-- Performing Test C_WARN_NO_UNUSED_PARAMETER
+-- Performing Test C_WARN_NO_UNUSED_PARAMETER - Success
+-- Performing Test C_WARN_NO_UNUSED_FUNCTION
+-- Performing Test C_WARN_NO_UNUSED_FUNCTION - Success
+-- Performing Test C_WARN_NO_TYPE_LIMITS
+-- Performing Test C_WARN_NO_TYPE_LIMITS - Success
+-- Performing Test C_WARN_NO_INT_IN_BOOL_CONTEXT
+-- Performing Test C_WARN_NO_INT_IN_BOOL_CONTEXT - Success
+-- Performing Test C_WARN_NO_FORMAT
+-- Performing Test C_WARN_NO_FORMAT - Success
+-- Performing Test C_WARN_NO_SWITCH
+-- Performing Test C_WARN_NO_SWITCH - Success
+-- Performing Test C_WARN_NO_UNUSED_VARIABLE
+-- Performing Test C_WARN_NO_UNUSED_VARIABLE - Success
+-- Performing Test C_WARN_NO_IMPLICIT_FALLTHROUGH
+-- Performing Test C_WARN_NO_IMPLICIT_FALLTHROUGH - Success
+-- Performing Test CXX_WARN_NO_CLASS_MEMACCESS
+-- Performing Test CXX_WARN_NO_CLASS_MEMACCESS - Success
+-- Performing Test CXX_WARN_NO_COMMENT
+-- Performing Test CXX_WARN_NO_COMMENT - Success
+-- Performing Test CXX_WARN_NO_UNUSED_TYPEDEFS
+-- Performing Test CXX_WARN_NO_UNUSED_TYPEDEFS - Success
+-- Performing Test CXX_WARN_NO_UNUSED_VARIABLE
+-- Performing Test CXX_WARN_NO_UNUSED_VARIABLE - Success
+-- Performing Test CXX_WARN_NO_UNINITIALIZED
+-- Performing Test CXX_WARN_NO_UNINITIALIZED - Success
+-- Performing Test CXX_WARN_NO_REORDER
+-- Performing Test CXX_WARN_NO_REORDER - Success
+-- numpy found at '/usr/lib/python3/dist-packages'
+-- numpy include files found at '/usr/lib/python3/dist-packages/numpy/core/include'
+-- requests found at '/usr/lib/python3/dist-packages'
+CMake Warning at build_files/cmake/macros.cmake:1161 (message):
+  Python package 'zstandard' path could not be found in:
+
+  '/usr/lib/python3.12/site-packages/zstandard',
+  '/usr/lib/python3/site-packages/zstandard',
+  '/usr/lib/python3.12/dist-packages/zstandard',
+  '/usr/lib/python3/dist-packages/zstandard',
+  '/usr/lib/python3.12/vendor-packages/zstandard',
+  '/usr/lib/python3/vendor-packages/zstandard',
+
+  The 'WITH_PYTHON_INSTALL_ZSTANDARD' option will be ignored when installing
+  Python.
+
+  The build will be usable, only add-ons that depend on this package won't be
+  functional.
+Call Stack (most recent call first):
+  CMakeLists.txt:2613 (find_python_package)
+
+
+-- Performing Test C_MACRO_PREFIX_MAP
+-- Performing Test C_MACRO_PREFIX_MAP - Success
+-- Performing Test CXX_MACRO_PREFIX_MAP
+-- Performing Test CXX_MACRO_PREFIX_MAP - Success
+-- Performing Test CXX_HAS_SSE42
+-- Performing Test CXX_HAS_SSE42 - Success
+-- Performing Test CXX_HAS_AVX2
+-- Performing Test CXX_HAS_AVX2 - Success
+-- Could NOT find OptiX (missing: OPTIX_INCLUDE_DIR) (Required is at least version "8.0.0")
+-- OptiX not found, disabling WITH_CYCLES_DEVICE_OPTIX
+-- Performing Test _has_no_error_unused_macros
+-- Performing Test _has_no_error_unused_macros - Success
+-- Performing Test _has_cxxflag_float_conversion
+-- Performing Test _has_cxxflag_float_conversion - Success
+-- Performing Test _has_cxxflag_double_promotion
+-- Performing Test _has_cxxflag_double_promotion - Success
+-- Finding Python Module File: certifi/cacert.pem
+CMake Warning at source/vreal/python/intern/CMakeLists.txt:169 (message):
+  Unable to find "certifi/cacert.pem" within "/usr/lib", this build will not
+  be able to use bundled certificates with the "ssl" module!
+
+
+-- Tests: Using Python executable: /usr/bin/python3.12
+-- Tests: Disabling render tests, missing oiiotool
+-- RPM Build Not Found (rpmbuild). RPM generation will not be available
+-- C Compiler:   "GNU"
+-- C++ Compiler: "GNU"
+-- 
+vReal Engine Configuration
+===========================
+
+  Build Options:
+  - WITH_ALEMBIC                    OFF
+  - WITH_BULLET                     ON
+  - WITH_CLANG                      OFF
+  - WITH_CYCLES                     ON
+  - WITH_FFTW3                      ON
+  - WITH_FREESTYLE                  ON
+  - WITH_GMP                        OFF
+  - WITH_HARU                       OFF
+  - WITH_IK_ITASC                   ON
+  - WITH_IK_SOLVER                  ON
+  - WITH_INPUT_NDOF                 OFF
+  - WITH_INPUT_IME                  ON
+  - WITH_INTERNATIONAL              ON
+  - WITH_MANIFOLD                   OFF
+  - WITH_OPENCOLORIO                OFF
+  - WITH_OPENIMAGEDENOISE           OFF
+  - WITH_OPENSUBDIV                 OFF
+  - WITH_OPENVDB                    OFF
+  - WITH_POTRACE                    ON
+  - WITH_PUGIXML                    ON
+  - WITH_QUADRIFLOW                 ON
+  - WITH_TBB                        OFF
+  - WITH_USD                        OFF
+  - WITH_MATERIALX                  OFF
+  - WITH_XR_OPENXR                  OFF
+
+  Compiler Options:
+  - WITH_BUILDINFO                  ON
+  - WITH_OPTIMIZED_BUILD_TOOLS      ON
+
+  System Options:
+  - WITH_INSTALL_PORTABLE           ON
+  - WITH_MEM_JEMALLOC               OFF
+  - WITH_MEM_VALGRIND               OFF
+
+  GHOST Options:
+  - WITH_GHOST_DEBUG                OFF
+  - WITH_GHOST_SDL                  OFF
+  - WITH_GHOST_X11                  ON
+  - WITH_GHOST_WAYLAND              OFF
+  - WITH_GHOST_XDND                 ON
+  - WITH_X11_XFIXES                 ON
+  - WITH_X11_XINPUT                 ON
+
+  Image Formats:
+  - WITH_IMAGE_CINEON               ON
+  - WITH_IMAGE_OPENEXR              ON
+  - WITH_IMAGE_OPENJPEG             ON
+
+  Audio:
+  - WITH_AUDASPACE                  ON
+  - WITH_RUBBERBAND                 OFF
+  - WITH_CODEC_FFMPEG               OFF
+  - WITH_CODEC_SNDFILE              ON
+  - WITH_COREAUDIO                  OFF
+  - WITH_JACK                       ON
+  - WITH_JACK_DYNLOAD               OFF
+  - WITH_OPENAL                     OFF
+  - WITH_PULSEAUDIO                 ON
+  - WITH_PULSEAUDIO_DYNLOAD         OFF
+  - WITH_SDL                        OFF
+  - WITH_WASAPI                     OFF
+
+  Python:
+  - WITH_PYTHON_INSTALL             ON
+  - WITH_PYTHON_INSTALL_NUMPY       ON
+  - WITH_PYTHON_INSTALL_ZSTANDARD   OFF
+  - WITH_PYTHON_MODULE              OFF
+  - WITH_PYTHON_SAFETY              OFF
+
+  Modifiers:
+  - WITH_MOD_FLUID                  ON
+  - WITH_MOD_OCEANSIM               ON
+  - WITH_MOD_REMESH                 ON
+
+  Rendering:
+  - WITH_HYDRA                      OFF
+
+  Rendering (Cycles):
+  - WITH_CYCLES_OSL                 OFF
+  - WITH_CYCLES_EMBREE              OFF
+  - WITH_CYCLES_PATH_GUIDING        OFF
+  - WITH_CYCLES_DEVICE_OPTIX        ON
+  - WITH_CYCLES_DEVICE_CUDA         ON
+  - WITH_CYCLES_CUDA_BINARIES       OFF
+  - WITH_CYCLES_DEVICE_ONEAPI       OFF
+  - WITH_CYCLES_ONEAPI_BINARIES     OFF
+  - WITH_CYCLES_DEVICE_HIP          ON
+  - WITH_CYCLES_HIP_BINARIES        OFF
+  - WITH_CYCLES_DEVICE_HIPRT        OFF
+
+  
+-- Configuring done (21.0s)
+-- Generating done (4.4s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    WITH_FLUID
+    WITH_OPENCOLLADA
+
+
+-- Build files have been written to: /home/vishwakarma/blender/build
+
+Configuration complete! Starting build...
+This will take 30-90 minutes...
+
+[  0%] Building CXX object intern/clog/CMakeFiles/bf_intern_clog.dir/clog.cc.o
+[  0%] Built target bf_intern_atomic
+[  0%] Building CXX object source/vreal/gpu/glsl_preprocess/CMakeFiles/glsl_preprocess.dir/glsl_preprocess.cc.o
+[  0%] Building CXX object source/vreal/datatoc/CMakeFiles/datatoc.dir/datatoc.cc.o
+[  0%] Building CXX object extern/fmtlib/CMakeFiles/extern_fmtlib.dir/src/format.cc.o
+[  0%] Linking CXX static library ../../lib/libbf_intern_clog.a
+[  0%] Linking CXX executable ../../../bin/datatoc
+[  0%] Built target bf_intern_clog
+[  0%] Built target datatoc
+[  0%] Building CXX object intern/guardedalloc/CMakeFiles/bf_intern_guardedalloc.dir/intern/leak_detector.cc.o
+[  0%] Building CXX object intern/guardedalloc/CMakeFiles/bf_intern_guardedalloc.dir/intern/mallocn.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/BLI_assert.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/BLI_ghash.cc.o
+[  0%] Building CXX object intern/guardedalloc/CMakeFiles/bf_intern_guardedalloc.dir/intern/mallocn_guarded_impl.cc.o
+[  0%] Building CXX object intern/guardedalloc/CMakeFiles/bf_intern_guardedalloc.dir/intern/mallocn_lockfree_impl.cc.o
+[  0%] Building CXX object intern/guardedalloc/CMakeFiles/bf_intern_guardedalloc.dir/intern/memory_usage.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/BLI_ghash_utils.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/BLI_linklist.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/BLI_memarena.cc.o
+[  0%] Linking CXX static library ../../lib/libbf_intern_guardedalloc.a
+[  0%] Built target bf_intern_guardedalloc
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/autotrack.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/BLI_mempool.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/listbase.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/string.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/hash_mm2a.cc.o
+[  0%] Linking CXX static library ../../lib/libextern_fmtlib.a
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/gsqueue.cc.o
+[  0%] Built target extern_fmtlib
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/threads.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/camera_intrinsics.cc.o
+[  0%] Building CXX object source/vreal/makesdna/intern/CMakeFiles/bf_dna_blenlib.dir/__/__/blenlib/intern/time.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/detector.cc.o
+[  0%] Linking CXX static library ../../../../lib/libbf_dna_blenlib.a
+[  0%] Built target bf_dna_blenlib
+[  0%] Built target bf_intern_mikktspace
+[  0%] Building CXX object intern/eigen/CMakeFiles/bf_intern_eigen.dir/intern/eigenvalues.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/frame_accessor.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/homography.cc.o
+[  0%] Building CXX object intern/sky/CMakeFiles/bf_intern_sky.dir/source/sky_single_scattering.cpp.o
+[  0%] Building CXX object intern/sky/CMakeFiles/bf_intern_sky.dir/source/sky_multiple_scattering.cpp.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/image.cc.o
+[  0%] Building CXX object intern/sky/CMakeFiles/bf_intern_sky.dir/source/sky_hosek.cpp.o
+[  0%] Linking CXX static library ../../lib/libbf_intern_sky.a
+[  0%] Built target bf_intern_sky
+[  0%] Building CXX object intern/audaspace/CMakeFiles/bf_intern_audaspace.dir/intern/AUD_Set.cpp.o
+[  0%] Building CXX object intern/audaspace/CMakeFiles/bf_intern_audaspace.dir/intern/AUD_PyInit.cpp.o
+[  0%] Linking CXX static library ../../lib/libbf_intern_audaspace.a
+[  0%] Built target bf_intern_audaspace
+[  0%] Building CXX object intern/eigen/CMakeFiles/bf_intern_eigen.dir/intern/linear_solver.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/logging.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/reconstruction.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/track_region.cc.o
+[  0%] Linking CXX executable ../../../../bin/glsl_preprocess
+[  0%] Built target glsl_preprocess
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/tracks.cc.o
+[  0%] Building CXX object intern/eigen/CMakeFiles/bf_intern_eigen.dir/intern/matrix.cc.o
+[  0%] Building CXX object intern/eigen/CMakeFiles/bf_intern_eigen.dir/intern/svd.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/intern/tracksN.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/autotrack/autotrack.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/autotrack/predict_tracks.cc.o
+[  0%] Building CXX object intern/dualcon/CMakeFiles/bf_intern_dualcon.dir/intern/manifold_table.cpp.o
+[  0%] Building CXX object intern/dualcon/CMakeFiles/bf_intern_dualcon.dir/intern/marching_cubes_table.cpp.o
+[  0%] Building CXX object intern/dualcon/CMakeFiles/bf_intern_dualcon.dir/intern/octree.cpp.o
+[  0%] Building CXX object intern/iksolver/CMakeFiles/bf_intern_iksolver.dir/intern/IK_QJacobian.cpp.o
+[  0%] Linking CXX static library ../../lib/libbf_intern_eigen.a
+[  0%] Built target bf_intern_eigen
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/autotrack/tracks.cc.o
+[  0%] Building CXX object intern/dualcon/CMakeFiles/bf_intern_dualcon.dir/intern/Projections.cpp.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/base/aligned_malloc.cc.o
+[  0%] Building CXX object intern/dualcon/CMakeFiles/bf_intern_dualcon.dir/intern/dualcon_c_api.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/Armature.cpp.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/image/array_nd.cc.o
+[  0%] Linking CXX static library ../../lib/libbf_intern_dualcon.a
+[  0%] Built target bf_intern_dualcon
+[  0%] Building CXX object intern/iksolver/CMakeFiles/bf_intern_iksolver.dir/intern/IK_QJacobianSolver.cpp.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/image/convolve.cc.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/Cache.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/ConstraintSet.cpp.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/multiview/conditioning.cc.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/multiview/euclidean_resection.cc.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/ControlledObject.cpp.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/multiview/fundamental.cc.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/CopyPose.cpp.o
+[  0%] Building CXX object intern/iksolver/CMakeFiles/bf_intern_iksolver.dir/intern/IK_QSegment.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/Distance.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/FixedObject.cpp.o
+[  0%] Building CXX object intern/iksolver/CMakeFiles/bf_intern_iksolver.dir/intern/IK_QTask.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/MovingFrame.cpp.o
+[  0%] Building CXX object intern/iksolver/CMakeFiles/bf_intern_iksolver.dir/intern/IK_Solver.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/Scene.cpp.o
+[  0%] Linking CXX static library ../../lib/libbf_intern_iksolver.a
+[  0%] Built target bf_intern_iksolver
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/octree.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/UncontrolledObject.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/bvh.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/WDLSSolver.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/bvh2.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/binning.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/WSDLSSolver.cpp.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/device.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/build.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/WorldObject.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/eigen_types.cpp.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/multiview/homography.cc.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/denoise.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/chain.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/embree.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/hiprt.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/multi.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/chainfksolverpos_recursive.cpp.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/graphics_interop.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/node.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/chainjnttojacsolver.cpp.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/kernel.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/frameacc.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/optix.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/sort.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/frames.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/frames_io.cpp.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/memory.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/framevel.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/inertia.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/split.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/jacobian.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/jntarray.cpp.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/queue.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/jntarrayacc.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/jntarrayvel.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/joint.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/kinfam_io.cpp.o
+[  0%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/multiview/panography.cc.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cpu/device.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/segment.cpp.o
+[  0%] Building CXX object intern/cycles/bvh/CMakeFiles/cycles_bvh.dir/unaligned.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/tree.cpp.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cpu/device_impl.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/treefksolverpos_recursive.cpp.o
+[  0%] Linking CXX static library ../../../lib/libcycles_bvh.a
+[  0%] Built target cycles_bvh
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cpu/kernel.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/treejnttojacsolver.cpp.o
+[  0%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/utilities/error_stack.cpp.o
+[  0%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cuda/device.cpp.o
+[  1%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/utilities/utility.cpp.o
+[  1%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cuda/device_impl.cpp.o
+[  1%] Building CXX object intern/itasc/CMakeFiles/bf_intern_itasc.dir/kdl/utilities/utility_io.cpp.o
+[  1%] Linking CXX static library ../../lib/libbf_intern_itasc.a
+[  1%] Built target bf_intern_itasc
+[  1%] Building CXX object intern/cycles/graph/CMakeFiles/cycles_graph.dir/node.cpp.o
+[  1%] Building CXX object intern/cycles/graph/CMakeFiles/cycles_graph.dir/node_type.cpp.o
+[  1%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/multiview/panography_kernel.cc.o
+[  1%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cuda/graphics_interop.cpp.o
+[  1%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/adaptive_sampling.cpp.o
+[  1%] Building CXX object intern/cycles/graph/CMakeFiles/cycles_graph.dir/node_xml.cpp.o
+[  1%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/denoiser.cpp.o
+[  1%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cuda/kernel.cpp.o
+[  1%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/multiview/projection.cc.o
+[  1%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/denoiser_gpu.cpp.o
+[  1%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cuda/queue.cpp.o
+[  1%] Linking CXX static library ../../../lib/libcycles_graph.a
+[  1%] Built target cycles_graph
+[  1%] Building CXX object intern/cycles/kernel/CMakeFiles/zstd_compress.dir/__/cmake/zstd_compress.cpp.o
+[  2%] Linking CXX executable ../../../bin/zstd_compress
+[  2%] Built target zstd_compress
+[  2%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/denoiser_oidn.cpp.o
+[  2%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/denoiser_oidn_gpu.cpp.o
+[  2%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/multiview/triangulation.cc.o
+[  2%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/cuda/util.cpp.o
+[  2%] Building CXX object intern/cycles/kernel/CMakeFiles/cycles_kernel.dir/device/cpu/globals.cpp.o
+[  2%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/denoiser_optix.cpp.o
+[  2%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/path_trace.cpp.o
+[  2%] Building CXX object intern/cycles/kernel/CMakeFiles/cycles_kernel.dir/device/cpu/kernel.cpp.o
+[  2%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/hip/device.cpp.o
+[  2%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/numeric/numeric.cc.o
+In file included from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/device/cpu/kernel_arch_impl.h:22,
+                 from /home/vishwakarma/blender/intern/cycles/kernel/device/cpu/kernel.cpp:50:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/state_flow.h: In function ‘ccl::IntegratorShadowStateCPU* ccl::integrator_shadow_path_init(KernelGlobals, IntegratorState, DeviceKernel, bool)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/state_flow.h:226:19: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  226 |     KernelGlobals kg, IntegratorState state, const DeviceKernel next_kernel, const bool is_ao)
+      |     ~~~~~~~~~~~~~~^~
+In file included from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/intersect_closest.h:9,
+                 from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/init_from_bake.h:12,
+                 from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/device/cpu/kernel_arch_impl.h:26:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘bool ccl::calculate_ris_target(GuidingRISSample*, float)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:42:80: warning: unused parameter ‘ris_sample’ [-Wunused-parameter]
+   42 | ccl_device_forceinline bool calculate_ris_target(ccl_private GuidingRISSample *ris_sample,
+      |                                                              ~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:43:74: warning: unused parameter ‘guiding_sampling_prob’ [-Wunused-parameter]
+   43 |                                                  const ccl_private float guiding_sampling_prob)
+      |                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_surface_segment(KernelGlobals, IntegratorState, const ShaderData*)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:84:74: warning: unused parameter ‘kg’ [-Wunused-parameter]
+   84 | ccl_device_forceinline void guiding_record_surface_segment(KernelGlobals kg,
+      |                                                            ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:85:76: warning: unused parameter ‘state’ [-Wunused-parameter]
+   85 |                                                            IntegratorState state,
+      |                                                            ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:86:90: warning: unused parameter ‘sd’ [-Wunused-parameter]
+   86 |                                                            const ccl_private ShaderData *sd)
+      |                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_surface_bounce(KernelGlobals, IntegratorState, Spectrum, float, float3, float3, float2, float)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:110:73: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  110 | ccl_device_forceinline void guiding_record_surface_bounce(KernelGlobals kg,
+      |                                                           ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:111:75: warning: unused parameter ‘state’ [-Wunused-parameter]
+  111 |                                                           IntegratorState state,
+      |                                                           ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:112:74: warning: unused parameter ‘weight’ [-Wunused-parameter]
+  112 |                                                           const Spectrum weight,
+      |                                                           ~~~~~~~~~~~~~~~^~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:113:71: warning: unused parameter ‘pdf’ [-Wunused-parameter]
+  113 |                                                           const float pdf,
+      |                                                           ~~~~~~~~~~~~^~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:114:72: warning: unused parameter ‘N’ [-Wunused-parameter]
+  114 |                                                           const float3 N,
+      |                                                           ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:115:72: warning: unused parameter ‘wo’ [-Wunused-parameter]
+  115 |                                                           const float3 wo,
+      |                                                           ~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:116:72: warning: unused parameter ‘roughness’ [-Wunused-parameter]
+  116 |                                                           const float2 roughness,
+      |                                                           ~~~~~~~~~~~~~^~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:117:71: warning: unused parameter ‘eta’ [-Wunused-parameter]
+  117 |                                                           const float eta)
+      |                                                           ~~~~~~~~~~~~^~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_surface_emission(KernelGlobals, IntegratorState, Spectrum, float)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:146:75: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  146 | ccl_device_forceinline void guiding_record_surface_emission(KernelGlobals kg,
+      |                                                             ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:147:77: warning: unused parameter ‘state’ [-Wunused-parameter]
+  147 |                                                             IntegratorState state,
+      |                                                             ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:148:76: warning: unused parameter ‘Le’ [-Wunused-parameter]
+  148 |                                                             const Spectrum Le,
+      |                                                             ~~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:149:73: warning: unused parameter ‘mis_weight’ [-Wunused-parameter]
+  149 |                                                             const float mis_weight)
+      |                                                             ~~~~~~~~~~~~^~~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_bssrdf_segment(KernelGlobals, IntegratorState, float3, float3)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:171:73: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  171 | ccl_device_forceinline void guiding_record_bssrdf_segment(KernelGlobals kg,
+      |                                                           ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:172:75: warning: unused parameter ‘state’ [-Wunused-parameter]
+  172 |                                                           IntegratorState state,
+      |                                                           ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:173:72: warning: unused parameter ‘P’ [-Wunused-parameter]
+  173 |                                                           const float3 P,
+      |                                                           ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:174:72: warning: unused parameter ‘wi’ [-Wunused-parameter]
+  174 |                                                           const float3 wi)
+      |                                                           ~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_bssrdf_weight(KernelGlobals, IntegratorState, Spectrum, Spectrum)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:199:72: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  199 | ccl_device_forceinline void guiding_record_bssrdf_weight(KernelGlobals kg,
+      |                                                          ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:200:74: warning: unused parameter ‘state’ [-Wunused-parameter]
+  200 |                                                          IntegratorState state,
+      |                                                          ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:201:73: warning: unused parameter ‘weight’ [-Wunused-parameter]
+  201 |                                                          const Spectrum weight,
+      |                                                          ~~~~~~~~~~~~~~~^~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:202:73: warning: unused parameter ‘albedo’ [-Wunused-parameter]
+  202 |                                                          const Spectrum albedo)
+      |                                                          ~~~~~~~~~~~~~~~^~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_bssrdf_bounce(KernelGlobals, IntegratorState, float, float3, float3, Spectrum, Spectrum)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:228:72: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  228 | ccl_device_forceinline void guiding_record_bssrdf_bounce(KernelGlobals kg,
+      |                                                          ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:229:74: warning: unused parameter ‘state’ [-Wunused-parameter]
+  229 |                                                          IntegratorState state,
+      |                                                          ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:230:70: warning: unused parameter ‘pdf’ [-Wunused-parameter]
+  230 |                                                          const float pdf,
+      |                                                          ~~~~~~~~~~~~^~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:231:71: warning: unused parameter ‘N’ [-Wunused-parameter]
+  231 |                                                          const float3 N,
+      |                                                          ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:232:71: warning: unused parameter ‘wo’ [-Wunused-parameter]
+  232 |                                                          const float3 wo,
+      |                                                          ~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:233:73: warning: unused parameter ‘weight’ [-Wunused-parameter]
+  233 |                                                          const Spectrum weight,
+      |                                                          ~~~~~~~~~~~~~~~^~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:234:73: warning: unused parameter ‘albedo’ [-Wunused-parameter]
+  234 |                                                          const Spectrum albedo)
+      |                                                          ~~~~~~~~~~~~~~~^~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_volume_segment(KernelGlobals, IntegratorState, float3, float3)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:261:73: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  261 | ccl_device_forceinline void guiding_record_volume_segment(KernelGlobals kg,
+      |                                                           ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:262:75: warning: unused parameter ‘state’ [-Wunused-parameter]
+  262 |                                                           IntegratorState state,
+      |                                                           ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:263:72: warning: unused parameter ‘P’ [-Wunused-parameter]
+  263 |                                                           const float3 P,
+      |                                                           ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:264:72: warning: unused parameter ‘I’ [-Wunused-parameter]
+  264 |                                                           const float3 I)
+      |                                                           ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_volume_bounce(KernelGlobals, IntegratorState, Spectrum, float, float3, float)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:289:72: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  289 | ccl_device_forceinline void guiding_record_volume_bounce(KernelGlobals kg,
+      |                                                          ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:290:74: warning: unused parameter ‘state’ [-Wunused-parameter]
+  290 |                                                          IntegratorState state,
+      |                                                          ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:291:73: warning: unused parameter ‘weight’ [-Wunused-parameter]
+  291 |                                                          const Spectrum weight,
+      |                                                          ~~~~~~~~~~~~~~~^~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:292:70: warning: unused parameter ‘pdf’ [-Wunused-parameter]
+  292 |                                                          const float pdf,
+      |                                                          ~~~~~~~~~~~~^~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:293:71: warning: unused parameter ‘wo’ [-Wunused-parameter]
+  293 |                                                          const float3 wo,
+      |                                                          ~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:294:70: warning: unused parameter ‘roughness’ [-Wunused-parameter]
+  294 |                                                          const float roughness)
+      |                                                          ~~~~~~~~~~~~^~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_volume_transmission(KernelGlobals, IntegratorState, float3)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:322:78: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  322 | ccl_device_forceinline void guiding_record_volume_transmission(KernelGlobals kg,
+      |                                                                ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:323:80: warning: unused parameter ‘state’ [-Wunused-parameter]
+  323 |                                                                IntegratorState state,
+      |                                                                ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:324:77: warning: unused parameter ‘transmittance_weight’ [-Wunused-parameter]
+  324 |                                                                const float3 transmittance_weight)
+      |                                                                ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_volume_emission(KernelGlobals, IntegratorState, Spectrum)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:352:74: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  352 | ccl_device_forceinline void guiding_record_volume_emission(KernelGlobals kg,
+      |                                                            ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:353:76: warning: unused parameter ‘state’ [-Wunused-parameter]
+  353 |                                                            IntegratorState state,
+      |                                                            ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:354:75: warning: unused parameter ‘Le’ [-Wunused-parameter]
+  354 |                                                            const Spectrum Le)
+      |                                                            ~~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_light_surface_segment(KernelGlobals, IntegratorState, const Intersection*)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:379:19: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  379 |     KernelGlobals kg, IntegratorState state, const ccl_private Intersection *ccl_restrict isect)
+      |     ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:379:39: warning: unused parameter ‘state’ [-Wunused-parameter]
+  379 |     KernelGlobals kg, IntegratorState state, const ccl_private Intersection *ccl_restrict isect)
+      |                       ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:379:91: warning: unused parameter ‘isect’ [-Wunused-parameter]
+  379 |     KernelGlobals kg, IntegratorState state, const ccl_private Intersection *ccl_restrict isect)
+      |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_background(KernelGlobals, IntegratorState, Spectrum, float)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:413:69: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  413 | ccl_device_forceinline void guiding_record_background(KernelGlobals kg,
+      |                                                       ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:414:71: warning: unused parameter ‘state’ [-Wunused-parameter]
+  414 |                                                       IntegratorState state,
+      |                                                       ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:415:70: warning: unused parameter ‘L’ [-Wunused-parameter]
+  415 |                                                       const Spectrum L,
+      |                                                       ~~~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:416:67: warning: unused parameter ‘mis_weight’ [-Wunused-parameter]
+  416 |                                                       const float mis_weight)
+      |                                                       ~~~~~~~~~~~~^~~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_direct_light(KernelGlobals, IntegratorShadowState)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:443:71: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  443 | ccl_device_forceinline void guiding_record_direct_light(KernelGlobals kg,
+      |                                                         ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:444:79: warning: unused parameter ‘state’ [-Wunused-parameter]
+  444 |                                                         IntegratorShadowState state)
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_record_continuation_probability(KernelGlobals, IntegratorState, float)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:478:19: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  478 |     KernelGlobals kg, IntegratorState state, const float continuation_probability)
+      |     ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:478:39: warning: unused parameter ‘state’ [-Wunused-parameter]
+  478 |     KernelGlobals kg, IntegratorState state, const float continuation_probability)
+      |                       ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:478:58: warning: unused parameter ‘continuation_probability’ [-Wunused-parameter]
+  478 |     KernelGlobals kg, IntegratorState state, const float continuation_probability)
+      |                                              ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘void ccl::guiding_write_debug_passes(KernelGlobals, IntegratorState, const ShaderData*, float*)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:498:70: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  498 | ccl_device_forceinline void guiding_write_debug_passes(KernelGlobals kg,
+      |                                                        ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:499:72: warning: unused parameter ‘state’ [-Wunused-parameter]
+  499 |                                                        IntegratorState state,
+      |                                                        ~~~~~~~~~~~~~~~~^~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:500:86: warning: unused parameter ‘sd’ [-Wunused-parameter]
+  500 |                                                        const ccl_private ShaderData *sd,
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:502:60: warning: unused parameter ‘render_buffer’ [-Wunused-parameter]
+  501 |                                                        ccl_global float *ccl_restrict
+      |                                                                   ~~~~~~~~~~~~~~~~~~~
+  502 |                                                            render_buffer)
+      |                                                            ^~~~~~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘bool ccl::guiding_bsdf_init(KernelGlobals, float3, float3, float&)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:549:61: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  549 | ccl_device_forceinline bool guiding_bsdf_init(KernelGlobals kg,
+      |                                               ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:550:60: warning: unused parameter ‘P’ [-Wunused-parameter]
+  550 |                                               const float3 P,
+      |                                               ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:551:60: warning: unused parameter ‘N’ [-Wunused-parameter]
+  551 |                                               const float3 N,
+      |                                               ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:552:66: warning: unused parameter ‘rand’ [-Wunused-parameter]
+  552 |                                               ccl_private float &rand)
+      |                                                           ~~~~~~~^~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘float ccl::guiding_bsdf_sample(KernelGlobals, float2, float3*)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:563:64: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  563 | ccl_device_forceinline float guiding_bsdf_sample(KernelGlobals kg,
+      |                                                  ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:564:63: warning: unused parameter ‘rand_bsdf’ [-Wunused-parameter]
+  564 |                                                  const float2 rand_bsdf,
+      |                                                  ~~~~~~~~~~~~~^~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:565:70: warning: unused parameter ‘wo’ [-Wunused-parameter]
+  565 |                                                  ccl_private float3 *wo)
+      |                                                              ~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘float ccl::guiding_bsdf_pdf(KernelGlobals, float3)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:578:61: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  578 | ccl_device_forceinline float guiding_bsdf_pdf(KernelGlobals kg, const float3 wo)
+      |                                               ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:578:78: warning: unused parameter ‘wo’ [-Wunused-parameter]
+  578 | ccl_device_forceinline float guiding_bsdf_pdf(KernelGlobals kg, const float3 wo)
+      |                                                                 ~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘float ccl::guiding_surface_incoming_radiance_pdf(KernelGlobals, float3)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:587:82: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  587 | ccl_device_forceinline float guiding_surface_incoming_radiance_pdf(KernelGlobals kg,
+      |                                                                    ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:588:81: warning: unused parameter ‘wo’ [-Wunused-parameter]
+  588 |                                                                    const float3 wo)
+      |                                                                    ~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘bool ccl::guiding_phase_init(KernelGlobals, float3, float3, float, float&)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:600:19: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  600 |     KernelGlobals kg, const float3 P, const float3 D, const float g, ccl_private float &rand)
+      |     ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:600:36: warning: unused parameter ‘P’ [-Wunused-parameter]
+  600 |     KernelGlobals kg, const float3 P, const float3 D, const float g, ccl_private float &rand)
+      |                       ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:600:52: warning: unused parameter ‘D’ [-Wunused-parameter]
+  600 |     KernelGlobals kg, const float3 P, const float3 D, const float g, ccl_private float &rand)
+      |                                       ~~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:600:67: warning: unused parameter ‘g’ [-Wunused-parameter]
+  600 |     KernelGlobals kg, const float3 P, const float3 D, const float g, ccl_private float &rand)
+      |                                                       ~~~~~~~~~~~~^
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:600:89: warning: unused parameter ‘rand’ [-Wunused-parameter]
+  600 |     KernelGlobals kg, const float3 P, const float3 D, const float g, ccl_private float &rand)
+      |                                                                                  ~~~~~~~^~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘float ccl::guiding_phase_sample(KernelGlobals, float2, float3*)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:617:65: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  617 | ccl_device_forceinline float guiding_phase_sample(KernelGlobals kg,
+      |                                                   ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:618:64: warning: unused parameter ‘rand_phase’ [-Wunused-parameter]
+  618 |                                                   const float2 rand_phase,
+      |                                                   ~~~~~~~~~~~~~^~~~~~~~~~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:619:71: warning: unused parameter ‘wo’ [-Wunused-parameter]
+  619 |                                                   ccl_private float3 *wo)
+      |                                                               ~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h: In function ‘float ccl::guiding_phase_pdf(KernelGlobals, float3)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:632:62: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  632 | ccl_device_forceinline float guiding_phase_pdf(KernelGlobals kg, const float3 wo)
+      |                                                ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/guiding.h:632:79: warning: unused parameter ‘wo’ [-Wunused-parameter]
+  632 | ccl_device_forceinline float guiding_phase_pdf(KernelGlobals kg, const float3 wo)
+      |                                                                  ~~~~~~~~~~~~~^~
+In file included from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/shade_surface.h:8,
+                 from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/intersect_dedicated_light.h:10,
+                 from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/megakernel.h:8,
+                 from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/device/cpu/kernel_arch_impl.h:27:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/surface_shader.h: In function ‘float ccl::surface_shader_bsdf_eval(KernelGlobals, IntegratorState, ShaderData*, float3, BsdfEval*, uint)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/surface_shader.h:366:46: warning: unused parameter ‘state’ [-Wunused-parameter]
+  366 |                              IntegratorState state,
+      |                              ~~~~~~~~~~~~~~~~^~~~~
+In file included from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/shade_volume.h:16,
+                 from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/shade_shadow.h:8,
+                 from /home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/megakernel.h:15:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/volume_shader.h: In function ‘float ccl::volume_shader_phase_eval(KernelGlobals, IntegratorState, const ShaderData*, const ShaderVolumePhases*, float3, BsdfEval*, uint)’:
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/volume_shader.h:229:57: warning: unused parameter ‘kg’ [-Wunused-parameter]
+  229 | ccl_device float volume_shader_phase_eval(KernelGlobals kg,
+      |                                           ~~~~~~~~~~~~~~^~
+/home/vishwakarma/blender/intern/cycles/kernel/../kernel/integrator/volume_shader.h:230:59: warning: unused parameter ‘state’ [-Wunused-parameter]
+  230 |                                           IntegratorState state,
+      |                                           ~~~~~~~~~~~~~~~~^~~~~
+[  2%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/numeric/poly.cc.o
+[  2%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/simple_pipeline/bundle.cc.o
+[  2%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/hip/device_impl.cpp.o
+[  2%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/tile.cpp.o
+[  2%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/pass_accessor.cpp.o
+[  2%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/simple_pipeline/camera_intrinsics.cc.o
+[  2%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/hip/graphics_interop.cpp.o
+[  2%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/pass_accessor_cpu.cpp.o
+[  2%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/simple_pipeline/detect.cc.o
+[  2%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/hip/kernel.cpp.o
+[  2%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/pass_accessor_gpu.cpp.o
+[  2%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/simple_pipeline/distortion_models.cc.o
+[  2%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/hip/queue.cpp.o
+[  3%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/path_trace_display.cpp.o
+[  3%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/hip/util.cpp.o
+[  3%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/simple_pipeline/initialize_reconstruction.cc.o
+[  3%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/path_trace_tile.cpp.o
+[  3%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/hiprt/device_impl.cpp.o
+[  3%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/hiprt/queue.cpp.o
+[  3%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/dummy/device.cpp.o
+[  3%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/path_trace_work.cpp.o
+[  3%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/simple_pipeline/intersect.cc.o
+[  3%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/multi/device.cpp.o
+[  3%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/path_trace_work_cpu.cpp.o
+[  3%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/optix/device.cpp.o
+[  3%] Building CXX object intern/cycles/integrator/CMakeFiles/cycles_integrator.dir/path_trace_work_gpu.cpp.o
+[  3%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/optix/device_impl.cpp.o
+[  3%] Building CXX object intern/cycles/device/CMakeFiles/cycles_device.dir/optix/queue.cpp.o
+[  3%] Linking CXX static library ../../../lib/libcycles_device.a
+[  3%] Built target cycles_device
+[  3%] Building CXX object intern/libmv/CMakeFiles/bf_intern_libmv.dir/libmv/simple_pipeline/keyframe_selection.cc.o

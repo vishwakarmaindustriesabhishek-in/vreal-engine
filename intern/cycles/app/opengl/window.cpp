@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2011-2022 Blender Foundation
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0 */
 
@@ -120,7 +120,7 @@ void window_display_help()
   const string info = string("Cycles Renderer ") + CYCLES_VERSION_STRING;
 
   window_display_text(x1 + 20, y2 - 20, info.c_str());
-  window_display_text(x1 + 20, y2 - 40, "(C) 2011-2016 Blender Foundation");
+  window_display_text(x1 + 20, y2 - 40, "(C) 2011-2016 Vishwakarma Industries");
   window_display_text(x1 + 20, y2 - 80, "Controls:");
   window_display_text(x1 + 20, y2 - 100, "h:  Info/Help");
   window_display_text(x1 + 20, y2 - 120, "r:  Reset");

@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -78,12 +78,12 @@ from collections.abc import (
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 
 # This directory is in the local repository.
-REPO_LOCAL_PRIVATE_DIR = ".blender_ext"
+REPO_LOCAL_PRIVATE_DIR = ".vreal_ext"
 # Locate inside `REPO_LOCAL_PRIVATE_DIR`.
 REPO_LOCAL_PRIVATE_LOCK = "index.lock"
 
 PKG_REPO_LIST_FILENAME = "index.json"
-PKG_MANIFEST_FILENAME_TOML = "blender_manifest.toml"
+PKG_MANIFEST_FILENAME_TOML = "vreal_manifest.toml"
 PKG_EXT = ".zip"
 
 # Components to use when creating temporary directory.
@@ -198,7 +198,7 @@ def rmtree_with_fallback_or_error(
         remove_file: bool = True,
         remove_link: bool = True,
 ) -> str | None:
-    from .cli.blender_ext import rmtree_with_fallback_or_error as fn
+    from .cli.vreal_ext import rmtree_with_fallback_or_error as fn
     result = fn(
         path,
         remove_file=remove_file,
@@ -208,11 +208,11 @@ def rmtree_with_fallback_or_error(
     return result
 
 
-def blender_ext_cmd(python_args: Sequence[str]) -> Sequence[str]:
+def vreal_ext_cmd(python_args: Sequence[str]) -> Sequence[str]:
     return (
         sys.executable,
         *python_args,
-        os.path.normpath(os.path.join(BASE_DIR, "cli", "blender_ext.py")),
+        os.path.normpath(os.path.join(BASE_DIR, "cli", "vreal_ext.py")),
     )
 
 
@@ -226,7 +226,7 @@ def command_output_from_json_0(
         *,
         python_args: Sequence[str],
 ) -> Generator[InfoItemSeq, bool, None]:
-    cmd = [*blender_ext_cmd(python_args), *args, "--output-type=JSON_0"]
+    cmd = [*vreal_ext_cmd(python_args), *args, "--output-type=JSON_0"]
     # Note that the context-manager isn't used to wait until the process is finished as
     # the function only finishes when `poll()` is not none, it's just use to ensure file-handles
     # are closed before this function exits, this only seems to be a problem on WIN32.
@@ -399,7 +399,7 @@ def repo_index_outdated(directory: str) -> bool:
 
 
 def platform_from_this_system() -> str:
-    from .cli.blender_ext import platform_from_this_system as platform_from_this_system_impl
+    from .cli.vreal_ext import platform_from_this_system as platform_from_this_system_impl
     result = platform_from_this_system_impl()
     assert isinstance(result, str)
     return result
@@ -752,7 +752,7 @@ def pkg_manifest_dict_is_valid_or_error(
 ) -> str | None:
     # Exception! In in general `cli` shouldn't be considered a Python module,
     # it's validation function is handy to reuse.
-    from .cli.blender_ext import pkg_manifest_from_dict_and_validate
+    from .cli.vreal_ext import pkg_manifest_from_dict_and_validate
     assert "id" in data
     result = pkg_manifest_from_dict_and_validate(data, from_repo=from_repo, strict=strict)
     if isinstance(result, str):
@@ -763,7 +763,7 @@ def pkg_manifest_dict_is_valid_or_error(
 def pkg_manifest_dict_from_archive_or_error(
         filepath: str,
 ) -> dict[str, Any] | str:
-    from .cli.blender_ext import pkg_manifest_from_archive_and_validate
+    from .cli.vreal_ext import pkg_manifest_from_archive_and_validate
     result = pkg_manifest_from_archive_and_validate(filepath, strict=False)
     if isinstance(result, str):
         return result
@@ -774,7 +774,7 @@ def pkg_manifest_dict_from_archive_or_error(
 
 
 def pkg_manifest_archive_url_abs_from_remote_url(remote_url: str, archive_url: str) -> str:
-    from .cli.blender_ext import remote_url_has_filename_suffix
+    from .cli.vreal_ext import remote_url_has_filename_suffix
     if archive_url.startswith("./"):
         if remote_url_has_filename_suffix(remote_url):
             # The URL contains the JSON name, strip this off before adding the package name.
@@ -787,12 +787,12 @@ def pkg_manifest_archive_url_abs_from_remote_url(remote_url: str, archive_url: s
 
 
 def pkg_manifest_dict_apply_build_generated_table(manifest_dict: dict[str, Any]) -> None:
-    from .cli.blender_ext import pkg_manifest_dict_apply_build_generated_table as fn
+    from .cli.vreal_ext import pkg_manifest_dict_apply_build_generated_table as fn
     fn(manifest_dict)
 
 
 def pkg_is_legacy_addon(filepath: str) -> bool:
-    from .cli.blender_ext import pkg_is_legacy_addon as pkg_is_legacy_addon_extern
+    from .cli.vreal_ext import pkg_is_legacy_addon as pkg_is_legacy_addon_extern
     result = pkg_is_legacy_addon_extern(filepath)
     assert isinstance(result, bool)
     return result
@@ -817,21 +817,21 @@ def pkg_repo_cache_clear(local_dir: str) -> None:
 
 
 def python_versions_from_wheel_python_tag(python_tag: str) -> set[tuple[int] | tuple[int, int]] | str:
-    from .cli.blender_ext import python_versions_from_wheel_python_tag as fn
+    from .cli.vreal_ext import python_versions_from_wheel_python_tag as fn
     result = fn(python_tag)
     assert isinstance(result, (set, str))
     return result
 
 
 def python_versions_from_wheel_abi_tag(abi_tag: str, *, stable_only: bool) -> set[tuple[int] | tuple[int, int]] | str:
-    from .cli.blender_ext import python_versions_from_wheel_abi_tag as fn
+    from .cli.vreal_ext import python_versions_from_wheel_abi_tag as fn
     result = fn(abi_tag, stable_only=stable_only)
     assert isinstance(result, (set, str))
     return result
 
 
 def python_versions_from_wheels(wheel_files: Sequence[str]) -> set[tuple[int] | tuple[int, int]] | str:
-    from .cli.blender_ext import python_versions_from_wheels as fn
+    from .cli.vreal_ext import python_versions_from_wheels as fn
     result = fn(wheel_files)
     assert isinstance(result, (set, str))
     return result
@@ -1202,7 +1202,7 @@ class PkgBlock_Normalized(NamedTuple):
         )
 
 
-# See similar named tuple: `bl_pkg.cli.blender_ext.PkgManifest`.
+# See similar named tuple: `bl_pkg.cli.vreal_ext.PkgManifest`.
 # This type is loaded from an external source and had it's valued parsed into a known "normalized" state.
 # Some transformation is performed to the purpose of displaying in the UI although this type isn't specifically for UI.
 class PkgManifest_Normalized(NamedTuple):
@@ -1384,7 +1384,7 @@ def repository_filter_skip(
         filter_params: PkgManifest_FilterParams,
         error_fn: Callable[[Exception], None],
 ) -> bool:
-    from .cli.blender_ext import repository_filter_skip as repository_filter_skip_impl
+    from .cli.vreal_ext import repository_filter_skip as repository_filter_skip_impl
     result = repository_filter_skip_impl(
         item,
         filter_blender_version=filter_params.blender_version,
@@ -1408,7 +1408,7 @@ def pkg_manifest_params_compatible_or_error(
         this_python_version: tuple[int, int, int],
         error_fn: Callable[[Exception], None],
 ) -> str | None:
-    from .cli.blender_ext import repository_filter_skip as fn
+    from .cli.vreal_ext import repository_filter_skip as fn
 
     # Weak, create the minimum information for a manifest to be checked against.
     item: dict[str, Any] = {}

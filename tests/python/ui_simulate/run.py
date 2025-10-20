@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2019-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -127,7 +127,7 @@ def _process_test_id_fn(env, args, test_id):
         *shlex.split(args.blender),
         "--enable-event-simulate",
         "--factory-startup",
-        "--python", os.path.join(directory, "run_blender_setup.py"),
+        "--python", os.path.join(directory, "run_vreal_setup.py"),
         "--",
         "--tests", test_id,
         *(("--keep-open",) if args.keep_open else ()),

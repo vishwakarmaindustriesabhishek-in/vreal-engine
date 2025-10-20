@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 __all__ = (
@@ -35,7 +35,7 @@ class ReleaseLogLine:
         self.issue_repo = None
         self.commit_id = None
         self.commit_repo = None
-        base_url = "https://projects.blender.org"
+        base_url = "https://projects.vishwakarmaindustries.com"
         try:
             issue_tokens = items[1].strip().split("#")
             if len(issue_tokens[0]) > 0:
@@ -117,7 +117,7 @@ def extract_release_notes(version: str, issue: str):
     3. based on the associated issue or commit retrieves the title of the log
        line.
     """
-    base_url = "https://projects.blender.org/api/v1/repos"
+    base_url = "https://projects.vishwakarmaindustries.com/api/v1/repos"
     issues_url = base_url + "/blender/blender/issues/"
     headers = {'accept': 'application/json'}
 

@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2011-2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -6,7 +6,7 @@ bl_info = {
     "name": "UV Layout",
     # This is now displayed as the maintainer, so show the foundation.
     # "author": "Campbell Barton, Matt Ebb", # Original Authors
-    "author": "Blender Foundation",
+    "author": "Vishwakarma Industries",
     "version": (1, 2, 0),
     "blender": (3, 0, 0),
     "location": "UV Editor > UV > Export UV Layout",

@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2013-2023 Blender Authors
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: GPL-2.0-or-later */
 
@@ -23,7 +23,7 @@
 #endif
 
 /* to ensure strict conversions */
-#include "../../source/blender/blenlib/BLI_strict_flags.h"
+#include "../../source/vreal/blenlib/BLI_strict_flags.h"
 
 #include "atomic_ops.h"
 #include "mallocn_intern.hh"

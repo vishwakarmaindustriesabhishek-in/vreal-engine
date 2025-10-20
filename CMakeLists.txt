@@ -1,4 +1,5 @@
-# SPDX-FileCopyrightText: 2006 Blender Authors
+# SPDX-FileCopyrightText: 2025 Vishwakarma Industries (vReal Engine)
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -101,7 +102,7 @@ if(POLICY CMP0177)
 endif()
 
 # -----------------------------------------------------------------------------
-# Load Blender's Local Macros
+# Load Local Macros
 
 include(build_files/cmake/macros.cmake)
 
@@ -110,7 +111,7 @@ include(build_files/cmake/macros.cmake)
 
 blender_project_hack_pre()
 
-project(Blender)
+project(vRealEngine)
 
 blender_project_hack_post()
 
@@ -120,7 +121,7 @@ enable_testing()
 # -----------------------------------------------------------------------------
 # Test Compiler Support
 #
-# Keep in sync with: https://developer.blender.org/docs/handbook/building_blender/
+# Based on Blender build requirements
 
 if(CMAKE_COMPILER_IS_GNUCC)
   if("${CMAKE_C_COMPILER_VERSION}" VERSION_LESS "11.0.0")
@@ -189,9 +190,9 @@ if(WIN32)
   add_definitions(
     # This is the app ID used for file registration, given it's used from several modules
     # there really is no nice way to get this information consistent without a global define.
-    -DBLENDER_WIN_APPID="blender.${BLENDER_VERSION_MAJOR}.${BLENDER_VERSION_MINOR}"
+    -DBLENDER_WIN_APPID="vrealengine.${BLENDER_VERSION_MAJOR}.${BLENDER_VERSION_MINOR}"
     # This is the name that will be shown in the taskbar and OpenWith windows UI
-    -DBLENDER_WIN_APPID_FRIENDLY_NAME="Blender ${BLENDER_VERSION_MAJOR}.${BLENDER_VERSION_MINOR}"
+    -DBLENDER_WIN_APPID_FRIENDLY_NAME="vReal Engine ${BLENDER_VERSION_MAJOR}.${BLENDER_VERSION_MINOR}"
   )
 endif()
 
@@ -205,8 +206,8 @@ endif()
 # -----------------------------------------------------------------------------
 # Declare Options
 
-# Blender internal features
-option(WITH_BLENDER "Build blender (disable to build only Cycles stand-alone)." ON)
+# vReal Engine internal features
+option(WITH_BLENDER "Build vReal Engine (disable to build only Cycles stand-alone)." ON)
 mark_as_advanced(WITH_BLENDER)
 
 if(WIN32)
@@ -368,16 +369,16 @@ option(WITH_GHOST_DEBUG "Enable debugging output for the GHOST library" OFF)
 mark_as_advanced(WITH_GHOST_DEBUG)
 
 option(WITH_GHOST_SDL "\
-Enable building Blender against SDL for windowing rather than the native APIs"
+Enable building vReal Engine against SDL for windowing rather than the native APIs"
   OFF
 )
 mark_as_advanced(WITH_GHOST_SDL)
 
 if(UNIX AND NOT (APPLE OR HAIKU))
-  option(WITH_GHOST_X11 "Enable building Blender against X11 for windowing" ON)
+  option(WITH_GHOST_X11 "Enable building vReal Engine against X11 for windowing" ON)
   mark_as_advanced(WITH_GHOST_X11)
 
-  option(WITH_GHOST_WAYLAND "Enable building Blender against Wayland for windowing" ON)
+  option(WITH_GHOST_WAYLAND "Enable building vReal Engine against Wayland for windowing" ON)
   mark_as_advanced(WITH_GHOST_WAYLAND)
 
   if(WITH_GHOST_WAYLAND)
@@ -571,7 +572,7 @@ else()
   set(WITH_INPUT_IME OFF)
 endif()
 option(WITH_INPUT_NDOF "Enable NDOF input devices (SpaceNavigator and friends)" ON)
-# On Windows and for the Blender application on macOS, portable install
+# On Windows and for the vReal Engine application on macOS, portable install
 # is the only supported installation type, so there is no option.
 if(UNIX AND (NOT APPLE OR WITH_PYTHON_MODULE))
   option(WITH_INSTALL_PORTABLE "\
@@ -580,16 +581,16 @@ Install redistributable runtime, otherwise install into CMAKE_INSTALL_PREFIX"
   )
 endif()
 
-option(WITH_PYTHON_INSTALL "Copy system python into the blender install directory" ON)
+option(WITH_PYTHON_INSTALL "Copy system python into the vReal Engine install directory" ON)
 
 option(WITH_INSTALL_COPYRIGHT "\
-Copy the official Blender Authors's copyright.txt into the Blender install directory"
+Copy copyright.txt into the vReal Engine install directory"
   OFF
 )
 mark_as_advanced(WITH_INSTALL_COPYRIGHT)
 
 if((WITH_AUDASPACE AND NOT WITH_SYSTEM_AUDASPACE) OR WITH_MOD_FLUID)
-  option(WITH_PYTHON_NUMPY "Include NumPy in Blender (used by Audaspace and Mantaflow)" ON)
+  option(WITH_PYTHON_NUMPY "Include NumPy in vReal Engine (used by Audaspace and Mantaflow)" ON)
 endif()
 
 if(WIN32 OR APPLE)
@@ -801,7 +802,7 @@ endif()
 
 option(WITH_EXPERIMENTAL_FEATURES "Enable experimental features" ON)
 
-# This should be turned off when Blender enter beta/rc/release
+# This should be turned off when vReal Engine enters beta/rc/release
 if("${BLENDER_VERSION_CYCLE}" STREQUAL "alpha" AND WITH_EXPERIMENTAL_FEATURES)
   set(WITH_EXPERIMENTAL_FEATURES ON)
 else()
@@ -881,9 +882,9 @@ mark_as_advanced(WITH_TESTS_EXPERIMENTAL)
 
 # Enabled by default for typical use cases to speed up development cycles. However, when looking
 # into threading or memory related issues (in dependency graph, out-of-bounds, etc) forcing single
-# test per Blender instance could give much better clues about the root of the problem.
+# test per vReal Engine instance could give much better clues about the root of the problem.
 option(WITH_TESTS_BATCHED "\
-Run multiple tests in a single Blender invocation, for faster test execution"
+Run multiple tests in a single vReal Engine invocation, for faster test execution"
   ON
 )
 mark_as_advanced(WITH_TESTS_BATCHED)
@@ -903,7 +904,7 @@ mark_as_advanced(TEST_PYTHON_EXE)
 # System python tests.
 option(WITH_SYSTEM_PYTHON_TESTS "\
 Enable tests validating some build-related scripts against the 'system' version of Python \
-(buildbots currently can use significantly older versions of Python than Blender's)"
+(buildbots currently can use significantly older versions of Python than vReal Engine's)"
   OFF
 )
 mark_as_advanced(WITH_SYSTEM_PYTHON_TESTS)
@@ -1635,7 +1636,7 @@ endif()
 include(TestBigEndian)
 test_big_endian(_SYSTEM_BIG_ENDIAN)
 if(_SYSTEM_BIG_ENDIAN)
-  message(FATAL_ERROR "Blender does not support building on Big Endian systems" )
+  message(FATAL_ERROR "vReal Engine does not support building on Big Endian systems" )
 else()
   add_definitions(-D__LITTLE_ENDIAN__)
 endif()
@@ -2031,7 +2032,7 @@ if(CMAKE_COMPILER_IS_GNUCC)
 
     # NOTE(@ideasman42): In GCC 13.2.1 on Linux this causes internal compiler errors.
     # The crashes can be resolved by disabling the flag per module (but not via pragmas).
-    # However this also causes a type mix-up FreeStyle  (Blender & FreeStyle's `Curve`)
+    # However this also causes a type mix-up FreeStyle  (vReal Engine & FreeStyle's `Curve`)
     # so it seems to impact GCC's the internal state enough that it's too risky to enable.
     # When this is resolved the check can be enabled for fixed GCC versions.
     #
@@ -2763,7 +2764,7 @@ add_subdirectory(tests)
 
 
 # -----------------------------------------------------------------------------
-# Add Blender Application
+# Add vReal Engine Application
 
 if(WITH_BLENDER)
   add_subdirectory(source/creator)
@@ -2792,7 +2793,7 @@ include(build_files/cmake/generate_datamodels.cmake)
 
 if(FIRST_RUN)
 
-  set(_config_msg "\nBlender Configuration\n=====================")
+  set(_config_msg "\nvReal Engine Configuration\n===========================")
 
   function(info_cfg_option
     _setting

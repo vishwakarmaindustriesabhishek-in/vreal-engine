@@ -1,5 +1,5 @@
 /* SPDX-FileCopyrightText: Contributors to the OpenVDB Project
- * SPDX-FileCopyrightText: 2025 Blender Foundation
+ * SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0 */
 

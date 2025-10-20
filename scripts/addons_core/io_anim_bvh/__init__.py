@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2011-2022 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -6,7 +6,7 @@ bl_info = {
     "name": "BioVision Motion Capture (BVH) format",
     # This is now displayed as the maintainer, so show the foundation.
     # "author": "Campbell Barton", # Original Author
-    "author": "Blender Foundation",
+    "author": "Vishwakarma Industries",
     "version": (1, 0, 1),
     "blender": (2, 81, 6),
     "location": "File > Import-Export",

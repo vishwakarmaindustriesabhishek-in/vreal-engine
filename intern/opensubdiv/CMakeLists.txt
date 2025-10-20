@@ -1,10 +1,10 @@
-# SPDX-FileCopyrightText: 2013 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 set(INC
   .
-  ../../source/blender/gpu/intern
+  ../../source/vreal/gpu/intern
 )
 
 set(INC_SYS

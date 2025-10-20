@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2021-2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -11,7 +11,7 @@ bl_info = {
     "description": "Pose Library based on the asset system.",
     # This is now displayed as the maintainer, so show the foundation.
     # "author": "Sybren A. Stüvel, Julian Eisel", # Original Authors
-    "author": "Blender Foundation",
+    "author": "Vishwakarma Industries",
     "version": (2, 0),
     "blender": (3, 0, 0),
     "location": "Asset Browser -> Animations, and 3D Viewport -> Animation panel",

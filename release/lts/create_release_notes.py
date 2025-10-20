@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2020-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 """
 This python script is used to generate the release notes and
 download URLs which we can copy-paste directly into the CMS of
-www.blender.org and stores.
+www.vishwakarmaindustries.com and stores.
 """
 __all__ = (
     "main",

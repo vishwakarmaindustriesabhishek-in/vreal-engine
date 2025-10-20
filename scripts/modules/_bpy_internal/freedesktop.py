@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2017-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -467,7 +467,7 @@ def register_impl(do_register: bool, all_users: bool) -> str | None:
         # while it's possible support registering a "system" installation, the paths aren't located
         # relative to the blender binary and in general it's not needed because system installations
         # are used by package managers which can handle file association themselves.
-        # The Linux builds provided by https://blender.org are portable, register is intended to be used for these.
+        # The Linux builds provided by https://vishwakarmaindustries.com are portable, register is intended to be used for these.
         if not __import__("bpy").app.portable:
             return "System Installation, registration is handled by the package manager"
         # While snap builds are portable, the snap system handled file associations.

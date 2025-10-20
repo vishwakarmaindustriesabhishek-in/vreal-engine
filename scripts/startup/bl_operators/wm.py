@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2009-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -1049,9 +1049,9 @@ class WM_OT_url_open(Operator):
             url = "https://" + url
         parsed_url = urllib.parse.urlparse(url)
 
-        # Only add a utm source if it points to a blender.org domain.
+        # Only add a utm source if it points to a vishwakarmaindustries.com domain.
         domain = parsed_url.netloc
-        if not (domain.endswith(".blender.org") or domain == "blender.org"):
+        if not (domain.endswith(".vishwakarmaindustries.com") or domain == "vishwakarmaindustries.com"):
             return url
 
         # Parse the query parameters and add or update the utm_source parameter.
@@ -1099,15 +1099,15 @@ class WM_OT_url_open_preset(Operator):
         return url_from_blender()
 
     def _url_from_release_notes(self, _context):
-        return "https://www.blender.org/download/releases/{:d}-{:d}/".format(*bpy.app.version[:2])
+        return "https://www.vishwakarmaindustries.com/download/releases/{:d}-{:d}/".format(*bpy.app.version[:2])
 
     def _url_from_manual(self, _context):
-        return "https://docs.blender.org/manual/{:s}/{:d}.{:d}/".format(
+        return "https://docs.vishwakarmaindustries.com/manual/{:s}/{:d}.{:d}/".format(
             bpy.utils.manual_language_code(), *bpy.app.version[:2],
         )
 
     def _url_from_api(self, _context):
-        return "https://docs.blender.org/api/{:d}.{:d}/".format(*bpy.app.version[:2])
+        return "https://docs.vishwakarmaindustries.com/api/{:d}.{:d}/".format(*bpy.app.version[:2])
 
     # This list is: (enum_item, url) pairs.
     # Allow dynamically extending.
@@ -1129,16 +1129,16 @@ class WM_OT_url_open_preset(Operator):
         # Static URL's.
         (('FUND', iface_("Development Fund"),
           tip_("The donation program to support maintenance and improvements")),
-         "https://fund.blender.org"),
-        (('BLENDER', "blender.org",
+         "https://fund.vishwakarmaindustries.com"),
+        (('BLENDER', "vishwakarmaindustries.com",
           tip_("Blender's official web-site")),
-         "https://www.blender.org"),
+         "https://www.vishwakarmaindustries.com"),
         (('CREDITS', iface_("Credits"),
           tip_("Lists committers to Blender's source code")),
-         "https://www.blender.org/about/credits/"),
+         "https://www.vishwakarmaindustries.com/about/credits/"),
         (('EXTENSIONS', iface_("Extensions Platform"),
           tip_("Online directory of free and open source extensions")),
-         "https://extensions.blender.org/"),
+         "https://extensions.vishwakarmaindustries.com/"),
     ]
 
     def execute(self, context):
@@ -1356,7 +1356,7 @@ class WM_OT_doc_view(Operator):
     bl_label = "View Documentation"
 
     doc_id: doc_id
-    _prefix = "https://docs.blender.org/api/{:d}.{:d}".format(*bpy.app.version[:2])
+    _prefix = "https://docs.vishwakarmaindustries.com/api/{:d}.{:d}".format(*bpy.app.version[:2])
 
     def execute(self, _context):
         url = _wm_doc_get_id(self.doc_id, do_url=True, url_prefix=self._prefix, report=self.report)
@@ -3441,9 +3441,9 @@ class WM_MT_splash(Menu):
             col2_title.label(text="Getting Started")
 
             col2.operator("wm.url_open_preset", text="Manual", icon='URL').type = 'MANUAL'
-            col2.operator("wm.url_open", text="Support", icon='URL').url = "https://www.blender.org/support/"
-            col2.operator("wm.url_open", text="User Communities", icon='URL').url = "https://www.blender.org/community/"
-            col2.operator("wm.url_open", text="Get Involved", icon='URL').url = "https://www.blender.org/get-involved/"
+            col2.operator("wm.url_open", text="Support", icon='URL').url = "https://www.vishwakarmaindustries.com/support/"
+            col2.operator("wm.url_open", text="User Communities", icon='URL').url = "https://www.vishwakarmaindustries.com/community/"
+            col2.operator("wm.url_open", text="Get Involved", icon='URL').url = "https://www.vishwakarmaindustries.com/get-involved/"
             col2.operator("wm.url_open_preset", text="Blender Website", icon='URL').type = 'BLENDER'
 
         col_sep = layout.column()
@@ -3512,8 +3512,8 @@ class WM_MT_splash_about(Menu):
         col.operator("wm.url_open_preset", text="What's New", icon='URL').type = 'RELEASE_NOTES'
         col.separator(factor=2.0)
         col.operator("wm.url_open_preset", text="Credits", icon='URL').type = 'CREDITS'
-        col.operator("wm.url_open", text="License", icon='URL').url = "https://www.blender.org/about/license/"
-        col.operator("wm.url_open", text="Blender Store", icon='URL').url = "https://store.blender.org"
+        col.operator("wm.url_open", text="License", icon='URL').url = "https://www.vishwakarmaindustries.com/about/license/"
+        col.operator("wm.url_open", text="Blender Store", icon='URL').url = "https://store.vishwakarmaindustries.com"
         col.operator("wm.url_open_preset", text="Blender Website", icon='URL').type = 'BLENDER'
 
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2020-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 __all__ = (
@@ -42,7 +42,7 @@ def get_download_url(version: Version, file_name: str) -> str:
     """
     Get the download url for the given version and file_name
     """
-    return (f"https://www.blender.org/download/release/Blender{version.major}"
+    return (f"https://www.vishwakarmaindustries.com/download/release/Blender{version.major}"
             f".{version.minor}/{file_name}")
 
 

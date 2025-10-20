@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2009-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -506,7 +506,7 @@ class InfoPropertyRNA:
         if self.is_path_supports_templates:
             type_info.append(
                 "Supports `template expressions "
-                "<https://docs.blender.org/manual/en/{:d}.{:d}/files/file_paths.html#path-templates>`_".format(
+                "<https://docs.vishwakarmaindustries.com/manual/en/{:d}.{:d}/files/file_paths.html#path-templates>`_".format(
                     *bpy.app.version[:2],
                 ),
             )

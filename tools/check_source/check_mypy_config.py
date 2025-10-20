@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -26,7 +26,7 @@ PATHS: tuple[tuple[str, tuple[Any, ...], dict[str, str]], ...] = (
     ("scripts/modules/_bpy_internal/extensions/junction_module.py", (), {}),
     ("scripts/modules/_bpy_internal/extensions/wheel_manager.py", (), {}),
     ("scripts/modules/_bpy_internal/freedesktop.py", (), {}),
-    ("source/blender/nodes/intern/discover_nodes.py", (), {}),
+    ("source/vreal/nodes/intern/discover_nodes.py", (), {}),
     ("tests/python/bl_keymap_validate.py", (), {}),
     ("tests/python/bl_pyapi_bpy_app_tempdir.py", (), {}),
     ("tests/utils/blender_headless.py", (), {}),
@@ -67,9 +67,9 @@ PATHS_EXCLUDE = set(
         "tools/check_source/check_descriptions.py",
         "tools/check_source/clang_array_check.py",
         "tools/utils/blend2json.py",
-        "tools/utils/blender_keyconfig_export_permutations.py",
+        "tools/utils/vreal_keyconfig_export_permutations.py",
         "tools/utils/blender_merge_format_changes.py",
-        "tools/utils/blender_theme_as_c.py",
+        "tools/utils/vreal_theme_as_c.py",
         "tools/utils/cycles_timeit.py",
         "tools/utils/gdb_struct_repr_c99.py",
         "tools/utils/git_log_review_commits.py",
@@ -81,7 +81,7 @@ PATHS_EXCLUDE = set(
         "tools/utils_doc/code_layout_diagram.py",  # Uses `bpy`.
         "tools/utils_doc/rna_manual_reference_updater.py",
         "tools/utils_ide/qtcreator/externaltools/qtc_assembler_preview.py",
-        "tools/utils_ide/qtcreator/externaltools/qtc_blender_diffusion.py",
+        "tools/utils_ide/qtcreator/externaltools/qtc_vreal_diffusion.py",
         "tools/utils_ide/qtcreator/externaltools/qtc_cpp_to_c_comments.py",
         "tools/utils_ide/qtcreator/externaltools/qtc_doxy_file.py",
         "tools/utils_ide/qtcreator/externaltools/qtc_project_update.py",

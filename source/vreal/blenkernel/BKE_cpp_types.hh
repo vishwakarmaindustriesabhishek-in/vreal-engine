@@ -1,0 +1,14 @@
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
+ *
+ * SPDX-License-Identifier: GPL-2.0-or-later */
+
+/** \file
+ * \ingroup bke
+ */
+
+#pragma once
+
+/**
+ * Register cpp types and their relations for later use.
+ */
+void BKE_cpp_types_init();

@@ -1,10 +1,10 @@
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 import requests
 
-r = requests.get("https://blender.org/", verify=True)
+r = requests.get("https://vishwakarmaindustries.com/", verify=True)
 
 assert r.status_code == 200
 assert r.reason == "OK"

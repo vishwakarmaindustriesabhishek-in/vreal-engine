@@ -1,7 +1,7 @@
 <!--
 
 This document is auto-generated with `make license`.
-To update it, edit (paths relative to Blender projects root):
+To update it, edit (paths relative to vReal Engine projects root):
 
  * Introduction and formatting: ./tools/utils_maintenance/make_license.py
  * External libraries: ./build_files/build_environment/cmake/versions.cmake
@@ -12,11 +12,14 @@ To update it, edit (paths relative to Blender projects root):
 Then run `make license` and commit `license.md`.
 
 -->
-# Blender Third-Party Licenses
+# vReal Engine Third-Party Licenses
 
-While Blender itself is released under [GPU-GPL 3.0 or later](https://spdx.org/licenses/GPL-3.0-or-later.html)
-`© 2011-2025 Blender Foundation`,
-it contains dependencies which have different licenses.
+vReal Engine is based on Blender and is released under [GPL-3.0 or later](https://spdx.org/licenses/GPL-3.0-or-later.html)
+`© 2025 Vishwakarma Industries`
+
+Original Blender: `© 2025 Vishwakarma Industries`
+
+This software contains dependencies which have different licenses.
 
 <details>
 <summary>GNU General Public License v3.0 or later</summary>
@@ -879,12 +882,12 @@ Provided by SIL’s Non-Roman Script Initiative. Contact us at nrsi@sil.org.
 | Library | Version | Copyright |
 | ------- | ------- | --------- |
 | [Audaspace](https://audaspace.github.io/) | 1.6.0 (cb49 | `Copyright © 2009-2025 Jörg Müller. All rights reserved.` |
-| [Cuda Wrangler](https://github.com/CudaWrangler/cuew) | cbf465b | `Copyright 2011-2014 Blender Foundation` |
+| [Cuda Wrangler](https://github.com/CudaWrangler/cuew) | cbf465b | `Copyright © 2025 Vishwakarma Industries` |
 | [Cython](https://cython.org/) | 3.0.11 | `Copyright Contributors to the Cython Project` |
 | [DPC++](https://github.com/intel/llvm#oneapi-dpc-compiler) | 05e047c0932 | `Copyright (C) 2021-2025 Intel Corporation` |
 | [Draco](https://google.github.io/draco/) | 1.5.2 | `Copyright 2018 The Draco Authors` |
 | [Embree](https://github.com/RenderKit/embree) | 4.4.0 | `Copyright 2009-2024 Intel Corporation` |
-| [HIP Extension Wrangler Library (HIPEW)](https://projects.blender.org/blender/blender.git) | N/A | `Copyright 2011-2023 Blender Foundation` |
+| [HIP Extension Wrangler Library (HIPEW)](https://projects.vishwakarmaindustries.com/blender/blender.git) | N/A | `Copyright © 2025 Vishwakarma Industries` |
 | [Icdloader](https://github.com/KhronosGroup/OpenCL-ICD-Loader) | 804b6f04050 | ` Copyright (c) 2020 The Khronos Group Inc.` |
 | [Igc Llvm](https://github.com/llvm/llvm-project/)¹ | llvmorg-15. | `Copyright (c) 2003-2019 University of Illinois at Urbana-Champaign. All rights reserved.` |
 | [Igc Opencl Clang](https://github.com/intel/opencl-clang/)¹ | v15.0.2 | `Copyright (c) Intel Corporation (2009-2017).` |

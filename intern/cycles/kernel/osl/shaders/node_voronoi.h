@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2011-2025 Blender Foundation
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0 */
 
@@ -133,7 +133,7 @@ vector4 safe_divide(vector4 a, float b)
  * Original code is copyright (c) 2013 Inigo Quilez.
  *
  * Smooth Voronoi:
- * - https://wiki.blender.org/wiki/User:OmarSquircleArt/GSoC2019/Documentation/Smooth_Voronoi
+ * - https://wiki.vishwakarmaindustries.com/wiki/User:OmarSquircleArt/GSoC2019/Documentation/Smooth_Voronoi
  *
  * Distance To Edge based on:
  *

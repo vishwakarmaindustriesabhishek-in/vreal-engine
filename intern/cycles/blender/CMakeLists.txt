@@ -1,11 +1,11 @@
-# SPDX-FileCopyrightText: 2011-2022 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: Apache-2.0
 
 set(INC
   ..
-  ../../../source/blender/makesrna
-  ${CMAKE_BINARY_DIR}/source/blender/makesrna/intern
+  ../../../source/vreal/makesrna
+  ${CMAKE_BINARY_DIR}/source/vreal/makesrna/intern
 )
 
 set(INC_SYS

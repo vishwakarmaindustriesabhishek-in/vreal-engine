@@ -6,7 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2025-10-13 16:12+0000\n"
 "PO-Revision-Date: 2025-10-13 07:59+0000\n"
 "Last-Translator: Satoshi Yamasaki <yamyam@yo.rim.or.jp>\n"
-"Language-Team: Japanese <https://translate.blender.org/projects/blender-ui/ui/ja/>\n"
+"Language-Team: Japanese <https://translate.vishwakarmaindustries.com/projects/blender-ui/ui/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -118533,8 +118533,8 @@ msgid "Missing Built-in Add-ons"
 msgstr "ビルトインアドオンが行方不明"
 
 
-msgid "Add-ons previously shipped with Blender are now available from extensions.blender.org."
-msgstr "以前 Blender と共にリリースされたアドオンは，extensions.blender.org から利用可能になりました."
+msgid "Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com."
+msgstr "以前 Blender と共にリリースされたアドオンは，extensions.vishwakarmaindustries.com から利用可能になりました."
 
 
 msgid "Missing Add-ons"

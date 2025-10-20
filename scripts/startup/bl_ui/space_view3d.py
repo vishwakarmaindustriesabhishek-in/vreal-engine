@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2009-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -3600,7 +3600,7 @@ class VIEW3D_MT_paint_weight(Menu):
 
         # Using default context for 'flipping along axis', to differentiate from 'symmetrizing' (i.e.
         # 'mirrored copy').
-        # See https://projects.blender.org/blender/blender/issues/43295#issuecomment-1400465
+        # See https://projects.vishwakarmaindustries.com/blender/blender/issues/43295#issuecomment-1400465
         layout.operator("object.vertex_group_mirror", text="Mirror", text_ctxt=i18n_contexts.default)
         layout.operator("object.vertex_group_invert", text="Invert")
         layout.operator("object.vertex_group_clean", text="Clean")

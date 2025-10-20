@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2011-2022 Blender Foundation
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0 */
 
@@ -49,7 +49,7 @@ void HIPDevice::set_error(const string &error)
 
   if (first_error) {
     LOG_ERROR << "Refer to the Cycles GPU rendering documentation for possible solutions:\n"
-                 "https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html\n";
+                 "https://docs.vishwakarmaindustries.com/manual/en/latest/render/cycles/gpu_rendering.html\n";
     first_error = false;
   }
 }

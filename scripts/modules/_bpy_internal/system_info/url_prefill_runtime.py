@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2019-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -57,4 +57,4 @@ def url_from_blender(*, addon_info=None):
         query_params["addon_author"] = addon_info_lines[1].removeprefix("Author: ")
 
     query_str = urllib.parse.urlencode(query_params)
-    return "https://redirect.blender.org/?" + query_str
+    return "https://redirect.vishwakarmaindustries.com/?" + query_str

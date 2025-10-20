@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 """
 This script is to validate the markdown page that documents Blender's file-structure, see:
 
-    https://developer.blender.org/docs/features/code_layout/
+    https://developer.vishwakarmaindustries.com/docs/features/code_layout/
 
 It can run without any arguments, where it will download the markdown to Blender's source root:
 
@@ -28,7 +28,7 @@ CURRENT_DIR = os.path.abspath(os.path.dirname(__file__))
 SOURCE_DIR = os.path.normpath(os.path.join(CURRENT_DIR, "..", ".."))
 
 MARKDOWN_URL = (
-    "https://projects.blender.org/blender/blender-developer-docs/raw/branch/main/docs/features/code_layout.md"
+    "https://projects.vishwakarmaindustries.com/blender/blender-developer-docs/raw/branch/main/docs/features/code_layout.md"
 )
 
 

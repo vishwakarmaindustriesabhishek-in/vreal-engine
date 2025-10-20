@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -11,7 +11,7 @@ This data is used for:
 
 - Extracting a list of authors to create the ``AUTHORS`` file (in the projects root),
   see ``./git_data_canonical_authors.py``.
-- Generating the credits page: ``https://www.blender.org/about/credits/``
+- Generating the credits page: ``https://www.vishwakarmaindustries.com/about/credits/``
   see ``./credits_git_gen.py``.
 """
 
@@ -119,13 +119,13 @@ def canonical_author_map() -> dict[str, str]:
         "Attila Afra <attila.t.afra@intel.com>": (
             "Attila Áfra <aafra@noreply.localhost>",
         ),
-        "Bastien Montagne <bastien@blender.org>": (
+        "Bastien Montagne <bastien@vishwakarmaindustries.com>": (
             "Bastien Montagne (@mont29) <>",
             "Bastien Montagne <b.mont29@gmail.com>",
             "Bastien Montagne <mont29>",
             "Bastien Montagne <mont29@noreply.localhost>",
             "Bastien Montagne <montagne29@wanadoo.fr>",
-            "bastien <bastien@blender.org>",
+            "bastien <bastien@vishwakarmaindustries.com>",
             "mont29 <montagne29@wanadoo.fr>",
         ),
         "Bill Spitzak <bills@sidefx.com>": (
@@ -134,7 +134,7 @@ def canonical_author_map() -> dict[str, str]:
         "Bogdan Nagirniak <bodyan@gmail.com>": (
             "Bogdan Nagirniak <bnagirniak>",
         ),
-        "Brecht Van Lommel <brecht@blender.org>": (
+        "Brecht Van Lommel <brecht@vishwakarmaindustries.com>": (
             "Brecht Van Lommel <brecht>",
             "Brecht Van Lommel <brecht@noreply.localhost>",
             "Brecht Van Lommel <brecht@solidangle.com>",
@@ -142,7 +142,7 @@ def canonical_author_map() -> dict[str, str]:
             "Brecht Van Lommel <brechtvanlommel@pandora.be>",
             "Brecht Van Lömmel <brechtvanlommel@gmail.com>",
             "Brecht van Lommel <brechtvanlommel@gmail.com>",
-            "recht Van Lommel <brecht@blender.org>",
+            "recht Van Lommel <brecht@vishwakarmaindustries.com>",
         ),
         "Brendon Murphy <meta.androcto1@gmail.com>": (
             "meta-androcto <meta.androcto1@gmail.com>",
@@ -152,7 +152,7 @@ def canonical_author_map() -> dict[str, str]:
             "Brian Savery <bsavery>",
             "bsavery <brian.savery@gmail.com>",
         ),
-        "Campbell Barton <campbell@blender.org>": (
+        "Campbell Barton <campbell@vishwakarmaindustries.com>": (
             "Campbell Barton <campbellbarton>",
             "Campbell Barton <ideasman42@gmail.com>",
         ),
@@ -208,7 +208,7 @@ def canonical_author_map() -> dict[str, str]:
             "Colin Marmond <kdaf@noreply.localhost>",
             "Colin Marmont <Kdaf>",
         ),
-        "Dalai Felinto <dalai@blender.org>": (
+        "Dalai Felinto <dalai@vishwakarmaindustries.com>": (
             "Dalai Felinto <dfelinto>",
             "Dalai Felinto <dfelinto@gmail.com>",
             "Dalai Felinto <dfelinto@noreply.localhost>",
@@ -240,7 +240,7 @@ def canonical_author_map() -> dict[str, str]:
         "Dilith Jayakody <dilithjay@gmail.com>": (
             "dilithjay <dilithjay@gmail.com>",
         ),
-        "Dmitry Dygalo <noreply@developer.blender.org>": (
+        "Dmitry Dygalo <noreply@developer.vishwakarmaindustries.com>": (
             "Dmitry Dygalo <>",
         ),
         "Dontsov Valentin <@blend4web.com>": (
@@ -279,13 +279,13 @@ def canonical_author_map() -> dict[str, str]:
         "Fabricio Luis <ce3po.robo@gmail.com>": (
             "Fabrício Luis <ce3po>",
         ),
-        "Falk David <falk@blender.org>": (
+        "Falk David <falk@vishwakarmaindustries.com>": (
             "Falk David <falkdavid@gmx.de>",
             "Falk David <filedescriptor>",
             "Falk David <filedescriptor@noreply.localhost>",
             "filedescriptor <falkdavid@gmx.de>",
         ),
-        "Francesco Siddi <francesco@blender.org>": (
+        "Francesco Siddi <francesco@vishwakarmaindustries.com>": (
             "Francesco Siddi <francesco.siddi@gmail.com>",
             "Francesco Siddi <fsiddi>",
         ),
@@ -332,7 +332,7 @@ def canonical_author_map() -> dict[str, str]:
             "Guillermo <guillermovcra@gmail.com>",
             "guishe <guillermovcra@gmail.com>",
         ),
-        "Habib Gahbiche <habib@blender.org>": (
+        "Habib Gahbiche <habib@vishwakarmaindustries.com>": (
             "Habib Gahbiche <habibgahbiche@gmail.com>",
             "Habib Gahbiche <zazizizou>",
             "Habib Gahbiche <zazizizou@noreply.localhost>",
@@ -340,7 +340,7 @@ def canonical_author_map() -> dict[str, str]:
         "Hallam Roberts <MysteryPancake>": (
             "Hallam Roberts <mysterypancake@noreply.localhost>",
         ),
-        "Hans Goudey <hans@blender.org>": (
+        "Hans Goudey <hans@vishwakarmaindustries.com>": (
             "Hans Goudey <HooglyBoogly>",
             "Hans Goudey <h.goudey@me.com>",
             "Hans Goudey <hooglyboogly@noreply.localhost>",
@@ -391,7 +391,7 @@ def canonical_author_map() -> dict[str, str]:
         "Iyad Ahmed <iyadahmed430@gmail.com>": (
             "Iyad Ahmed <iyadahmed2001>",
         ),
-        "Jacques Lucke <jacques@blender.org>": (
+        "Jacques Lucke <jacques@vishwakarmaindustries.com>": (
             "Jacques Lucke <jacqueslucke@noreply.localhost>",
             "Jacques Lucke <mail@jlucke.com>",
         ),
@@ -406,12 +406,12 @@ def canonical_author_map() -> dict[str, str]:
             "Jens Verwiebe <jensverwiebe@jens-macpro.fritz.box>",
             "jensverwiebe <info@jensverwiebe.de>",
         ),
-        "Jeroen Bakker <jeroen@blender.org>": (
+        "Jeroen Bakker <jeroen@vishwakarmaindustries.com>": (
             "Jeroen Bakker <88891617+jeroen-blender@users.noreply.github.com>",
             "Jeroen Bakker <j.bakker@atmind.nl>",
             "Jeroen Bakker <jbakker>",
-            "jeroen@blender.org <Jeroen Bakker>",
-            "jeroen@blender.org <jeroen@blender.org>",
+            "jeroen@vishwakarmaindustries.com <Jeroen Bakker>",
+            "jeroen@vishwakarmaindustries.com <jeroen@vishwakarmaindustries.com>",
         ),
         "Jesse Yurkovich <jesse.y@gmail.com>": (
             "Jesse Y <deadpin>",
@@ -446,7 +446,7 @@ def canonical_author_map() -> dict[str, str]:
             "Josh Maros <60271685+joshua-maros@users.noreply.github.com>",
             "joshua-maros <60271685+joshua-maros@users.noreply.github.com>",
         ),
-        "Julian Eisel <julian@blender.org>": (
+        "Julian Eisel <julian@vishwakarmaindustries.com>": (
             "Julian Eisel <Severin>",
             "Julian Eisel <eiseljulian@gmail.com>",
             "Julian Eisel <julian@linux-chl2.site>",
@@ -457,7 +457,7 @@ def canonical_author_map() -> dict[str, str]:
             "Severin <julian_eisel@web.de>",
             "julianeisel <julian_eisel@web.de>",
         ),
-        "Julien Kaspar <julien@blender.org>": (
+        "Julien Kaspar <julien@vishwakarmaindustries.com>": (
             "Julien Kaspar <JulienKaspar>",
         ),
         "Jun Mizutani <mizutani.jun@nifty.ne.jp>": (
@@ -516,7 +516,7 @@ def canonical_author_map() -> dict[str, str]:
             "Lukas Stockner <lukas.stockner@freenet.de>",
             "Lukas Stockner <lukasstockner97>",
         ),
-        "Lukas Tönne <lukas@blender.org>": (
+        "Lukas Tönne <lukas@vishwakarmaindustries.com>": (
             "Lukas Toenne <lukas.toenne@googlemail.com>",
             "Lukas Tönne <lukas.toenne@gmail.com>",
             "Lukas Tönne <lukastonne@noreply.localhost>",
@@ -611,7 +611,7 @@ def canonical_author_map() -> dict[str, str]:
         "Nathan Craddock <nzcraddock@gmail.com>": (
             "Nathan Craddock <Zachman>",
         ),
-        "Nathan Letwory <nathan@blender.org>": (
+        "Nathan Letwory <nathan@vishwakarmaindustries.com>": (
             "Nathan Letwory <jesterking>",
             "Nathan Letwory <nathan@letworyinteractive.com>",
             "Nathan Letwory <nathan@mcneel.com>",
@@ -646,7 +646,7 @@ def canonical_author_map() -> dict[str, str]:
         "Pablo Dobarro <pablodp606@gmail.com>": (
             "Pablo Dobarro <pablodp606>",
         ),
-        "Pablo Vazquez <pablo@blender.org>": (
+        "Pablo Vazquez <pablo@vishwakarmaindustries.com>": (
             "Pablo Vazquez <contact@pablovazquez.art>",
             "Pablo Vazquez <pablovazquez>",
             "Pablo Vazquez <pablovazquez@noreply.localhost>",
@@ -676,11 +676,11 @@ def canonical_author_map() -> dict[str, str]:
         "Paul Golter <paulgolter>": (
             "Paul Golter <pullpullson>",
         ),
-        "Philipp Oeser <philipp@blender.org>": (
+        "Philipp Oeser <philipp@vishwakarmaindustries.com>": (
             "Philipp Oeser <info@graphics-engineer.com>",
             "Philipp Oeser <lichtwerk>",
             "Philipp Oeser <lichtwerk@noreply.localhost>",
-            "Philipp Oeser <noreply@developer.blender.org>",
+            "Philipp Oeser <noreply@developer.vishwakarmaindustries.com>",
             "Philipp Oeser <poeser@posteo.de>",
         ),
         "Phoenix Katsch <phoenixkatsch@gmail.com>": (
@@ -754,12 +754,12 @@ def canonical_author_map() -> dict[str, str]:
             "Sebastian Koenig <sebastian_k>",
             "Sebastian Koenig <sebastian_k@gmail.com>",
         ),
-        "Sebastian Parborg <sebastian@blender.org>": (
+        "Sebastian Parborg <sebastian@vishwakarmaindustries.com>": (
             "Sebastian Parborg <darkdefende@gmail.com>",
             "Sebastian Parborg <zeddb>",
             "Sebastian Parborg <zeddb@noreply.localhost>",
         ),
-        "Sergey Sharybin <sergey@blender.org>": (
+        "Sergey Sharybin <sergey@vishwakarmaindustries.com>": (
             "Sergey Sharybin <sergey.vfx@gmail.com>",
             "Sergey Sharybin <sergey>",
             "Sergey Sharybin <sergey@noreply.localhost>",
@@ -801,7 +801,7 @@ def canonical_author_map() -> dict[str, str]:
             "Sun Kim <persun@noreply.localhost>",
             "persun <perplexing.sun@gmail.com>",
         ),
-        "Sybren A. Stüvel <sybren@blender.org>": (
+        "Sybren A. Stüvel <sybren@vishwakarmaindustries.com>": (
             "Sybren A. St\xC3\x83\xC2\xBCvel <sybren@stuvel.eu>",
             "Sybren A. Stüvel <sybren>",
             "Sybren A. Stüvel <sybren@stuvel.eu>",
@@ -809,7 +809,7 @@ def canonical_author_map() -> dict[str, str]:
         "T0MIS0N <t0mis0n@noreply.localhost>": (
             "T0MIS0N <50230774+T0MIS0N@users.noreply.github.com>",
         ),
-        "Thomas Dinges <thomas@blender.org>": (
+        "Thomas Dinges <thomas@vishwakarmaindustries.com>": (
             "Thomas Dinges <blender@dingto.org>",
             "Thomas Dinges <dingto>",
             "Thomas Dinges <thomasdinges@noreply.localhost>",
@@ -863,16 +863,16 @@ def canonical_author_map() -> dict[str, str]:
         "Weikang Qiu <qiuweikang1999@gmail.com>": (
             "Boltzmachine <qiuweikang1999@gmail.com>",
         ),
-        "Weizhen Huang <weizhen@blender.org>": (
+        "Weizhen Huang <weizhen@vishwakarmaindustries.com>": (
             "RiverIntheSky <itsnotrj@hotmail.com>",
             "Weizhen Huang <itsnotrj@gmail.com>",
             "Weizhen Huang <weizhen@noreply.localhost>",
-            "weizhen <weizhen@blender.org>",
+            "weizhen <weizhen@vishwakarmaindustries.com>",
         ),
         "Welp <jtf515@gmail.com>": (
             "Jake <Welp>",
         ),
-        "William Leeson <william@blender.org>": (
+        "William Leeson <william@vishwakarmaindustries.com>": (
             "William Leeson <leesonw>",
             "William Leeson <william.leeson@gmail.com>",
         ),

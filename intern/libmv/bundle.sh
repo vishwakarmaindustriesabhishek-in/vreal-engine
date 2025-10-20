@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-FileCopyrightText: 2011-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -12,7 +12,7 @@ fi
 
 BRANCH="main"
 
-# repo="https://projects.blender.org/blender/libmv.git"
+# repo="https://projects.vishwakarmaindustries.com/blender/libmv.git"
 repo="/home/sergey/Developer/libmv"
 tmp=`mktemp -d`
 
@@ -81,7 +81,7 @@ for x in $src_dir $src_third_dir; do
 done
 
 cat > CMakeLists.txt << EOF
-# SPDX-FileCopyrightText: 2011 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 

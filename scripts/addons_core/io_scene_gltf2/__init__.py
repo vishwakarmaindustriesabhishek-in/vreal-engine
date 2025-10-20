@@ -6,7 +6,7 @@ bl_info = {
     'name': 'glTF 2.0 format',
     # This is now displayed as the maintainer, so show the foundation.
     # "author": "Julien Duroure, Scurest, Norbert Nopper, Urs Hanselmann, Moritz Becher, Benjamin Schmithüsen, Jim Eckerlein", # Original Authors
-    'author': "Blender Foundation, Khronos Group",
+    'author': "Vishwakarma Industries, Khronos Group",
     "version": (5, 1, 1),
     'blender': (4, 4, 0),
     'location': 'File > Import-Export',
@@ -1664,7 +1664,7 @@ def export_panel_animation(layout, operator):
         if operator.export_animation_mode in ['ACTIONS', 'ACTIVE_ACTIONS']:
             export_panel_animation_extra(body, operator)
 
-        from .blender.com.gltf2_blender_ui import export_panel_animation_action_filter
+        from .blender.com.gltf2_vreal_ui import export_panel_animation_action_filter
         export_panel_animation_action_filter(body, operator)
 
 
@@ -2047,7 +2047,7 @@ class ImportGLTF2(Operator, ConvertGLTF2_Base, ImportHelper):
     def unit_import(self, filename, import_settings):
         import time
         from .io.imp.gltf2_io_gltf import glTFImporter, ImportError
-        from .blender.imp.blender_gltf import BlenderGlTF
+        from .blender.imp.vreal_gltf import BlenderGlTF
 
         try:
             gltf_importer = glTFImporter(filename, import_settings)
@@ -2123,7 +2123,7 @@ class GLTF2_filter_action(bpy.types.PropertyGroup):
 
 
 def gltf_variant_ui_update(self, context):
-    from .blender.com.gltf2_blender_ui import variant_register, variant_unregister
+    from .blender.com.gltf2_vreal_ui import variant_register, variant_unregister
     if self.KHR_materials_variants_ui is True:
         # register all needed types
         variant_register()
@@ -2132,7 +2132,7 @@ def gltf_variant_ui_update(self, context):
 
 
 def gltf_animation_ui_update(self, context):
-    from .blender.com.gltf2_blender_ui import anim_ui_register, anim_ui_unregister
+    from .blender.com.gltf2_vreal_ui import anim_ui_register, anim_ui_unregister
     if self.animation_ui is True:
         # register all needed types
         anim_ui_register()
@@ -2215,7 +2215,7 @@ classes = (
 
 
 def register():
-    from .blender.com import gltf2_blender_ui as blender_ui
+    from .blender.com import gltf2_vreal_ui as blender_ui
 
     for c in classes:
         bpy.utils.register_class(c)
@@ -2233,7 +2233,7 @@ def register():
 
 
 def unregister():
-    from .blender.com import gltf2_blender_ui as blender_ui
+    from .blender.com import gltf2_vreal_ui as blender_ui
     blender_ui.unregister()
     if bpy.context.preferences.addons['io_scene_gltf2'].preferences.KHR_materials_variants_ui is True:
         blender_ui.variant_unregister()

@@ -1,5 +1,5 @@
 # To make this add-on installable, create an extension with it:
-# https://docs.blender.org/manual/en/latest/advanced/extensions/getting_started.html
+# https://docs.vishwakarmaindustries.com/manual/en/latest/advanced/extensions/getting_started.html
 
 import bpy
 from bpy.types import Operator
@@ -61,7 +61,7 @@ def add_object_button(self, context):
 
 # This allows you to right click on a button and link to documentation
 def add_object_manual_map():
-    url_manual_prefix = "https://docs.blender.org/manual/en/latest/"
+    url_manual_prefix = "https://docs.vishwakarmaindustries.com/manual/en/latest/"
     url_manual_mapping = (
         ("bpy.ops.mesh.add_object", "scene_layout/object/types.html"),
     )

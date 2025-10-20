@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2011-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -24,7 +24,7 @@ list(APPEND CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/../../../build_files/cmake/Mo
 set(WITH_GUARDEDALLOC ON)
 
 add_executable(datatoc
-  "${CMAKE_SOURCE_DIR}/../../../source/blender/datatoc/datatoc.c")
+  "${CMAKE_SOURCE_DIR}/../../../source/vreal/datatoc/datatoc.c")
 
 # Fake the current source directory for includes.
 set(_CMAKE_CURRENT_SOURCE_DIR_INIT "${CMAKE_CURRENT_SOURCE_DIR}")
@@ -124,27 +124,27 @@ add_library(guardedalloc_lib ${SRC_NEW})
 
 # `gpu` (used by `blenfont`).
 add_definitions(-DGPU_STANDALONE)
-set(CMAKE_CURRENT_SOURCE_DIR "${CMAKE_SOURCE_DIR}/../../../source/blender/gpu")
-include(${CMAKE_SOURCE_DIR}/../../../source/blender/gpu/CMakeLists.txt)
-suffix_relpaths(INC_NEW "${INC}" "../../../source/blender/gpu/")
-suffix_relpaths(SRC_NEW "${SRC}" "../../../source/blender/gpu/")
+set(CMAKE_CURRENT_SOURCE_DIR "${CMAKE_SOURCE_DIR}/../../../source/vreal/gpu")
+include(${CMAKE_SOURCE_DIR}/../../../source/vreal/gpu/CMakeLists.txt)
+suffix_relpaths(INC_NEW "${INC}" "../../../source/vreal/gpu/")
+suffix_relpaths(SRC_NEW "${SRC}" "../../../source/vreal/gpu/")
 include_directories(${INC_NEW})
 add_library(gpu_lib ${SRC_NEW})
 set(CMAKE_CURRENT_SOURCE_DIR "${_CMAKE_CURRENT_SOURCE_DIR_INIT}")
 
 # `imbuf` (used by ???).
-# set(CMAKE_CURRENT_SOURCE_DIR "${CMAKE_SOURCE_DIR}/../../../source/blender/imbuf")
-# include(${CMAKE_SOURCE_DIR}/../../../source/blender/imbuf/CMakeLists.txt)
-# suffix_relpaths(INC_NEW "${INC}" "../../../source/blender/imbuf/")
-# suffix_relpaths(SRC_NEW "${SRC}" "../../../source/blender/imbuf/")
+# set(CMAKE_CURRENT_SOURCE_DIR "${CMAKE_SOURCE_DIR}/../../../source/vreal/imbuf")
+# include(${CMAKE_SOURCE_DIR}/../../../source/vreal/imbuf/CMakeLists.txt)
+# suffix_relpaths(INC_NEW "${INC}" "../../../source/vreal/imbuf/")
+# suffix_relpaths(SRC_NEW "${SRC}" "../../../source/vreal/imbuf/")
 # include_directories(${INC_NEW})
 # add_library(imbuf_lib ${SRC_NEW})
 # set(CMAKE_CURRENT_SOURCE_DIR "${_CMAKE_CURRENT_SOURCE_DIR_INIT}")
 
 # `blenfont`.
-include(${CMAKE_SOURCE_DIR}/../../../source/blender/blenfont/CMakeLists.txt)
-suffix_relpaths(INC_NEW "${INC}" "../../../source/blender/blenfont/")
-suffix_relpaths(SRC_NEW "${SRC}" "../../../source/blender/blenfont/")
+include(${CMAKE_SOURCE_DIR}/../../../source/vreal/blenfont/CMakeLists.txt)
+suffix_relpaths(INC_NEW "${INC}" "../../../source/vreal/blenfont/")
+suffix_relpaths(SRC_NEW "${SRC}" "../../../source/vreal/blenfont/")
 include_directories(${INC_NEW})
 add_library(blenfont_lib ${SRC_NEW})
 
@@ -157,38 +157,38 @@ add_library(wcwidth_lib ${SRC_NEW})
 
 # Unfortunately `blenfont` needs `blenlib`.
 include_directories(
-  "../../../source/blender/blenlib"
+  "../../../source/vreal/blenlib"
 )
 
 # Needed for math_matrix_c.cc to avoid eigen_capi.h dependency.
 add_definitions(-DMATH_STANDALONE)
 
 add_library(bli_lib
-  "../../../source/blender/blenlib/intern/fileops.c"
-  "../../../source/blender/blenlib/intern/gsqueue.c"
-  "../../../source/blender/blenlib/intern/rct.c"
-  "../../../source/blender/blenlib/intern/string.c"
-  "../../../source/blender/blenlib/intern/string_utf8.c"
-  "../../../source/blender/blenlib/intern/listbase.cc"
-  "../../../source/blender/blenlib/intern/math_color.cc"
-  "../../../source/blender/blenlib/intern/math_geom.c"
-  "../../../source/blender/blenlib/intern/math_matrix_c.cc"
-  "../../../source/blender/blenlib/intern/math_rotation.c"
-  "../../../source/blender/blenlib/intern/math_vector.c"
-  "../../../source/blender/blenlib/intern/storage.c"
-  "../../../source/blender/blenlib/intern/task.c"
-  "../../../source/blender/blenlib/intern/threads.c"
-  "../../../source/blender/blenlib/intern/time.c"
-  "../../../source/blender/blenlib/intern/path_utils.cc"
-  "../../../source/blender/blenlib/intern/BLI_dynstr.c"
-  "../../../source/blender/blenlib/intern/BLI_ghash.c"
-  "../../../source/blender/blenlib/intern/BLI_ghash_utils.cc"
-  "../../../source/blender/blenlib/intern/BLI_linklist.c"
-  "../../../source/blender/blenlib/intern/BLI_memarena.c"
-  "../../../source/blender/blenlib/intern/BLI_mempool.c"
-  "../../../source/blender/blenlib/intern/hash_mm2a.cc"
-  "../../../source/blender/blenlib/intern/string_utils.c"
-  "../../../source/blender/blenlib/intern/system.c"
+  "../../../source/vreal/blenlib/intern/fileops.c"
+  "../../../source/vreal/blenlib/intern/gsqueue.c"
+  "../../../source/vreal/blenlib/intern/rct.c"
+  "../../../source/vreal/blenlib/intern/string.c"
+  "../../../source/vreal/blenlib/intern/string_utf8.c"
+  "../../../source/vreal/blenlib/intern/listbase.cc"
+  "../../../source/vreal/blenlib/intern/math_color.cc"
+  "../../../source/vreal/blenlib/intern/math_geom.c"
+  "../../../source/vreal/blenlib/intern/math_matrix_c.cc"
+  "../../../source/vreal/blenlib/intern/math_rotation.c"
+  "../../../source/vreal/blenlib/intern/math_vector.c"
+  "../../../source/vreal/blenlib/intern/storage.c"
+  "../../../source/vreal/blenlib/intern/task.c"
+  "../../../source/vreal/blenlib/intern/threads.c"
+  "../../../source/vreal/blenlib/intern/time.c"
+  "../../../source/vreal/blenlib/intern/path_utils.cc"
+  "../../../source/vreal/blenlib/intern/BLI_dynstr.c"
+  "../../../source/vreal/blenlib/intern/BLI_ghash.c"
+  "../../../source/vreal/blenlib/intern/BLI_ghash_utils.cc"
+  "../../../source/vreal/blenlib/intern/BLI_linklist.c"
+  "../../../source/vreal/blenlib/intern/BLI_memarena.c"
+  "../../../source/vreal/blenlib/intern/BLI_mempool.c"
+  "../../../source/vreal/blenlib/intern/hash_mm2a.cc"
+  "../../../source/vreal/blenlib/intern/string_utils.c"
+  "../../../source/vreal/blenlib/intern/system.c"
 )
 
 set(PLATFORM_CGLAGS)
@@ -202,7 +202,7 @@ find_package(ZLIB REQUIRED)
 include_directories(${CMAKE_SOURCE_DIR}/../)
 include_directories(${OPENGL_INCLUDE_DIR})
 include_directories(${FREETYPE_INCLUDE_DIRS})
-include_directories(${CMAKE_SOURCE_DIR}/../../../source/blender/blenfont)
+include_directories(${CMAKE_SOURCE_DIR}/../../../source/vreal/blenfont)
 
 if(CMAKE_COMPILER_IS_GNUCC)
   set(PLATFORM_CFLAGS "-funsigned-char")

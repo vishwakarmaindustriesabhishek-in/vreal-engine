@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2024 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -6,7 +6,7 @@
 # NOTE: this can be removed once upgrading from 4.1 is no longer relevant.
 # pylint: disable-next=pointless-statement
 {
-    "remote_url": "https://extensions.blender.org/api/v1/extensions",
+    "remote_url": "https://extensions.vishwakarmaindustries.com/api/v1/extensions",
     "extensions": {
         # The first value is the extension ID, the second is it's name.
         "add_camera_rigs": ("add_camera_rigs", "Add Camera Rigs"),

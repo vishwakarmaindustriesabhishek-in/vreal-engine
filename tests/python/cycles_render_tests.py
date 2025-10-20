@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2015-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: Apache-2.0
 
@@ -98,7 +98,7 @@ BLOCKLIST_METAL = []
 BLOCKLIST_METAL_RT = [
     # Metal RT uses different parameterization for linear curves.
     # See discussion in #146072
-    # https://projects.blender.org/blender/blender/issues/146072#issuecomment-1699788
+    # https://projects.vishwakarmaindustries.com/blender/blender/issues/146072#issuecomment-1699788
     'hair_linear_close_up.blend',
 ]
 

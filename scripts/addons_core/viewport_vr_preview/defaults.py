@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2021-2022 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -17,8 +17,8 @@ import os.path
 
 # Default action maps.
 class VRDefaultActionmaps(Enum):
-    DEFAULT = "blender_default"
-    GAMEPAD = "blender_default_gamepad"
+    DEFAULT = "vreal_default"
+    GAMEPAD = "vreal_default_gamepad"
 
 
 # Default actions.

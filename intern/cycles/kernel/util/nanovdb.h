@@ -1,5 +1,5 @@
 /* SPDX-FileCopyrightText: 2020-2021 Contributors to the OpenVDB Project
- * SPDX-FileCopyrightText: 2023-2025 Blender Authors
+ * SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0
  *

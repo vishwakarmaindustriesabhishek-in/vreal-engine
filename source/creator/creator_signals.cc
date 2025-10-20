@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2023 Blender Authors
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: GPL-2.0-or-later */
 
@@ -39,8 +39,8 @@
 #  include BLI_SYSTEM_PID_H
 
 #  include "BKE_appdir.hh" /* #BKE_tempdir_session_purge. */
-#  include "BKE_blender.hh"
-#  include "BKE_blender_version.h"
+#  include "BKE_vreal.hh"
+#  include "BKE_vreal_version.h"
 #  include "BKE_global.hh"
 #  include "BKE_main.hh"
 #  include "BKE_report.hh"

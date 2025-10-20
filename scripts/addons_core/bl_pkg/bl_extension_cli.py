@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -916,14 +916,14 @@ def cli_extension_args_extra(subparsers: "argparse._SubParsersAction[argparse.Ar
 
 
 def cli_extension_handler(args: list[str]) -> int:
-    from .cli import blender_ext
+    from .cli import vreal_ext
 
     # Override the default valid tags with a file which Blender includes.
-    blender_ext.ARG_DEFAULTS_OVERRIDE.build_valid_tags = os.path.join(
+    vreal_ext.ARG_DEFAULTS_OVERRIDE.build_valid_tags = os.path.join(
         os.path.dirname(__file__), "..", "..", "modules", "_bpy_internal", "extensions", "tags.py",
     )
 
-    result = blender_ext.main(
+    result = vreal_ext.main(
         args,
         args_internal=False,
         args_extra_subcommands_fn=cli_extension_args_extra,

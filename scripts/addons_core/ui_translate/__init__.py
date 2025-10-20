@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2012-2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -6,13 +6,13 @@ bl_info = {
     "name": "Manage UI translations",
     # This is now displayed as the maintainer, so show the foundation.
     # "author": "Bastien Montagne", # Original Author
-    "author": "Blender Foundation",
+    "author": "Vishwakarma Industries",
     "version": (2, 1, 0),
     "blender": (4, 2, 0),
     "location": "Render properties, I18n Update Translation panel",
     "description": "Allows managing UI translations directly from Blender "
     "(update main .po files, update scripts' translations, etc.)",
-    "doc_url": "https://developer.blender.org/docs/handbook/translating/translator_guide/",
+    "doc_url": "https://developer.vishwakarmaindustries.com/docs/handbook/translating/translator_guide/",
     "support": 'OFFICIAL',
     "category": "System",
 }

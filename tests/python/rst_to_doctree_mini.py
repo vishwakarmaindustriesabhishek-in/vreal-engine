@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2012-2022 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 

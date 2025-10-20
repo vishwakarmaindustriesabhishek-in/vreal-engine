@@ -1,10 +1,10 @@
-# SPDX-FileCopyrightText: 2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 """
 Test with command:
-   make test_blender BLENDER_BIN=$PWD/../../../blender.bin
+   make test_vreal BLENDER_BIN=$PWD/../../../blender.bin
 """
 
 import json
@@ -37,14 +37,14 @@ unittest.util._MAX_LENGTH = 10_000  # type: ignore
 
 IS_WIN32 = sys.platform == "win32"
 
-# See the variable with the same name in `blender_ext.py`.
+# See the variable with the same name in `vreal_ext.py`.
 REMOTE_REPO_HAS_JSON_IMPLIED = True
 
 PKG_EXT = ".zip"
 
 # PKG_REPO_LIST_FILENAME = "index.json"
 
-PKG_MANIFEST_FILENAME_TOML = "blender_manifest.toml"
+PKG_MANIFEST_FILENAME_TOML = "vreal_manifest.toml"
 
 # Use an in-memory temp, when available.
 TEMP_PREFIX = tempfile.gettempdir()
@@ -65,7 +65,7 @@ BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 
 CMD = (
     sys.executable,
-    os.path.normpath(os.path.join(BASE_DIR, "..", "cli", "blender_ext.py")),
+    os.path.normpath(os.path.join(BASE_DIR, "..", "cli", "vreal_ext.py")),
 )
 
 # Simulate communicating with a web-server.
@@ -563,7 +563,7 @@ class TestCLI_Build(unittest.TestCase):
         self.assertEqual(
             output_json, [
                 ("STATUS", "building: my_test_paths.zip"),
-                ("STATUS", "add: blender_manifest.toml"),
+                ("STATUS", "add: vreal_manifest.toml"),
                 ("STATUS", "add: __init__.py"),
                 ("STATUS", "complete"),
                 ("STATUS", "created: \"{:s}\", {:d}".format(output_path, output_size)),
@@ -584,7 +584,7 @@ class TestCLI_Build(unittest.TestCase):
         self.assertEqual(
             output_json, [
                 ("STATUS", "building: my_test_paths.zip"),
-                ("STATUS", "add: blender_manifest.toml"),
+                ("STATUS", "add: vreal_manifest.toml"),
                 ("STATUS", "add: __init__.py"),
                 ('STATUS', 'add: wheels/my_wheel-2.3-py3-none-any.whl'),
                 ("STATUS", "complete"),
@@ -644,7 +644,7 @@ class TestCLI_Build(unittest.TestCase):
         self.assertEqual(
             output_json, [
                 ("STATUS", "building: my_test_paths.zip"),
-                ("STATUS", "add: blender_manifest.toml"),
+                ("STATUS", "add: vreal_manifest.toml"),
                 ("STATUS", "add: __init__.py"),
                 ("FATAL_ERROR", "Error adding to archive, file not found: \"MISSING_FILE\""),
             ]
@@ -666,7 +666,7 @@ class TestCLI_Build(unittest.TestCase):
                     "FATAL_ERROR",
                     (
                         "Error parsing TOML \"{:s}\" Expected \"paths\" not to "
-                        "contain the manifest, found: \"blender_manifest.toml\""
+                        "contain the manifest, found: \"vreal_manifest.toml\""
                     ).format(os.path.join(".", PKG_MANIFEST_FILENAME_TOML)),
                 ),
             ]

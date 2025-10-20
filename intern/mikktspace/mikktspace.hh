@@ -1,5 +1,5 @@
 /* SPDX-FileCopyrightText: 2011 Morten S. Mikkelsen
- * SPDX-FileCopyrightText: 2022 Blender Authors
+ * SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0 */
 

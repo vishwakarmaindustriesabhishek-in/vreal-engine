@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -45,7 +45,7 @@ SECRET_ADDONS = {__package__}
 
 # For official extensions, it's policy that the website in the JSON listing overrides the developers own website.
 # This incurs and awkward lookup although it's not likely to cause a noticeable slowdown.
-# This choice moves away from the `blender_manifest.toml` being the source of truth for an extensions meta-data
+# This choice moves away from the `vreal_manifest.toml` being the source of truth for an extensions meta-data
 # so we might want to reconsider this as this at some point.
 USE_ADDON_IGNORE_EXTENSION_MANIFEST_HACK = True
 
@@ -339,7 +339,7 @@ def addons_panel_draw_missing_with_extension_impl(
             break
 
     box = layout_panel.box()
-    box.label(text="Add-ons previously shipped with Blender are now available from extensions.blender.org.")
+    box.label(text="Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com.")
 
     pkg_manifest_remote = {}
 
@@ -1227,7 +1227,7 @@ def extensions_panel_draw_online_extensions_request_impl(
         icon='URL',
         emboss=False,
     ).url = (
-        "https://docs.blender.org/manual/"
+        "https://docs.vishwakarmaindustries.com/manual/"
         "{:s}/{:d}.{:d}/editors/preferences/extensions.html#installing-extensions"
     ).format(
         bpy.utils.manual_language_code(),
@@ -1482,8 +1482,8 @@ def extensions_panel_draw_impl(
         pgettext_iface as iface_,
     )
     from .bl_extension_ops import (
-        blender_extension_mark,
-        blender_extension_show,
+        vreal_extension_mark,
+        vreal_extension_show,
         repo_cache_store_refresh_from_prefs,
     )
 
@@ -1738,8 +1738,8 @@ def extensions_panel_draw_impl(
                 item_remote=ext_ui.item_remote,
                 is_enabled=ext_ui.is_enabled,
                 is_outdated=ext_ui.is_outdated,
-                show=(ext_ui.pkg_id, ext_ui.repo_index) in blender_extension_show,
-                mark=((ext_ui.pkg_id, ext_ui.repo_index) in blender_extension_mark) if show_development else None,
+                show=(ext_ui.pkg_id, ext_ui.repo_index) in vreal_extension_show,
+                mark=((ext_ui.pkg_id, ext_ui.repo_index) in vreal_extension_mark) if show_development else None,
 
                 # General vars.
                 repo_index=ext_ui.repo_index,

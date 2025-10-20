@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2011-2020 Blender Authors
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0 */
 

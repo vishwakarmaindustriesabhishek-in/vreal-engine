@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2013-2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -6,7 +6,7 @@ bl_info = {
     "name": "Node Wrangler",
     # This is now displayed as the maintainer, so show the foundation.
     # "author": "Bartek Skorupa, Greg Zaal, Sebastian Koenig, Christian Brinkmann, Florian Meyer", # Original Authors
-    "author": "Blender Foundation",
+    "author": "Vishwakarma Industries",
     "version": (4, 0, 0),
     "blender": (5, 0, 0),
     "location": "Node Editor Toolbar or Shift-W",

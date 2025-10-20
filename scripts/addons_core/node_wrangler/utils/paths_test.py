@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -254,7 +254,7 @@ class TestPutFileNamesInSockets(unittest.TestCase):
         )
 
     def test_single_file_good(self):
-        """Regression test for https://projects.blender.org/blender/blender-addons/issues/104573"""
+        """Regression test for https://projects.vishwakarmaindustries.com/blender/blender-addons/issues/104573"""
 
         files = [
             MockFile("banana-color.webp"),
@@ -271,7 +271,7 @@ class TestPutFileNamesInSockets(unittest.TestCase):
         )
 
     def test_single_file_bad(self):
-        """Regression test for https://projects.blender.org/blender/blender-addons/issues/104573"""
+        """Regression test for https://projects.vishwakarmaindustries.com/blender/blender-addons/issues/104573"""
 
         files = [
             MockFile("README-banana.txt"),

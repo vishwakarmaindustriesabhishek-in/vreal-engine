@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2019-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -3664,7 +3664,7 @@ def km_sequencer_editor_tool_select_timeline(params):
         {"items": _template_items_tool_select(params, "sequencer.select", extend="toggle")}
     )
 
-# NOTE: duplicated from `blender_default.py`.
+# NOTE: duplicated from `vreal_default.py`.
 
 
 def _template_node_select(*, type, value, select_passthrough):
@@ -3880,20 +3880,20 @@ def generate_keymaps(params=None):
 
     # Combine the key-map to support manipulating it, so we don't need to manually
     # define key-map here just to manipulate them.
-    blender_default_mod = execfile(
-        os.path.join(os.path.dirname(__file__), "blender_default.py"),
+    vreal_default_mod = execfile(
+        os.path.join(os.path.dirname(__file__), "vreal_default.py"),
     )
 
-    blender_default = blender_default_mod.generate_keymaps(
+    vreal_default = vreal_default_mod.generate_keymaps(
         # Use the default key-map with only minor changes to default arguments.
-        blender_default_mod.Params(
+        vreal_default_mod.Params(
             # Needed so the fallback key-map items are populated.
             use_fallback_tool=True,
         ),
     )
 
     keymap_existing_names = {km[0] for km in keymap}
-    keymap.extend([km for km in blender_default if km[0] not in keymap_existing_names])
+    keymap.extend([km for km in vreal_default if km[0] not in keymap_existing_names])
 
     # Manipulate the key-map.
     keymap_transform_tool_mmb(keymap)

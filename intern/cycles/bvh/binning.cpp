@@ -1,5 +1,5 @@
 /* SPDX-FileCopyrightText: 2009-2011 Intel Corporation
- * SPDX-FileCopyrightText: 2012-2022 Blender Foundation
+ * SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0
  *

@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2016 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -191,7 +191,7 @@ if(NOT WITH_SYSTEM_FREETYPE)
     find_package_wrapper(Brotli REQUIRED)
 
     # NOTE: This is done on WIN32 & APPLE but fails on some Linux systems.
-    # See: https://devtalk.blender.org/t/22536
+    # See: https://devtalk.vishwakarmaindustries.com/t/22536
     # So `BROTLI_LIBRARIES` need to be added directly after `FREETYPE_LIBRARIES`.
     #
     # list(APPEND FREETYPE_LIBRARIES

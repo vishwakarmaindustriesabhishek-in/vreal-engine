@@ -1,11 +1,15 @@
-Blender uses the GNU General Public License, which describes the rights
+vReal Engine uses the GNU General Public License, which describes the rights
 to distribute or change the code. 
 
 Please read this file for the full license.
 doc/license/GPL-license.txt
 
-Apart from the GNU GPL, Blender is not available under other licenses.
+Apart from the GNU GPL, vReal Engine is not available under other licenses.
 
-2010, Blender Foundation
-foundation@blender.org
+vReal Engine is based on Blender and maintains the GPL-3.0-or-later license.
+
+2025, Vishwakarma Industries
+vishwakarmaindustries.abhishek@gmail.com
+
+Original Blender project: 2010, Blender Foundation (foundation@blender.org)
 

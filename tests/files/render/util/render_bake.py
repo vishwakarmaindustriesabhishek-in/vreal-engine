@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2024 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -24,7 +24,7 @@ def bake(context):
         # a color attribute node with the baked attribute is connected
         # to the material output node. This limits the type of passes
         # that can be baked to a vertex group to specific data passes.
-        # Look at https://projects.blender.org/blender/blender-test-data/pulls/73
+        # Look at https://projects.vishwakarmaindustries.com/blender/blender-test-data/pulls/73
         # for ideas on how to improve this.
         bpy.ops.object.bake(type=cscene.bake_type)
         scene.render.bake.target = 'IMAGE_TEXTURES'

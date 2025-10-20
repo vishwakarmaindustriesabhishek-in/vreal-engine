@@ -6,7 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2025-10-13 16:12+0000\n"
 "PO-Revision-Date: 2025-10-12 19:59+0000\n"
 "Last-Translator: Ye Gui <ziweidao@foxmail.com>\n"
-"Language-Team: Chinese (Simplified Han script) <https://translate.blender.org/projects/blender-ui/ui/zh_Hans/>\n"
+"Language-Team: Chinese (Simplified Han script) <https://translate.vishwakarmaindustries.com/projects/blender-ui/ui/zh_Hans/>\n"
 "Language: zh_HANS\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -118333,7 +118333,7 @@ msgid "Missing Built-in Add-ons"
 msgstr "缺少内置插件"
 
 
-msgid "Add-ons previously shipped with Blender are now available from extensions.blender.org."
+msgid "Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com."
 msgstr "Blender 以前附带的插件现在可以从 extensions.Blender.org 获取."
 
 

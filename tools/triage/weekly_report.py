@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -420,7 +420,7 @@ def report_personal_weekly_get(
 
         def print_links(issues: Iterable[str]) -> None:
             for fullname in issues:
-                print(f"https://projects.blender.org/{fullname}")
+                print(f"https://projects.vishwakarmaindustries.com/{fullname}")
 
         print("Debug:")
         print(f"Activities from {start.isoformat()} to {date_end.isoformat()}:")

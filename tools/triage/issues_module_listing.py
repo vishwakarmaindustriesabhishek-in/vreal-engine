@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2024 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -32,7 +32,7 @@ class ModuleInfo:
     buglist_full: list[str] = dataclasses.field(default_factory=list)
 
 
-# Label names and IDs are taken from https://projects.blender.org/blender/blender/labels.
+# Label names and IDs are taken from https://projects.vishwakarmaindustries.com/blender/blender/labels.
 modules = {
     "Module/Animation & Rigging": ModuleInfo(name="Animation & Rigging", labelid="268"),
     "Module/Asset System": ModuleInfo(name="Asset System", labelid="1708"),
@@ -53,11 +53,11 @@ modules = {
 }
 
 base_url = (
-    "https://projects.blender.org/blender/blender/"
+    "https://projects.vishwakarmaindustries.com/blender/blender/"
     "issues?q=&type=all&sort=&state=open&labels="
 )
 total_url = (
-    "https://projects.blender.org/blender/blender/"
+    "https://projects.vishwakarmaindustries.com/blender/blender/"
     "issues?q=&type=all&sort=&state=open&labels=285%2c-297%2c-298%2c-299%2c-301"
 )
 

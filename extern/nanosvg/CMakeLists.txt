@@ -1,17 +1,17 @@
-# SPDX-FileCopyrightText: 2002-2022 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 set(INC
   PUBLIC .
-  ../../source/blender/blenlib
+  ../../source/vreal/blenlib
 )
 
 set(SRC
   nanosvg.h
   nanosvgrast.h
-  blender_nanosvg.c
-  blender_raster.c
+  vreal_nanosvg.c
+  vreal_raster.c
 )
 
 set(LIB

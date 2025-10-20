@@ -1,23 +1,24 @@
-# SPDX-FileCopyrightText: 2011-2023 Blender Authors
+# SPDX-FileCopyrightText: 2025 Vishwakarma Industries (vReal Engine)
+# SPDX-FileCopyrightText: 2011-2023 vReal Authors
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 # This Makefile does an out-of-source CMake build in ../build_`OS`
 # eg:
 #   ../build_linux_i386
-# This is for users who like to configure & build blender with a single command.
+# This is for users who like to configure & build vReal Engine with a single command.
 
 define HELP_TEXT
 
-Blender Convenience Targets
-   Provided for building Blender (multiple targets can be used at once).
+vReal Engine Convenience Targets
+   Provided for building vReal Engine (multiple targets can be used at once).
 
    * debug:         Build a debug binary.
    * full:          Enable all supported dependencies & options.
    * lite:          Disable non essential features for a smaller binary and faster build.
-   * release:       Complete build with all options enabled including CUDA and Optix, matching the releases on blender.org
+   * release:       Complete build with all options enabled including CUDA and Optix
    * headless:      Build without an interface (renderfarm or server automation).
-   * cycles:        Build Cycles standalone only, without Blender.
+   * cycles:        Build Cycles standalone only, without vReal Engine.
    * bpy:           Build as a python module which can be loaded from python directly.
    * developer:     Enable faster builds, error checking and tests, recommended for developers.
    * ninja:         Use ninja build tool for faster builds.
@@ -48,13 +49,13 @@ Package Targets
    * package_archive:   Build an archive package.
 
 Testing Targets
-   Not associated with building Blender.
+   Not associated with building vReal.
 
    * test:
      Run automated tests with ctest.
 
 Static Source Code Checking
-   Not associated with building Blender.
+   Not associated with building vReal.
 
    * check_cppcheck:
      Run blender source through cppcheck (C & C++).
@@ -80,7 +81,7 @@ Documentation Checking
 
    * check_docs_file_structure:
      Check the documentation for the source-tree's file structure
-     matches Blender's source-code.
+     matches vReal's source-code.
      See: https://developer.blender.org/docs/features/code_layout/
 
 Spell Checkers
@@ -103,7 +104,7 @@ Spell Checkers
    See the output of './tools/check_source/check_spelling.py --help' for details.
 
 Utilities
-   Not associated with building Blender.
+   Not associated with building vReal.
 
    * icons_geom:
      Updates Geometry icons from BLEND file.
@@ -144,7 +145,7 @@ Environment Variables
    * AUTOPEP8:              Command used for Python code-formatting (used for the format target).
 
 Documentation Targets
-   Not associated with building Blender.
+   Not associated with building vReal.
 
    * doc_py:
      Generate sphinx Python API docs.
@@ -340,13 +341,13 @@ else
 endif
 
 # -----------------------------------------------------------------------------
-# Blender binary path
+# vReal binary path
 
 # Allow passing in own BLENDER_BIN so developers who don't
 # use the default build path can still use utility helpers.
 ifeq ($(OS), Darwin)
-	BLENDER_BIN?="$(BUILD_DIR)/bin/Blender.app/Contents/MacOS/Blender"
-	BLENDER_BIN_DIR?="$(BUILD_DIR)/bin/Blender.app/Contents/MacOS/Blender"
+	BLENDER_BIN?="$(BUILD_DIR)/bin/vReal.app/Contents/MacOS/vReal"
+	BLENDER_BIN_DIR?="$(BUILD_DIR)/bin/vReal.app/Contents/MacOS/vReal"
 else
 	BLENDER_BIN?="$(BUILD_DIR)/bin/blender"
 	BLENDER_BIN_DIR?="$(BUILD_DIR)/bin"
@@ -390,10 +391,10 @@ endif
 
 
 # -----------------------------------------------------------------------------
-# Build Blender
+# Build vReal
 all: .FORCE
 	@echo
-	@echo Configuring Blender in \"$(BUILD_DIR)\" ...
+	@echo Configuring vReal in \"$(BUILD_DIR)\" ...
 
 #	# if test ! -f $(BUILD_DIR)/CMakeCache.txt ; then \
 #	# 	$(CMAKE_CONFIG); \
@@ -403,14 +404,14 @@ all: .FORCE
 	@$(CMAKE_CONFIG)
 
 	@echo
-	@echo Building Blender ...
+	@echo Building vReal ...
 	$(BUILD_COMMAND) -C "$(BUILD_DIR)" -j $(NPROCS) install
 	@echo
 	@echo Edit build configuration with: \"$(BUILD_DIR)/CMakeCache.txt\" run make again to rebuild.
 	@if test -z "$(BLENDER_IS_PYTHON_MODULE)"; then \
-		echo Blender successfully built, run from: $(BLENDER_BIN); \
+		echo vReal successfully built, run from: $(BLENDER_BIN); \
 	else \
-		echo Blender successfully built as a Python module, \"bpy\" can be imported from: $(BLENDER_BIN_DIR); \
+		echo vReal successfully built as a Python module, \"bpy\" can be imported from: $(BLENDER_BIN_DIR); \
 	fi
 	@echo
 

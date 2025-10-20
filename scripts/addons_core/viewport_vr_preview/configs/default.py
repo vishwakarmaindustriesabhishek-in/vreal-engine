@@ -1,10 +1,10 @@
-# SPDX-FileCopyrightText: 2021-2022 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 actionconfig_version = (3, 2, 3)
 actionconfig_data = \
-    [("blender_default",
+    [("vreal_default",
       {"items":
        [("controller_grip", {"type": 'POSE', "user_paths": ['/user/hand/left', '/user/hand/right'], "pose_is_controller_grip": 'True', "pose_is_controller_aim": 'False'}, None,
          {"bindings":
@@ -260,7 +260,7 @@ actionconfig_data = \
         ],
        },
       ),
-        ("blender_default_gamepad",
+        ("vreal_default_gamepad",
          {"items":
           [("teleport", {"type": 'FLOAT', "user_paths": ['/user/gamepad'], "op": 'wm.xr_navigation_teleport', "op_mode": 'MODAL', "bimanual": 'False', "haptic_name": '', "haptic_match_user_paths": 'False', "haptic_duration": '0.0', "haptic_frequency": '0.0', "haptic_amplitude": '0.0', "haptic_mode": 'PRESS'},
            {"op_properties":

@@ -1,0 +1,20 @@
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
+ *
+ * SPDX-License-Identifier: GPL-2.0-or-later */
+
+/** \file
+ * \ingroup freestyle
+ */
+
+#include "StrokeShader.h"
+
+#include "../python/Director.h"
+
+namespace Freestyle {
+
+int StrokeShader::shade(Stroke &ioStroke) const
+{
+  return Director_BPy_StrokeShader_shade(const_cast<StrokeShader *>(this), ioStroke);
+}
+
+} /* namespace Freestyle */

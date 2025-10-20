@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -25,7 +25,7 @@ from typing import (
     Any,
 )
 
-BASE_API_URL = "https://projects.blender.org/api/v1"
+BASE_API_URL = "https://projects.vishwakarmaindustries.com/api/v1"
 
 
 def url_json_get(url: str, quiet: bool = False) -> dict[str, Any] | list[dict[str, Any]] | None:

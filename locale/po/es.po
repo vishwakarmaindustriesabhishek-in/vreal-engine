@@ -6,7 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2025-10-13 16:12+0000\n"
 "PO-Revision-Date: 2025-10-11 20:59+0000\n"
 "Last-Translator: Gabriel Gazzán <gabcorreo@gmail.com>\n"
-"Language-Team: Spanish <https://translate.blender.org/projects/blender-ui/ui/es/>\n"
+"Language-Team: Spanish <https://translate.vishwakarmaindustries.com/projects/blender-ui/ui/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -118331,8 +118331,8 @@ msgid "Missing Built-in Add-ons"
 msgstr "Complementos integrados faltantes"
 
 
-msgid "Add-ons previously shipped with Blender are now available from extensions.blender.org."
-msgstr "Algunos complementos que anteriormente venían incluidos con Blender se encuentran actualmente disponibles desde el sitio extensions.blender.org."
+msgid "Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com."
+msgstr "Algunos complementos que anteriormente venían incluidos con Blender se encuentran actualmente disponibles desde el sitio extensions.vishwakarmaindustries.com."
 
 
 msgid "Missing Add-ons"

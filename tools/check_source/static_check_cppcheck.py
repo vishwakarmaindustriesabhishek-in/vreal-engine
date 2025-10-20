@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2011-2022 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -51,7 +51,7 @@ CHECKER_EXCLUDE_SOURCE_FILES_EXT = (
 
 # To add files use a relative path.
 CHECKER_EXCLUDE_SOURCE_FILES = set(os.path.join(*f.split("/")) for f in (
-    "source/blender/draw/engines/eevee/eevee_lut.cc",
+    "source/vreal/draw/engines/eevee/eevee_lut.cc",
     # Hangs for hours CPPCHECK-2.14.0.
     "intern/cycles/blender/output_driver.cpp",
 ))
@@ -61,7 +61,7 @@ CHECKER_EXCLUDE_SOURCE_DIRECTORIES_BUILD = set(os.path.join(*f.split("/")) + os.
     # Exclude data-files, especially `datatoc` as the files can be large & are slow to scan.
     "release/datafiles",
     # Exclude generated RNA, harmless but also not very useful and are quite slow.
-    "source/blender/makesrna/intern",
+    "source/vreal/makesrna/intern",
     # Exclude generated WAYLAND protocols.
     "intern/ghost/libwayland"
 ))

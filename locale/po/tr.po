@@ -6,7 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2025-10-13 16:12+0000\n"
 "PO-Revision-Date: 2025-07-23 15:31+0000\n"
 "Last-Translator: VertexSelection <amacsizk2021@gmail.com>\n"
-"Language-Team: Turkish <https://translate.blender.org/projects/blender-ui/ui/tr/>\n"
+"Language-Team: Turkish <https://translate.vishwakarmaindustries.com/projects/blender-ui/ui/tr/>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -98844,8 +98844,8 @@ msgid "Missing Built-in Add-ons"
 msgstr "Eksik Yerleşik Eklentiler"
 
 
-msgid "Add-ons previously shipped with Blender are now available from extensions.blender.org."
-msgstr "Daha önce Blender ile birlikte gelen eklentiler artık extensions.blender.org adresinden edinilebilir."
+msgid "Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com."
+msgstr "Daha önce Blender ile birlikte gelen eklentiler artık extensions.vishwakarmaindustries.com adresinden edinilebilir."
 
 
 msgid "Missing Add-ons"

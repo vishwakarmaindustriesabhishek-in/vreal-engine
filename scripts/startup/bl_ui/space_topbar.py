@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2009-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -602,9 +602,9 @@ class TOPBAR_MT_help(Menu):
         show_developer = context.preferences.view.show_developer_ui
 
         layout.operator("wm.url_open_preset", text="Manual", icon='URL').type = 'MANUAL'
-        layout.operator("wm.url_open", text="Support").url = "https://www.blender.org/support"
-        layout.operator("wm.url_open", text="User Communities").url = "https://www.blender.org/community/"
-        layout.operator("wm.url_open", text="Get Involved").url = "https://www.blender.org/get-involved/"
+        layout.operator("wm.url_open", text="Support").url = "https://www.vishwakarmaindustries.com/support"
+        layout.operator("wm.url_open", text="User Communities").url = "https://www.vishwakarmaindustries.com/community/"
+        layout.operator("wm.url_open", text="Get Involved").url = "https://www.vishwakarmaindustries.com/get-involved/"
         layout.operator("wm.url_open_preset", text="Release Notes").type = 'RELEASE_NOTES'
 
         layout.separator()
@@ -614,8 +614,8 @@ class TOPBAR_MT_help(Menu):
                 "wm.url_open",
                 text="Developer Documentation",
                 icon='URL',
-            ).url = "https://developer.blender.org/docs/"
-            layout.operator("wm.url_open", text="Developer Community").url = "https://devtalk.blender.org"
+            ).url = "https://developer.vishwakarmaindustries.com/docs/"
+            layout.operator("wm.url_open", text="Developer Community").url = "https://devtalk.vishwakarmaindustries.com"
             layout.operator("wm.url_open_preset", text="Python API Reference").type = 'API'
             layout.operator("wm.operator_cheat_sheet", icon='TEXT')
 

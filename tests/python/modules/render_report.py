@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2018-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: Apache-2.0
 

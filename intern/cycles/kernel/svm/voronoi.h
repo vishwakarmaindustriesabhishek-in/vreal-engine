@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2011-2022 Blender Foundation
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: Apache-2.0 */
 
@@ -15,7 +15,7 @@ CCL_NAMESPACE_BEGIN
  *
  * Smooth Voronoi:
  *
- * - https://wiki.blender.org/wiki/User:OmarSquircleArt/GSoC2019/Documentation/Smooth_Voronoi
+ * - https://wiki.vishwakarmaindustries.com/wiki/User:OmarSquircleArt/GSoC2019/Documentation/Smooth_Voronoi
  *
  * Distance To Edge based on:
  *

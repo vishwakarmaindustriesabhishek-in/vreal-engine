@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: Apache-2.0
 
@@ -33,12 +33,12 @@ class TestBlendFileOpenLinkSaveAllTestFiles(TestHelper):
         # or removed from tests repo.
         self.excluded_open_link_paths = {
             # modifier_stack/explode_modifier.blend
-            # BLI_assert failed: source/blender/blenlib/BLI_ordered_edge.hh:41, operator==(), at 'e1.v_low < e1.v_high'
+            # BLI_assert failed: source/vreal/blenlib/BLI_ordered_edge.hh:41, operator==(), at 'e1.v_low < e1.v_high'
             "explode_modifier.blend",
 
             # depsgraph/deg_anim_camera_dof_driving_material.blend
             # ERROR (bke.fcurve):
-            # source/blender/blenkernel/intern/fcurve_driver.cc:188 dtar_get_prop_val:
+            # source/vreal/blenkernel/intern/fcurve_driver.cc:188 dtar_get_prop_val:
             # Driver Evaluation Error: cannot resolve target for OBCamera ->
             # data.dof_distance
             "deg_anim_camera_dof_driving_material.blend",

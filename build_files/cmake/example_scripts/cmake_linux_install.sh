@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-FileCopyrightText: 2010-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -7,13 +7,13 @@
 # assumes you have dependencies installed already
 
 # See this page for more info:
-#   https://developer.blender.org/docs/handbook/building_blender/linux/
+#   https://developer.vishwakarmaindustries.com/docs/handbook/building_blender/linux/
 
 # grab blender
 mkdir ~/blender-git
 cd ~/blender-git
 
-git clone https://projects.blender.org/blender/blender.git
+git clone https://projects.vishwakarmaindustries.com/blender/blender.git
 cd blender
 git submodule update --init --recursive
 git submodule foreach git checkout main

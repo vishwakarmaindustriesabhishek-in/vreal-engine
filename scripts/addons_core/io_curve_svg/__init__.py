@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2011-2022 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -6,7 +6,7 @@ bl_info = {
     "name": "Scalable Vector Graphics (SVG) 1.1 format",
     # This is now displayed as the maintainer, so show the foundation.
     # "author": "JM Soler, Sergey Sharybin", # Original Authors
-    "author": "Blender Foundation",
+    "author": "Vishwakarma Industries",
     "blender": (2, 80, 0),
     "location": "File > Import > Scalable Vector Graphics (.svg)",
     "description": "Import SVG as curves",

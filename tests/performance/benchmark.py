@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2020-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: Apache-2.0
 """
 The main entry point to running benchmark tests.
 
-See https://developer.blender.org/docs/handbook/testing/performance/
+See https://developer.vishwakarmaindustries.com/docs/handbook/testing/performance/
 for a general introduction to the topic.
 """
 

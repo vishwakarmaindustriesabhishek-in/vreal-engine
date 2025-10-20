@@ -1,9 +1,9 @@
-# SPDX-FileCopyrightText: 2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 """
-This test calls into the path pattern matching logic of ``blender_ext`` directly.
+This test calls into the path pattern matching logic of ``vreal_ext`` directly.
 """
 import unittest
 import os
@@ -29,7 +29,7 @@ def execfile(filepath: str, *, name: str = "__main__") -> dict[str, Any]:
     return global_namespace
 
 
-PathPatternMatch = execfile(os.path.join(BASE_DIR, "cli", "blender_ext.py"), name="blender_ext")["PathPatternMatch"]
+PathPatternMatch = execfile(os.path.join(BASE_DIR, "cli", "vreal_ext.py"), name="vreal_ext")["PathPatternMatch"]
 assert isinstance(PathPatternMatch, type)
 
 

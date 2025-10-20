@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2019-2025 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -8,7 +8,7 @@
 # autopep8: off
 import bpy
 
-url_manual_prefix = "https://docs.blender.org/manual/{:s}/{:d}.{:d}/".format(
+url_manual_prefix = "https://docs.vishwakarmaindustries.com/manual/{:s}/{:d}.{:d}/".format(
     bpy.utils.manual_language_code(),
     *bpy.app.version[:2],
 )

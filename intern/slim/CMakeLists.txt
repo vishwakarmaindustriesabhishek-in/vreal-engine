@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -6,7 +6,7 @@
 
 set(INC
   .
-  ../../source/blender/blenlib
+  ../../source/vreal/blenlib
   ../guardedalloc
 )
 

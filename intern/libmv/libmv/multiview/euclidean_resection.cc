@@ -391,7 +391,7 @@ static bool ComputeBarycentricCoordinates(const Mat3X& X_world_centered,
   //
   // Evidently, when built with MSVC it could lead to crash in SVD when the
   // input contains NaN values:
-  //   https://projects.blender.org/blender/blender/issues/145185
+  //   https://projects.vishwakarmaindustries.com/blender/blender/issues/145185
   //
   // TODO(sergey): Look into choosing a different basis in these cases.
   bool is_invertible;

@@ -6,7 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2025-10-13 16:12+0000\n"
 "PO-Revision-Date: 2025-07-27 17:01+0000\n"
 "Last-Translator: Cheng-Chia Tseng <pswo10680@gmail.com>\n"
-"Language-Team: Chinese (Traditional Han script) <https://translate.blender.org/projects/blender-ui/ui/zh_Hant/>\n"
+"Language-Team: Chinese (Traditional Han script) <https://translate.vishwakarmaindustries.com/projects/blender-ui/ui/zh_Hant/>\n"
 "Language: zh_HANT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -60578,8 +60578,8 @@ msgid "Missing Built-in Add-ons"
 msgstr "缺乏的內建附加元件"
 
 
-msgid "Add-ons previously shipped with Blender are now available from extensions.blender.org."
-msgstr "之前與 Blender 搭配提供的擴充套件，現在可以從 extensions.blender.org 取得。"
+msgid "Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com."
+msgstr "之前與 Blender 搭配提供的擴充套件，現在可以從 extensions.vishwakarmaindustries.com 取得。"
 
 
 msgid "Missing Add-ons"

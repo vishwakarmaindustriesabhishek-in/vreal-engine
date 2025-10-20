@@ -6,7 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2025-10-13 16:12+0000\n"
 "PO-Revision-Date: 2025-10-13 12:08+0000\n"
 "Last-Translator: Tamar <TamMebonia@gmail.com>\n"
-"Language-Team: Georgian <https://translate.blender.org/projects/blender-ui/ui/ka/>\n"
+"Language-Team: Georgian <https://translate.vishwakarmaindustries.com/projects/blender-ui/ui/ka/>\n"
 "Language: ka\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -118030,8 +118030,8 @@ msgid "Missing Built-in Add-ons"
 msgstr "დაკარგული ჩაშენებული დანამატები"
 
 
-msgid "Add-ons previously shipped with Blender are now available from extensions.blender.org."
-msgstr "უწინ Blender-თან ერთად გამოსული დანამატები ახლა extensions.blender.org-იდანაა ხელმისაწვდომი."
+msgid "Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com."
+msgstr "უწინ Blender-თან ერთად გამოსული დანამატები ახლა extensions.vishwakarmaindustries.com-იდანაა ხელმისაწვდომი."
 
 
 msgid "Missing Add-ons"

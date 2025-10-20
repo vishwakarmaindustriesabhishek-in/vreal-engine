@@ -1,11 +1,11 @@
-# SPDX-FileCopyrightText: 2024 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 # The purpose of this list is to present the tags to be picked up by translation.
 # Blender itself will show all the available tags from all the servers.
 
-# The initial list of tags are the ones used by Blender Extensions Platforms (https://extensions.blender.org).
+# The initial list of tags are the ones used by Blender Extensions Platforms (https://extensions.vishwakarmaindustries.com).
 # Other platforms can send PRs to extend this list further.
 
 addons = {

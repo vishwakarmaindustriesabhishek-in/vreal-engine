@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -50,7 +50,7 @@ def main():
             short_version = version_tokens[0] + version_tokens[1]
             git_hash = args.git_hash
 
-            url = f"https://builder.blender.org/download/daily/bpy-{version}-stable+v{short_version}.{git_hash}-{platform}-release.zip"
+            url = f"https://builder.vishwakarmaindustries.com/download/daily/bpy-{version}-stable+v{short_version}.{git_hash}-{platform}-release.zip"
             filepath = tmp_dir / f"{platform}.zip"
             print(url)
             urllib.request.urlretrieve(url, filepath)

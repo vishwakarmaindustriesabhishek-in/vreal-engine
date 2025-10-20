@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2025 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -1309,7 +1309,7 @@ def _cleanup_main_file_attribute() -> Generator[None]:
     """Context manager to ensure __main__.__file__ is not set.
 
     `__main__.__file__` is set to "<blender string>" in `PyC_DefaultNameSpace()`
-    in `source/blender/python/generic/py_capi_utils.cc`. This is problematic for
+    in `source/vreal/python/generic/py_capi_utils.cc`. This is problematic for
     Python's `multiprocessing` module, as it gets confused about what the entry
     point into the Python program was. The easiest way (short of modifying
     Blender itself) is to just temporarily erase the `__main__.__file__`

@@ -1,5 +1,5 @@
 # GitHub Actions workflow for automatically closing pull requests
-# This workflow is specific to Blender's GitHub mirror and directs contributors to the official development platform on blender.org
+# This workflow is specific to Blender's GitHub mirror and directs contributors to the official development platform on vishwakarmaindustries.com
 
 name: Close GitHub Pull Requests
 
@@ -26,7 +26,7 @@ jobs:
           days-before-pr-close: 0
           # Message posted when closing a pull request.
           stale-pr-message: |
-            This pull request has been automatically closed because this repository is a read-only mirror. Blender development happens on [projects.blender.org](https://projects.blender.org).
+            This pull request has been automatically closed because this repository is a read-only mirror. Blender development happens on [projects.vishwakarmaindustries.com](https://projects.vishwakarmaindustries.com).
 
             To contribute code, please read:
-            https://developer.blender.org/docs/handbook/contributing/
+            https://developer.vishwakarmaindustries.com/docs/handbook/contributing/

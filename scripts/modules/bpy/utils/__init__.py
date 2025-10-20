@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2009-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -1227,7 +1227,7 @@ def unregister_tool(tool_cls):
 # of...
 
 # we start with the built-in default mapping
-def _blender_default_map():
+def _vreal_default_map():
     # NOTE(@ideasman42): Avoid importing this as there is no need to keep the lookup table in memory.
     # As this runs when the user accesses the "Online Manual", the overhead loading the file is acceptable.
     # In my tests it's under 1/100th of a second loading from a `pyc`.
@@ -1236,7 +1236,7 @@ def _blender_default_map():
 
 
 # hooks for doc lookups
-_manual_map = [_blender_default_map]
+_manual_map = [_vreal_default_map]
 
 
 def register_manual_map(manual_hook):

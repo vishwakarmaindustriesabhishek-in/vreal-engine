@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -80,7 +80,7 @@ def write_mappings(inv, output):
     fw = file.write
     year = datetime.date.today().year
 
-    fw("# SPDX-FileCopyrightText: 2019-{:d} Blender Authors\n".format(year))
+    fw("# SPDX-FileCopyright © 2025 Vishwakarma Industries\n".format(year))
     fw("#\n")
     fw("# SPDX-License-Identifier: GPL-2.0-or-later\n")
     fw("\n")
@@ -92,7 +92,7 @@ def write_mappings(inv, output):
     fw(
         "import bpy\n"
         "\n"
-        "url_manual_prefix = \"https://docs.blender.org/manual/{:s}/{:d}.{:d}/\".format(\n"
+        "url_manual_prefix = \"https://docs.vishwakarmaindustries.com/manual/{:s}/{:d}.{:d}/\".format(\n"
         "    bpy.utils.manual_language_code(),\n"
         "    *bpy.app.version[:2],\n"
         ")\n"
@@ -150,7 +150,7 @@ def main():
     parser.add_argument(
         "--url",
         dest="url",
-        default="https://docs.blender.org/manual/en/dev/objects.inv",
+        default="https://docs.vishwakarmaindustries.com/manual/en/dev/objects.inv",
         required=False,
         help="url to sphinx inventory file (objects.inv)",
         metavar="FILE")

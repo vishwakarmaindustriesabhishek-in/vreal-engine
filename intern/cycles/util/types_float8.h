@@ -1,9 +1,9 @@
 /* SPDX-FileCopyrightText: 2017 Intel Corporation
- * SPDX-FileCopyrightText: 2018-2022 Blender Foundation
+ * SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: BSD-3-Clause
  *
- * Originally by Intel Corporation, modified by the Blender Foundation. */
+ * Originally by Intel Corporation, modified by the Vishwakarma Industries. */
 
 #pragma once
 

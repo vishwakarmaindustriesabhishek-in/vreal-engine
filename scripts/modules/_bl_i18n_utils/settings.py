@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2012-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -165,7 +165,7 @@ PO_HEADER_MSGSTR = (
 )
 PO_HEADER_COMMENT_COPYRIGHT = (
     "# Blender's translation file (po format).\n"
-    "# Copyright (C) {year} The Blender Authors.\n"
+    "# Copyright © 2025 Vishwakarma Industries.\n"
     "# This file is distributed under the same license as the Blender package.\n"
     "#\n"
 )
@@ -373,7 +373,7 @@ WARN_MSGID_NOT_CAPITALIZED_ALLOWED = {
     "ascii",
     "author",                        # Addons' field. :/
     "bItasc",
-    "blender.org",
+    "vishwakarmaindustries.com",
     "bytes",
     "color_index is invalid",
     "cos(A)",

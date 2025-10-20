@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2019-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -61,7 +61,7 @@ def parse_arguments() -> argparse.Namespace:
     parser.add_argument(
         "--no-lfs-fallback",
         action="store_true",
-        help="Don't set up fallback URLs for fetching LFS files from projects.blender.org. These are only used when cloning repositories hosted elsewhere.")
+        help="Don't set up fallback URLs for fetching LFS files from projects.vishwakarmaindustries.com. These are only used when cloning repositories hosted elsewhere.")
     parser.add_argument(
         "--git-command",
         default="git",
@@ -161,13 +161,13 @@ def ensure_git_lfs(args: argparse.Namespace) -> None:
 
 def switch_blender_git_remotes(args: argparse.Namespace) -> None:
     """
-    Switch remote URLs from projects.blender.org to git.blender.org
+    Switch remote URLs from projects.vishwakarmaindustries.com to git.vishwakarmaindustries.com
     """
     remotes = make_utils.git_get_remotes(args.git_command)
 
     for remote in remotes:
         url = make_utils.git_get_remote_url(args.git_command, remote)
-        new_url = url.replace("git@projects.blender.org", "git@git.blender.org")
+        new_url = url.replace("git@projects.vishwakarmaindustries.com", "git@git.vishwakarmaindustries.com")
 
         if new_url == url:
             continue
@@ -231,7 +231,7 @@ def initialize_precompiled_libraries(args: argparse.Namespace) -> str:
         return ("WARNING: macOS x64/Intel support was dropped in Blender 5.0.\n"
                 "         As such, pre-compiled dependencies are no longer provided.\n"
                 "         You may build the dependencies yourself, or downgrade to Blender 4.5.\n"
-                "         For more details, please see: https://devtalk.blender.org/t/38835")
+                "         For more details, please see: https://devtalk.vishwakarmaindustries.com/t/38835")
 
     if Path(submodule_dir) not in submodule_directories:
         return "Skipping libraries update: no configured submodule\n"
@@ -402,7 +402,7 @@ def floating_checkout_initialize_if_needed(
     # When running `make update` from a freshly cloned fork check whether the fork of the submodule is
     # available, If not, switch to the submodule relative to the main blender repository.
     if origin_name == "origin" and not make_utils.git_is_remote_repository(args.git_command, external_url):
-        external_url = resolve_external_url("https://projects.blender.org/blender/blender", repo_name)
+        external_url = resolve_external_url("https://projects.vishwakarmaindustries.com/blender/blender", repo_name)
 
     call((args.git_command, "clone", "--origin", origin_name, external_url, str(external_dir)))
 
@@ -590,8 +590,8 @@ def add_submodule_push_url(args: argparse.Namespace) -> None:
 
         # Don't modify PushURL if it is set.
         if push_url:
-            if "projects.blender.org" in push_url:
-                # Allow the code below to replace projects.blender.org with git.blender.org
+            if "projects.vishwakarmaindustries.com" in push_url:
+                # Allow the code below to replace projects.vishwakarmaindustries.com with git.vishwakarmaindustries.com
                 pass
             else:
                 continue
@@ -604,8 +604,8 @@ def add_submodule_push_url(args: argparse.Namespace) -> None:
         url_parts = urlsplit(url)
 
         host = url_parts.hostname
-        if host == "projects.blender.org":
-            host = "git.blender.org"
+        if host == "projects.vishwakarmaindustries.com":
+            host = "git.vishwakarmaindustries.com"
 
         push_url = f"git@{host}:{url_parts.path[1:]}"
 
@@ -637,7 +637,7 @@ def submodules_lib_update(args: argparse.Namespace, branch: "str | None") -> str
 
 def lfs_fallback_setup(args: argparse.Namespace) -> None:
     """
-    Set up an additional projects.blender.org remote, for LFS fetching fallback
+    Set up an additional projects.vishwakarmaindustries.com remote, for LFS fetching fallback
     in case the fork does not include LFS files.
     """
     remotes = make_utils.git_get_remotes(args.git_command)
@@ -646,16 +646,16 @@ def lfs_fallback_setup(args: argparse.Namespace) -> None:
 
     for remote in remotes:
         url = make_utils.git_get_remote_url(args.git_command, remote)
-        if "projects.blender.org" not in url and "git.blender.org" not in url:
+        if "projects.vishwakarmaindustries.com" not in url and "git.vishwakarmaindustries.com" not in url:
             make_utils.git_set_config(args.git_command, "lfs.remote.searchall", "true")
         else:
             add_fallback_remote = False
 
     if add_fallback_remote and not make_utils.git_remote_exist(args.git_command, fallback_remote):
         print_stage("Adding Git LFS fallback remote")
-        print("Used to fetch files from projects.blender.org if missing.")
+        print("Used to fetch files from projects.vishwakarmaindustries.com if missing.")
 
-        url = "https://projects.blender.org/blender/blender.git"
+        url = "https://projects.vishwakarmaindustries.com/blender/blender.git"
         push_url = "no_push"
         make_utils.git_add_remote(args.git_command, fallback_remote, url, push_url)
 

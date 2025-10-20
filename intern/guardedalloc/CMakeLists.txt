@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2006 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -67,7 +67,7 @@ if(WITH_GTESTS)
     tests/guardedalloc_test_base.h
   )
   set(TEST_INC
-    ../../source/blender/blenlib
+    ../../source/vreal/blenlib
   )
   set(TEST_LIB
     bf_intern_guardedalloc

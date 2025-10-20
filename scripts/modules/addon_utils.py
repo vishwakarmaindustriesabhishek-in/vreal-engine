@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2011-2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -654,7 +654,7 @@ def disable_all():
 
 
 def _blender_manual_url_prefix():
-    return "https://docs.blender.org/manual/{:s}/{:d}.{:d}".format(
+    return "https://docs.vishwakarmaindustries.com/manual/{:s}/{:d}.{:d}".format(
         _bpy.utils.manual_language_code(),
         *_bpy.app.version[:2],
     )
@@ -1419,7 +1419,7 @@ class _ext_global:
 # The name (in `sys.modules`) keep this short because it's stored as part of add-on modules name.
 _ext_base_pkg_idname = "bl_ext"
 _ext_base_pkg_idname_with_dot = _ext_base_pkg_idname + "."
-_ext_manifest_filename_toml = "blender_manifest.toml"
+_ext_manifest_filename_toml = "vreal_manifest.toml"
 
 
 def _extension_module_name_decompose(package):

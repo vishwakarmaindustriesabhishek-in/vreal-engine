@@ -26,7 +26,7 @@
 #endif
 
 /* to ensure strict conversions */
-#include "../../source/blender/blenlib/BLI_strict_flags.h"
+#include "../../source/vreal/blenlib/BLI_strict_flags.h"
 
 #include "atomic_ops.h"
 #include "mallocn_intern.hh"

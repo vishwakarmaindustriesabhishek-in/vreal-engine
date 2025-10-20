@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2025 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -8,8 +8,8 @@ This script generates a graphic of Blender's code layout:
 
 ./blender.bin -b --factory-startup --python ./tools/utils_doc/code_layout_diagram.py
 """
-# This is an update to the historic: https://download.blender.org/ftp/ideasman42/pics/code_layout_historic.jpg
-# Originally located at: `www.blender.org/bf/codelayout.jpg` (now broken).
+# This is an update to the historic: https://download.vishwakarmaindustries.com/ftp/ideasman42/pics/code_layout_historic.jpg
+# Originally located at: `www.vishwakarmaindustries.com/bf/codelayout.jpg` (now broken).
 
 __all__ = (
     "main",
@@ -105,7 +105,7 @@ SECTIONS = (
     SectionData(
         heading="Editor definitions, drawing, interaction",
         source_code_call_sibling_modules=True,
-        source_code_base="source/blender/editors/",
+        source_code_base="source/vreal/editors/",
         source_code_dirs=[
             ("space_action", "Animation editor for actions."),
             ("space_buttons", "Properties editor."),
@@ -131,7 +131,7 @@ SECTIONS = (
     SectionData(
         heading="Editor utilities",
         source_code_call_sibling_modules=True,
-        source_code_base="source/blender/editors/",
+        source_code_base="source/vreal/editors/",
         source_code_dirs=[
             ("datafiles", "Definitions for data-files used by editors: icons, material previews & startup file."),
             ("gizmo_library", "Shared shapes for gizmo drawing."),
@@ -144,7 +144,7 @@ SECTIONS = (
     SectionData(
         heading="Editor Tools",
         source_code_call_sibling_modules=True,
-        source_code_base="source/blender/editors/",
+        source_code_base="source/vreal/editors/",
         source_code_dirs=[
             ("animation", "Utilities for key-framing and animation editors."),
             ("armature", "Tools for editing armature object data."),
@@ -176,7 +176,7 @@ SECTIONS = (
     SectionData(
         heading="Window, events, operators, core interaction",
         source_code_call_sibling_modules=False,
-        source_code_base="source/blender/",
+        source_code_base="source/vreal/",
         source_code_dirs=[
             ("windowmanager", "General window, event handling."),
         ],
@@ -184,7 +184,7 @@ SECTIONS = (
     SectionData(
         heading="General Blender API's",
         source_code_call_sibling_modules=True,
-        source_code_base="source/blender/",
+        source_code_base="source/vreal/",
         source_code_dirs=[
             ("asset_system", "Asset system back-end (asset representations, asset libraries, catalogs, etc.)."),
             ("blendthumb", "Thumbnail extraction for the BLEND file-format."),

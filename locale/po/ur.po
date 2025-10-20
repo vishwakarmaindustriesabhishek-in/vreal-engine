@@ -6,7 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2025-10-13 16:12+0000\n"
 "PO-Revision-Date: 2025-07-23 15:12+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: Urdu <https://translate.blender.org/projects/blender-ui/ui/ur/>\n"
+"Language-Team: Urdu <https://translate.vishwakarmaindustries.com/projects/blender-ui/ui/ur/>\n"
 "Language: ur\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -108756,8 +108756,8 @@ msgid "Missing Built-in Add-ons"
 msgstr "ﮟﯿﮨ ﺐﺋﺎﻏ ﺰﻧﺁ ﮉﯾﺍ ﻥﺍ ﭧﻠﺑ"
 
 
-msgid "Add-ons previously shipped with Blender are now available from extensions.blender.org."
-msgstr "ﮟﯿﮨ ﺏﺎﯿﺘﺳﺩ ﺮﭘ extensions.blender.org ﺏﺍ ﺰﻧﺁ ﮉﯾﺍ ﮯﺌﮔ ﮯﺠﯿﮭﺑ ﮯﻠﮩﭘ ﮫﺗﺎﺳ ﮯﮐ ﺭﮉﻨﯿﻠﺑ"
+msgid "Add-ons previously shipped with Blender are now available from extensions.vishwakarmaindustries.com."
+msgstr "ﮟﯿﮨ ﺏﺎﯿﺘﺳﺩ ﺮﭘ extensions.vishwakarmaindustries.com ﺏﺍ ﺰﻧﺁ ﮉﯾﺍ ﮯﺌﮔ ﮯﺠﯿﮭﺑ ﮯﻠﮩﭘ ﮫﺗﺎﺳ ﮯﮐ ﺭﮉﻨﯿﻠﺑ"
 
 
 msgid "Missing Add-ons"

@@ -1,9 +1,9 @@
-# SPDX-FileCopyrightText: 2023 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 """
-Blender, thin wrapper around ``blender_extension_utils``.
+Blender, thin wrapper around ``vreal_extension_utils``.
 Where the operator shows progress, any errors and supports canceling operations.
 """
 
@@ -160,8 +160,8 @@ is_background = bpy.app.background
 is_concurrent = True
 
 # Selected check-boxes.
-blender_extension_mark = set()
-blender_extension_show = set()
+vreal_extension_mark = set()
+vreal_extension_show = set()
 
 
 # Map the enum value to the value in the manifest.
@@ -911,7 +911,7 @@ def _pkg_marked_by_repo(repo_cache_store, pkg_manifest_all):
     ui_visibility = None if is_background else ExtensionUI_Visibility(bpy.context, repo_cache_store)
 
     repo_pkg_map = {}
-    for pkg_id, repo_index in blender_extension_mark:
+    for pkg_id, repo_index in vreal_extension_mark:
         if (pkg_manifest := pkg_manifest_all[repo_index]) is None:
             continue
 
@@ -3654,7 +3654,7 @@ class EXTENSIONS_OT_package_mark_set(Operator):
 
     def execute(self, _context):
         key = (self.pkg_id, self.repo_index)
-        blender_extension_mark.add(key)
+        vreal_extension_mark.add(key)
         _preferences_ui_redraw()
         return {'FINISHED'}
 
@@ -3668,7 +3668,7 @@ class EXTENSIONS_OT_package_mark_clear(Operator):
 
     def execute(self, _context):
         key = (self.pkg_id, self.repo_index)
-        blender_extension_mark.discard(key)
+        vreal_extension_mark.discard(key)
         _preferences_ui_redraw()
         return {'FINISHED'}
 
@@ -3697,14 +3697,14 @@ class EXTENSIONS_OT_package_mark_set_all(Operator):
                     if ui_visibility is not None:
                         if not ui_visibility.test(key):
                             continue
-                    blender_extension_mark.add(key)
+                    vreal_extension_mark.add(key)
             if pkg_manifest_local is not None:
                 for pkg_id in pkg_manifest_local.keys():
                     key = pkg_id, repo_index
                     if ui_visibility is not None:
                         if not ui_visibility.test(key):
                             continue
-                    blender_extension_mark.add(key)
+                    vreal_extension_mark.add(key)
         _preferences_ui_redraw()
         return {'FINISHED'}
 
@@ -3714,7 +3714,7 @@ class EXTENSIONS_OT_package_mark_clear_all(Operator):
     bl_label = "Clear All Marked Packages"
 
     def execute(self, _context):
-        blender_extension_mark.clear()
+        vreal_extension_mark.clear()
         return {'FINISHED'}
 
 
@@ -3727,7 +3727,7 @@ class EXTENSIONS_OT_package_show_set(Operator):
 
     def execute(self, _context):
         key = (self.pkg_id, self.repo_index)
-        blender_extension_show.add(key)
+        vreal_extension_show.add(key)
         _preferences_ui_redraw()
         return {'FINISHED'}
 
@@ -3741,7 +3741,7 @@ class EXTENSIONS_OT_package_show_clear(Operator):
 
     def execute(self, _context):
         key = (self.pkg_id, self.repo_index)
-        blender_extension_show.discard(key)
+        vreal_extension_show.discard(key)
         _preferences_ui_redraw()
         return {'FINISHED'}
 

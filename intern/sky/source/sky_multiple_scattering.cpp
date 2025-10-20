@@ -1,5 +1,5 @@
 /* SPDX-FileCopyrightText: 2022 Fernando García Liñán
- * SPDX-FileCopyrightText: 2011-2025 Blender Authors
+ * SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: MIT */
 

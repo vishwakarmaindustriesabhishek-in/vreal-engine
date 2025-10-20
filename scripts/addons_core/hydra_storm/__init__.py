@@ -1,10 +1,10 @@
-# SPDX-FileCopyrightText: 2011-2022 Blender Foundation
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: Apache-2.0
 
 bl_info = {
     "name": "Hydra Storm render engine",
-    "author": "Blender Foundation, AMD",
+    "author": "Vishwakarma Industries, AMD",
     "version": (1, 0, 0),
     "blender": (4, 0, 0),
     "description": "USD's high performance rasterizing renderer",

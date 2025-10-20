@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -912,9 +912,9 @@ files_ignore = {
     "tools/utils_doc/rna_manual_reference_updater.py",  # Contains language ID references.
 
     # Maintained by 3rd parties.
-    "source/blender/blenlib/intern/fnmatch.c",
-    "source/blender/draw/intern/shaders/common_fxaa_lib.glsl",
-    "source/blender/gpu/shaders/common/gpu_shader_smaa_lib.glsl",
+    "source/vreal/blenlib/intern/fnmatch.c",
+    "source/vreal/draw/intern/shaders/common_fxaa_lib.glsl",
+    "source/vreal/gpu/shaders/common/gpu_shader_smaa_lib.glsl",
 }
 
 directories_ignore = {

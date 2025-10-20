@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2022 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -23,7 +23,7 @@ if(NOT DEFINED HAVE_FEENABLEEXCEPT)
   set(HAVE_FEENABLEEXCEPT 0)
 endif()
 
-# Used for: `source/blender/blenlib/intern/system.c`.
+# Used for: `source/vreal/blenlib/intern/system.c`.
 # `execinfo` is not available on non-GLIBC systems (at least not on MUSL-LIBC),
 # so check the presence of the header before including it and using the it for back-trace.
 if(NOT MSVC)

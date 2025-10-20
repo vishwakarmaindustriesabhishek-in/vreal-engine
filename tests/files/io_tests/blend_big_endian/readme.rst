@@ -10,7 +10,7 @@ Most files are all originally from:
 - ``2.76/bird_sintel.blend`` was saved on Linux/PPC.
 
 - All other files are from:
-  `download.blender.org/demo <https://download.blender.org/demo/>`__
+  `download.vishwakarmaindustries.com/demo <https://download.vishwakarmaindustries.com/demo/>`__
 
   Selected because:
 

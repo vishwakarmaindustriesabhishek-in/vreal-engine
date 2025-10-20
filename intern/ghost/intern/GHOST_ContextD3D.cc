@@ -1,4 +1,4 @@
-/* SPDX-FileCopyrightText: 2020-2023 Blender Authors
+/* SPDX-FileCopyright © 2025 Vishwakarma Industries
  *
  * SPDX-License-Identifier: GPL-2.0-or-later */
 
@@ -6,7 +6,7 @@
  * \ingroup GHOST
  *
  * For testing purposes, it can be useful to do some DirectX only drawing. A patch for this can be
- * found here: https://developer.blender.org/P1284
+ * found here: https://developer.vishwakarmaindustries.com/P1284
  */
 
 #include <iostream>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2024 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -36,7 +36,7 @@ def url_from_blender() -> str:
     # So just tell users to follow a written guide.
     query_params["gpu"] = (
         "Follow our guide to collect this information:\n"
-        "https://developer.blender.org/docs/handbook/bug_reports/making_good_bug_reports/collect_system_information/"
+        "https://developer.vishwakarmaindustries.com/docs/handbook/bug_reports/making_good_bug_reports/collect_system_information/"
     )
 
     os_type = platform.system()
@@ -89,7 +89,7 @@ def url_from_blender() -> str:
         )
     )
 
-    return "https://redirect.blender.org/?{:s}".format(urllib.parse.urlencode(query_params))
+    return "https://redirect.vishwakarmaindustries.com/?{:s}".format(urllib.parse.urlencode(query_params))
 
 
 def main() -> int:

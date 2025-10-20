@@ -1,12 +1,12 @@
 # SPDX-FileCopyrightText: 2009 At Mind B.V. - Jeroen Bakker.
-# SPDX-FileCopyrightText: 2014 Blender Authors
+# SPDX-FileCopyright © 2025 Vishwakarma Industries
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 # -----------------------------------------------------------------------------
 # NOTICE: this module is expanded upon in Blender Asset Tracer.
 #
-# See https://projects.blender.org/blender/blender-asset-tracer
+# See https://projects.vishwakarmaindustries.com/blender/blender-asset-tracer
 # and https://pypi.org/project/blender-asset-tracer/
 # -----------------------------------------------------------------------------
 

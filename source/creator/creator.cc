@@ -38,7 +38,7 @@
 
 /* Mostly initialization functions. */
 #include "BKE_appdir.hh"
-#include "BKE_blender.hh"
+#include "BKE_vreal.hh"
 #include "BKE_brush.hh"
 #include "BKE_callbacks.hh"
 #include "BKE_context.hh"
@@ -220,7 +220,7 @@ static void callback_clg_fatal(void *fp)
 /** \name Blender as a Stand-Alone Python Module (bpy)
  *
  * While not officially supported, this can be useful for Python developers.
- * See: https://developer.blender.org/docs/handbook/building_blender/python_module/
+ * See: https://developer.vishwakarmaindustries.com/docs/handbook/building_blender/python_module/
  * \{ */
 
 #ifdef WITH_PYTHON_MODULE
